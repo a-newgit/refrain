@@ -1,0 +1,44 @@
+.ptn-flip {
+  margin: 0;
+  max-width: 34em;
+  font-size: 0.9375em;
+  line-height: 1.6;
+  min-height: 3.2em;
+}
+
+.ptn-flip__ch {
+  display: inline-block;
+  white-space: pre;
+  opacity: 0;
+  transform-origin: 50% 100%;
+  transform: perspective(20em) rotateX(-44deg) translateY(1px);
+  animation: ptn-flip-up calc(290ms * var(--ptn-tempo, 1)) cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+}
+
+@keyframes ptn-flip-up {
+  from {
+    opacity: 0;
+    transform: perspective(20em) rotateX(-44deg) translateY(1px);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(20em) rotateX(0deg) translateY(0);
+  }
+}
+
+.ptn-flip__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-flip .ptn-flip__ch {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-flip__ch { animation: none; opacity: 1; transform: none; }
+}

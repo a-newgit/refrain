@@ -1,0 +1,70 @@
+.ptn-shards {
+  margin: 0;
+  max-width: 34em;
+  font-size: 0.9375em;
+  line-height: 1.6;
+  min-height: 3.2em;
+}
+
+/* words are atomic so char blocks never split across lines */
+.ptn-shards__word {
+  display: inline-block;
+}
+
+.ptn-shards__ch {
+  position: relative;
+  display: inline-block;
+}
+
+.ptn-shards__frag {
+  display: inline-block;
+  font-style: normal;
+  opacity: 0;
+  animation: ptn-shards-set calc(300ms * var(--ptn-tempo, 1)) cubic-bezier(0.2, 0.65, 0.35, 1) forwards;
+}
+
+/* the three ghost exposures sit on top of the in-flow copy */
+.ptn-shards__frag + .ptn-shards__frag {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.ptn-shards__frag:nth-child(1) { --ptn-shards-dx: -0.14em; --ptn-shards-dy: -0.11em; }
+.ptn-shards__frag:nth-child(2) { --ptn-shards-dx: 0.17em; --ptn-shards-dy: -0.13em; }
+.ptn-shards__frag:nth-child(3) { --ptn-shards-dx: -0.19em; --ptn-shards-dy: 0.15em; }
+.ptn-shards__frag:nth-child(4) { --ptn-shards-dx: 0.21em; --ptn-shards-dy: 0.17em; }
+
+@keyframes ptn-shards-set {
+  from {
+    opacity: 0;
+    translate: var(--ptn-shards-dx, 0.2em) var(--ptn-shards-dy, 0.2em);
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+.ptn-shards__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-shards .ptn-shards__frag {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-shards__frag {
+    animation: none;
+    opacity: 1;
+  }
+  .ptn-shards__frag + .ptn-shards__frag {
+    display: none;
+  }
+}

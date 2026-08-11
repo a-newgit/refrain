@@ -1,0 +1,45 @@
+.ptn-lines {
+  margin: 0;
+  max-width: 34em;
+  font-size: 0.9375em;
+  line-height: 1.6;
+  min-height: 3.2em;
+}
+
+.ptn-lines__chunk {
+  display: inline-block;
+  opacity: 0;
+  transform: translateX(-3px);
+  clip-path: inset(0 100% 0 0);
+  animation: ptn-lines-slide calc(260ms * var(--ptn-tempo, 1)) cubic-bezier(0.2, 0.7, 0.25, 1) forwards;
+}
+
+@keyframes ptn-lines-slide {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.ptn-lines__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-lines .ptn-lines__chunk {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-lines__chunk {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+  }
+}

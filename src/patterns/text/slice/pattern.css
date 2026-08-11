@@ -1,0 +1,72 @@
+.ptn-slice {
+  margin: 0;
+  max-width: 34em;
+  font-size: 0.9375em;
+  line-height: 1.6;
+  min-height: 3.2em;
+}
+
+.ptn-slice__word {
+  display: inline-block;
+}
+
+.ptn-slice__ch {
+  position: relative;
+  display: inline-block;
+}
+
+/* Three copies of the glyph, each clipped to a horizontal band. The first
+   copy stays in flow and sets the width; the other two overlay it. */
+.ptn-slice__slice {
+  display: inline-block;
+  font-style: normal;
+  animation: ptn-slice-align calc(290ms * var(--ptn-tempo, 1)) cubic-bezier(0.2, 0.6, 0.25, 1) both;
+}
+
+.ptn-slice__slice + .ptn-slice__slice {
+  position: absolute;
+  inset: 0;
+}
+
+.ptn-slice__slice:nth-child(1) {
+  --ptn-slice-from: -0.2em;
+  clip-path: inset(0 0 60% 0);
+}
+
+.ptn-slice__slice:nth-child(2) {
+  --ptn-slice-from: 0.2em;
+  clip-path: inset(33% 0 30% 0);
+}
+
+.ptn-slice__slice:nth-child(3) {
+  --ptn-slice-from: 0.14em;
+  clip-path: inset(64% 0 0 0);
+}
+
+@keyframes ptn-slice-align {
+  from {
+    translate: var(--ptn-slice-from, 0.2em) 0;
+    opacity: 0;
+  }
+  to {
+    translate: 0 0;
+    opacity: 1;
+  }
+}
+
+.ptn-slice__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-slice .ptn-slice__slice {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-slice__slice { animation: none; }
+}

@@ -1,0 +1,81 @@
+.ptn-dissolve {
+  margin: 0;
+  max-width: 34em;
+  font-size: 0.9375em;
+  line-height: 1.6;
+  min-height: 3.2em;
+}
+
+.ptn-dissolve__cell {
+  position: relative;
+  display: inline;
+}
+
+.ptn-dissolve__ch {
+  animation: ptn-dissolve-resolve calc(460ms * var(--ptn-tempo, 1)) ease both;
+}
+
+.ptn-dissolve__mote {
+  position: absolute;
+  left: 40%;
+  top: 30%;
+  width: 0.1em;
+  height: 0.1em;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0;
+  pointer-events: none;
+  animation: ptn-dissolve-scatter calc(440ms * var(--ptn-tempo, 1)) ease both;
+}
+
+.ptn-dissolve__mote:nth-of-type(even) {
+  width: 0.14em;
+  height: 0.14em;
+}
+
+@keyframes ptn-dissolve-resolve {
+  from {
+    opacity: 0.05;
+    filter: blur(3px);
+    clip-path: inset(-30% 60% -30% -30%);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0px);
+    clip-path: inset(-30% -30% -30% -30%);
+  }
+}
+
+@keyframes ptn-dissolve-scatter {
+  0% {
+    opacity: 0;
+    scale: 0.4;
+    translate: 0 0;
+  }
+  30% {
+    opacity: 0.72;
+  }
+  100% {
+    opacity: 0;
+    scale: 1;
+    translate: var(--ptn-dissolve-dx, 0.5em) var(--ptn-dissolve-dy, -0.6em);
+  }
+}
+
+.ptn-dissolve__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-dissolve :is(.ptn-dissolve__ch, .ptn-dissolve__mote) {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-dissolve__ch { animation: none; opacity: 1; filter: none; clip-path: none; }
+  .ptn-dissolve__mote { animation: none; opacity: 0; }
+}

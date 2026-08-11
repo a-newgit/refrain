@@ -1,0 +1,20 @@
+{
+  "slug": "cascade",
+  "name": "Cascade",
+  "family": "text",
+  "summary": "Streamed characters settle into the baseline, each rising and fading in with a slight stagger.",
+  "tags": ["streaming", "character", "drop", "stagger", "waterfall"],
+  "complexity": "simple",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-cascade__ch", "role": "char-drop", "duration": 300, "easing": "cubic-bezier(0.2, 0.6, 0.3, 1)", "iterations": 1, "refDuration": 280, "dynamic": true }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 15.9 },
+  "reference": { "site": "generative-loaders", "key": "text/cascade" },
+  "a11y": { "live": "polite" },
+  "order": 4
+}

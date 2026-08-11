@@ -1,0 +1,48 @@
+.ptn-scramble {
+  margin: 0;
+  max-width: 34em;
+  font-size: 0.9375em;
+  line-height: 1.6;
+  min-height: 3.2em;
+}
+
+.ptn-scramble__ch {
+  position: relative;
+  opacity: 0.2;
+  animation: ptn-scramble-in calc(250ms * var(--ptn-tempo, 1)) cubic-bezier(0.22, 0.65, 0.3, 1) forwards;
+}
+
+.ptn-scramble__glyph {
+  position: absolute;
+  inset: 0;
+  line-height: normal;
+  opacity: 0;
+  animation: ptn-scramble-glyph calc(150ms * var(--ptn-tempo, 1)) ease-out;
+}
+
+@keyframes ptn-scramble-in {
+  to { opacity: 1; }
+}
+
+@keyframes ptn-scramble-glyph {
+  from { opacity: 0.4; }
+  to { opacity: 0; }
+}
+
+.ptn-scramble__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-scramble :is(.ptn-scramble__ch, .ptn-scramble__glyph) {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-scramble__ch { animation: none; opacity: 1; }
+  .ptn-scramble__glyph { animation: none; }
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "wipe",
+  "name": "Wipe",
+  "family": "text",
+  "summary": "Each streamed chunk sweeps into view behind a left-to-right clip.",
+  "tags": ["streaming", "clip", "chunk", "sweep"],
+  "complexity": "simple",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-wipe__chunk", "role": "chunk-wipe", "duration": 250, "easing": "cubic-bezier(0.25, 0.6, 0.3, 1)", "iterations": 1, "refDuration": 240, "dynamic": true }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 52.8 },
+  "reference": { "site": "generative-loaders", "key": "text/wipe" },
+  "a11y": { "live": "polite" },
+  "order": 6
+}

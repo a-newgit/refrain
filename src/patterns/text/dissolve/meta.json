@@ -1,0 +1,21 @@
+{
+  "slug": "dissolve",
+  "name": "Dissolve",
+  "family": "text",
+  "summary": "Each streamed character condenses out of a blur while small motes scatter off it and fade.",
+  "tags": ["streaming", "particles", "blur", "vapor", "character"],
+  "complexity": "complex",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-dissolve__ch", "role": "char-resolve", "duration": 460, "easing": "ease", "iterations": 1, "dynamic": true },
+    { "selector": ".ptn-dissolve__mote", "role": "mote-scatter", "duration": 440, "easing": "ease", "iterations": 1, "dynamic": true }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 13.9 },
+  "reference": { "site": "generative-loaders", "key": "text/dissolve" },
+  "a11y": { "live": "polite" },
+  "order": 12
+}

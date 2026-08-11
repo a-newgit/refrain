@@ -1,0 +1,21 @@
+{
+  "slug": "redact",
+  "name": "Redact",
+  "family": "text",
+  "summary": "Streamed words land under solid redaction bars that pull away as the text sharpens.",
+  "tags": ["streaming", "bar", "censor", "declassify", "chunk"],
+  "complexity": "medium",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-redact__bar", "role": "bar-erase", "duration": 460, "easing": "cubic-bezier(0.24, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 480, "dynamic": true },
+    { "selector": ".ptn-redact__chunk", "role": "chunk-clarify", "duration": 430, "easing": "cubic-bezier(0.24, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 420, "dynamic": true }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 70 },
+  "reference": { "site": "generative-loaders", "key": "text/redact" },
+  "a11y": { "live": "polite" },
+  "order": 8
+}

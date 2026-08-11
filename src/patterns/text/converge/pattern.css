@@ -1,0 +1,78 @@
+.ptn-converge {
+  margin: 0;
+  max-width: 34em;
+  font-size: 0.9375em;
+  line-height: 1.6;
+  min-height: 3.2em;
+}
+
+.ptn-converge__word {
+  display: inline-block;
+}
+
+.ptn-converge__ch {
+  position: relative;
+  display: inline-block;
+  opacity: 0;
+  animation: ptn-converge-in calc(280ms * var(--ptn-tempo, 1)) ease forwards;
+}
+
+@keyframes ptn-converge-in {
+  from {
+    opacity: 0;
+    filter: blur(5px);
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1);
+  }
+}
+
+.ptn-converge__dot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0.16em;
+  height: 0.16em;
+  margin: -0.08em 0 0 -0.08em;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0;
+  transform: scale(0);
+  animation: ptn-converge-mote calc(240ms * var(--ptn-tempo, 1)) ease;
+}
+
+.ptn-converge__dot:nth-of-type(1) { --ptn-converge-dx: -0.55em; --ptn-converge-dy: -0.3em; }
+.ptn-converge__dot:nth-of-type(2) { --ptn-converge-dx: 0.5em; --ptn-converge-dy: -0.5em; }
+.ptn-converge__dot:nth-of-type(3) { --ptn-converge-dx: -0.45em; --ptn-converge-dy: 0.6em; }
+
+@keyframes ptn-converge-mote {
+  from {
+    opacity: 0.9;
+    transform: translate(var(--ptn-converge-dx, 0.5em), var(--ptn-converge-dy, -0.4em)) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translate(0, 0) scale(0);
+  }
+}
+
+.ptn-converge__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-converge :is(.ptn-converge__ch, .ptn-converge__dot) {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-converge__ch { animation: none; opacity: 1; }
+  .ptn-converge__dot { animation: none; }
+}

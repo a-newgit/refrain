@@ -1,0 +1,21 @@
+{
+  "slug": "terminal",
+  "name": "Terminal",
+  "family": "text",
+  "summary": "Streamed chunks land on a monospace prompt line while a block cursor blinks until the output settles.",
+  "tags": ["streaming", "cursor", "prompt", "monospace"],
+  "complexity": "simple",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-terminal__cursor", "role": "cursor-blink", "duration": 820, "easing": "steps(2, jump-none)", "iterations": "infinite", "refDuration": 800 },
+    { "selector": ".ptn-terminal__chunk", "role": "chunk-reveal", "duration": 180, "easing": "ease-out", "iterations": 1, "dynamic": true }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 63.9 },
+  "reference": { "site": "generative-loaders", "key": "text/terminal" },
+  "a11y": { "live": "polite" },
+  "order": 10
+}

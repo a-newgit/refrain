@@ -1,0 +1,20 @@
+{
+  "slug": "tracking",
+  "name": "Tracking",
+  "family": "text",
+  "summary": "New characters slide in from the right, slightly stretched, and settle into place like tracking tightening.",
+  "tags": ["streaming", "character", "slide", "letter-spacing"],
+  "complexity": "simple",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-tracking__ch", "role": "char-settle", "duration": 290, "easing": "cubic-bezier(0.2, 0.6, 0.25, 1)", "iterations": 1, "dynamic": true, "refDuration": 280 }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 16.8 },
+  "reference": { "site": "generative-loaders", "key": "text/tracking" },
+  "a11y": { "live": "polite" },
+  "order": 14
+}

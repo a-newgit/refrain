@@ -1,0 +1,21 @@
+{
+  "slug": "converge",
+  "name": "Converge",
+  "family": "text",
+  "summary": "Each streamed character unblurs into place while three small motes converge on the glyph and vanish.",
+  "tags": ["streaming", "particles", "blur", "character"],
+  "complexity": "complex",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-converge__ch", "role": "char-reveal", "duration": 280, "easing": "ease", "iterations": 1, "dynamic": true },
+    { "selector": ".ptn-converge__dot", "role": "mote-converge", "duration": 240, "easing": "ease", "iterations": 1, "dynamic": true }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 21.7 },
+  "reference": { "site": "generative-loaders", "key": "text/coalesce" },
+  "a11y": { "live": "polite" },
+  "order": 15
+}

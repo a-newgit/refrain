@@ -1,0 +1,20 @@
+{
+  "slug": "wave",
+  "name": "Wave",
+  "family": "text",
+  "summary": "New characters rise and fade into place, the stagger rolling through each word like a wave.",
+  "tags": ["streaming", "stagger", "rise", "character"],
+  "complexity": "simple",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-wave__ch", "role": "char-rise", "duration": 300, "easing": "cubic-bezier(0.22, 0.61, 0.35, 1)", "iterations": 1, "refDuration": 280, "dynamic": true }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 15.7 },
+  "reference": { "site": "generative-loaders", "key": "text/wave" },
+  "a11y": { "live": "polite" },
+  "order": 11
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "skeleton",
+  "name": "Skeleton",
+  "family": "text",
+  "summary": "Placeholder bars shimmer until text arrives; each streamed chunk rises in and sharpens.",
+  "tags": ["streaming", "placeholder", "shimmer", "chunk"],
+  "complexity": "simple",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-skeleton__bar", "role": "bar-shimmer", "duration": 1450, "easing": "linear", "iterations": "infinite", "refDuration": 1400 },
+    { "selector": ".ptn-skeleton__chunk", "role": "chunk-rise", "duration": 260, "easing": "cubic-bezier(0.2, 0.65, 0.3, 1)", "iterations": 1, "refDuration": 240, "dynamic": true }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 40.3 },
+  "reference": { "site": "generative-loaders", "key": "text/skeleton" },
+  "a11y": { "live": "polite" },
+  "order": 3
+}

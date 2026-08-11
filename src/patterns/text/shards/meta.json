@@ -1,0 +1,20 @@
+{
+  "slug": "shards",
+  "name": "Shards",
+  "family": "text",
+  "summary": "Each streamed character lands as four offset ghost copies that slide into register while fading up.",
+  "tags": ["streaming", "ghost", "multi-exposure", "character"],
+  "complexity": "complex",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-shards__frag", "role": "shard-settle", "duration": 300, "easing": "cubic-bezier(0.2, 0.65, 0.35, 1)", "iterations": 1, "refDuration": 280, "dynamic": true }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 58.7 },
+  "reference": { "site": "generative-loaders", "key": "text/fragments" },
+  "a11y": { "live": "polite" },
+  "order": 16
+}

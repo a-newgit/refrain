@@ -1,0 +1,33 @@
+.ptn-wipe {
+  margin: 0;
+  max-width: 34em;
+  font-size: 0.9375em;
+  line-height: 1.6;
+  min-height: 3.2em;
+}
+
+.ptn-wipe__chunk {
+  animation: ptn-wipe-in calc(250ms * var(--ptn-tempo, 1)) cubic-bezier(0.25, 0.6, 0.3, 1) both;
+}
+
+@keyframes ptn-wipe-in {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+.ptn-wipe__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-wipe .ptn-wipe__chunk {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-wipe__chunk { animation: none; }
+}

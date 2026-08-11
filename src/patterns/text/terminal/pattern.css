@@ -1,0 +1,58 @@
+.ptn-terminal {
+  margin: 0;
+  max-width: 34em;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.875em;
+  line-height: 1.65;
+  min-height: 3.3em;
+}
+
+.ptn-terminal__prompt {
+  color: color-mix(in srgb, currentColor 55%, transparent);
+}
+
+.ptn-terminal__chunk {
+  opacity: 0;
+  animation: ptn-terminal-in calc(180ms * var(--ptn-tempo, 1)) ease-out forwards;
+}
+
+.ptn-terminal__cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1.05em;
+  margin-left: 0.12em;
+  vertical-align: -0.18em;
+  background: currentColor;
+  animation: ptn-terminal-blink calc(820ms * var(--ptn-tempo, 1)) steps(2, jump-none) infinite;
+}
+
+.ptn-terminal[data-ptn-settled] .ptn-terminal__cursor {
+  visibility: hidden;
+}
+
+@keyframes ptn-terminal-in {
+  to { opacity: 1; }
+}
+
+@keyframes ptn-terminal-blink {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+.ptn-terminal__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-terminal :is(.ptn-terminal__chunk, .ptn-terminal__cursor) {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-terminal__chunk { animation: none; opacity: 1; }
+  .ptn-terminal__cursor { animation: none; }
+}

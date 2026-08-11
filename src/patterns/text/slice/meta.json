@@ -1,0 +1,20 @@
+{
+  "slug": "slice",
+  "name": "Slice",
+  "family": "text",
+  "summary": "Streamed characters reassemble from three horizontal strips that slide into register.",
+  "tags": ["streaming", "character", "strips", "clip"],
+  "complexity": "complex",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-slice__slice", "role": "slice-align", "duration": 290, "easing": "cubic-bezier(0.2, 0.6, 0.25, 1)", "iterations": 1, "dynamic": true, "refDuration": 280 }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 46.9 },
+  "reference": { "site": "generative-loaders", "key": "text/slice" },
+  "a11y": { "live": "polite" },
+  "order": 13
+}
