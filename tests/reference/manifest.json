@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-08-11T09:47:07.741Z",
+  "capturedAt": "2026-08-11T10:06:42.559Z",
   "viewport": "1440x2400",
   "entries": {
     "generative-loaders/text/decode": {
@@ -92,58 +92,14 @@
           "tag": "i",
           "size": 11,
           "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 260,
-          "delay": 20,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "b",
-          "size": 11,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 160,
-          "delay": 20,
-          "iterations": 1,
-          "easing": "ease-out",
-          "direction": "normal",
-          "tag": "i",
-          "size": 11,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 260,
-          "delay": 25,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "b",
-          "size": 11,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 160,
-          "delay": 25,
-          "iterations": 1,
-          "easing": "ease-out",
-          "direction": "normal",
-          "tag": "i",
-          "size": 11,
-          "playState": "running"
         }
       ],
       "cadence": {
-        "mutations": 72,
-        "spanMs": 3508,
+        "mutations": 70,
+        "spanMs": 3516,
         "medianGapMs": 0,
-        "p90GapMs": 320.9,
-        "approxChars": 112
+        "p90GapMs": 322.1,
+        "approxChars": 106
       }
     },
     "generative-loaders/text/typewriter": {
@@ -163,9 +119,9 @@
       ],
       "cadence": {
         "mutations": 26,
-        "spanMs": 2256,
+        "spanMs": 2264,
         "medianGapMs": 0,
-        "p90GapMs": 322.2,
+        "p90GapMs": 324.5,
         "approxChars": 49
       }
     },
@@ -193,13 +149,24 @@
           "tag": "i",
           "size": 162,
           "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 240,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 289,
+          "playState": "running"
         }
       ],
       "cadence": {
         "mutations": 6,
-        "spanMs": 1246,
+        "spanMs": 1242,
         "medianGapMs": 0,
-        "p90GapMs": 1245.7,
+        "p90GapMs": 1241.9,
         "approxChars": 50
       }
     },
@@ -214,7 +181,7 @@
           "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
           "direction": "normal",
           "tag": "span",
-          "size": 6,
+          "size": 10,
           "playState": "running"
         },
         {
@@ -236,7 +203,7 @@
           "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
           "direction": "normal",
           "tag": "span",
-          "size": 10,
+          "size": 4,
           "playState": "running"
         },
         {
@@ -249,153 +216,7 @@
           "tag": "span",
           "size": 10,
           "playState": "running"
-        }
-      ],
-      "cadence": {
-        "mutations": 28,
-        "spanMs": 3510,
-        "medianGapMs": 0,
-        "p90GapMs": 324.3,
-        "approxChars": 56
-      }
-    },
-    "generative-loaders/text/focus": {
-      "url": "https://generativeloaders.com/#loaders",
-      "animations": [
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 10,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 10,
-          "playState": "running"
         },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 10,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 10,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 15,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 9,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 15,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 9,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 20,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 6,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 20,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 6,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 25,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 5,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 25,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 5,
-          "playState": "running"
-        }
-      ],
-      "cadence": {
-        "mutations": 26,
-        "spanMs": 2258,
-        "medianGapMs": 0,
-        "p90GapMs": 322,
-        "approxChars": 49
-      }
-    },
-    "generative-loaders/text/wipe": {
-      "url": "https://generativeloaders.com/#loaders",
-      "animations": [
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 0,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 0,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 240,
-          "delay": 0,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 289,
-          "playState": "running"
-        }
-      ],
-      "cadence": {
-        "mutations": 28,
-        "spanMs": 3837,
-        "medianGapMs": 0,
-        "p90GapMs": 325,
-        "approxChars": 215
-      }
-    },
-    "generative-loaders/text/flip": {
-      "url": "https://generativeloaders.com/#loaders",
-      "animations": [
         {
           "name": "Animation",
           "duration": 280,
@@ -443,58 +264,157 @@
       ],
       "cadence": {
         "mutations": 30,
-        "spanMs": 3837,
+        "spanMs": 3833,
         "medianGapMs": 0,
-        "p90GapMs": 327.4,
+        "p90GapMs": 324.6,
         "approxChars": 61
       }
     },
-    "generative-loaders/text/redact": {
+    "generative-loaders/text/focus": {
       "url": "https://generativeloaders.com/#loaders",
       "animations": [
         {
           "name": "Animation",
-          "duration": 420,
-          "delay": 80,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 42,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 420,
-          "delay": 80,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 42,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 480,
+          "duration": 280,
           "delay": 0,
           "iterations": 1,
           "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
           "direction": "normal",
-          "tag": "i",
-          "size": 31,
+          "tag": "span",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 5,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 5,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 5,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 5,
           "playState": "running"
         }
       ],
       "cadence": {
-        "mutations": 21,
-        "spanMs": 2269,
+        "mutations": 26,
+        "spanMs": 2257,
         "medianGapMs": 0,
-        "p90GapMs": 325.8,
-        "approxChars": 196
+        "p90GapMs": 322.2,
+        "approxChars": 49
       }
     },
-    "generative-loaders/text/line-by-line": {
+    "generative-loaders/text/wipe": {
       "url": "https://generativeloaders.com/#loaders",
       "animations": [
         {
@@ -513,8 +433,176 @@
         "mutations": 28,
         "spanMs": 3829,
         "medianGapMs": 0,
-        "p90GapMs": 324,
+        "p90GapMs": 323.2,
         "approxChars": 202
+      }
+    },
+    "generative-loaders/text/flip": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 5,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 30,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 35,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 5,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 28,
+        "spanMs": 3517,
+        "medianGapMs": 0,
+        "p90GapMs": 325.4,
+        "approxChars": 54
+      }
+    },
+    "generative-loaders/text/redact": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 420,
+          "delay": 80,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 87,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 420,
+          "delay": 80,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 87,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 480,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 21,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 24,
+        "spanMs": 3516,
+        "medianGapMs": 0,
+        "p90GapMs": 325.3,
+        "approxChars": 246
+      }
+    },
+    "generative-loaders/text/line-by-line": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 240,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 289,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 26,
+        "spanMs": 3509,
+        "medianGapMs": 0,
+        "p90GapMs": 324.2,
+        "approxChars": 196
       }
     },
     "generative-loaders/text/terminal": {
@@ -530,25 +618,14 @@
           "tag": "i",
           "size": 10,
           "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 180,
-          "delay": 0,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "span",
-          "size": 83,
-          "playState": "running"
         }
       ],
       "cadence": {
-        "mutations": 26,
-        "spanMs": 3508,
+        "mutations": 29,
+        "spanMs": 3837,
         "medianGapMs": 0,
-        "p90GapMs": 324.5,
-        "approxChars": 223
+        "p90GapMs": 326.2,
+        "approxChars": 245
       }
     },
     "generative-loaders/text/wave": {
@@ -595,7 +672,7 @@
           "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
           "direction": "normal",
           "tag": "span",
-          "size": 10,
+          "size": 9,
           "playState": "running"
         },
         {
@@ -639,7 +716,7 @@
           "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
           "direction": "normal",
           "tag": "span",
-          "size": 10,
+          "size": 9,
           "playState": "running"
         },
         {
@@ -656,9 +733,9 @@
       ],
       "cadence": {
         "mutations": 27,
-        "spanMs": 3516,
+        "spanMs": 3512,
         "medianGapMs": 0,
-        "p90GapMs": 325.4,
+        "p90GapMs": 325.2,
         "approxChars": 55
       }
     },
@@ -667,7 +744,7 @@
       "animations": [],
       "cadence": {
         "mutations": 267,
-        "spanMs": 3516,
+        "spanMs": 3515,
         "medianGapMs": 0,
         "p90GapMs": 0,
         "approxChars": 49
@@ -679,56 +756,12 @@
         {
           "name": "Animation",
           "duration": 280,
-          "delay": 0,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "i",
-          "size": 9,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 10,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "i",
-          "size": 9,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
           "delay": 20,
           "iterations": 1,
           "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
           "direction": "normal",
           "tag": "i",
-          "size": 9,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 5,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "i",
-          "size": 6,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 15,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "i",
-          "size": 6,
+          "size": 4,
           "playState": "running"
         },
         {
@@ -739,18 +772,7 @@
           "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
           "direction": "normal",
           "tag": "i",
-          "size": 6,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 10,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "i",
-          "size": 6,
+          "size": 10,
           "playState": "running"
         },
         {
@@ -761,7 +783,7 @@
           "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
           "direction": "normal",
           "tag": "i",
-          "size": 6,
+          "size": 10,
           "playState": "running"
         },
         {
@@ -772,18 +794,7 @@
           "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
           "direction": "normal",
           "tag": "i",
-          "size": 6,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 15,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "i",
-          "size": 4,
+          "size": 10,
           "playState": "running"
         },
         {
@@ -794,7 +805,7 @@
           "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
           "direction": "normal",
           "tag": "i",
-          "size": 4,
+          "size": 9,
           "playState": "running"
         },
         {
@@ -805,7 +816,7 @@
           "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
           "direction": "normal",
           "tag": "i",
-          "size": 4,
+          "size": 9,
           "playState": "running"
         },
         {
@@ -840,47 +851,14 @@
           "tag": "i",
           "size": 9,
           "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 25,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "i",
-          "size": 10,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 35,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "i",
-          "size": 10,
-          "playState": "running"
-        },
-        {
-          "name": "Animation",
-          "duration": 280,
-          "delay": 45,
-          "iterations": 1,
-          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
-          "direction": "normal",
-          "tag": "i",
-          "size": 10,
-          "playState": "running"
         }
       ],
       "cadence": {
         "mutations": 30,
-        "spanMs": 3834,
+        "spanMs": 3835,
         "medianGapMs": 0,
-        "p90GapMs": 325.5,
-        "approxChars": 174
+        "p90GapMs": 327.6,
+        "approxChars": 180
       }
     },
     "generative-loaders/text/tracking": {
@@ -954,11 +932,11 @@
         }
       ],
       "cadence": {
-        "mutations": 29,
-        "spanMs": 3842,
+        "mutations": 28,
+        "spanMs": 3517,
         "medianGapMs": 0,
-        "p90GapMs": 324.8,
-        "approxChars": 65
+        "p90GapMs": 325,
+        "approxChars": 59
       }
     },
     "generative-loaders/text/coalesce": {
@@ -966,7 +944,7 @@
       "animations": [],
       "cadence": {
         "mutations": 140,
-        "spanMs": 2265,
+        "spanMs": 2261,
         "medianGapMs": 0,
         "p90GapMs": 0,
         "approxChars": 49
@@ -1197,11 +1175,2374 @@
         }
       ],
       "cadence": {
-        "mutations": 30,
-        "spanMs": 3841,
+        "mutations": 28,
+        "spanMs": 3509,
         "medianGapMs": 0,
-        "p90GapMs": 325,
-        "approxChars": 238
+        "p90GapMs": 324.2,
+        "approxChars": 206
+      }
+    },
+    "generative-loaders/inline/glyph": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-glyph",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-glyph",
+          "duration": 1200,
+          "delay": -110,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-glyph",
+          "duration": 1200,
+          "delay": -220,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-glyph",
+          "duration": 1200,
+          "delay": -330,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-glyph",
+          "duration": 1200,
+          "delay": -440,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 5,
+          "playState": "running"
+        },
+        {
+          "name": "il-glyph",
+          "duration": 1200,
+          "delay": -550,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 7,
+          "playState": "running"
+        },
+        {
+          "name": "il-glyph",
+          "duration": 1200,
+          "delay": -660,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 7,
+          "playState": "running"
+        },
+        {
+          "name": "il-glyph",
+          "duration": 1200,
+          "delay": -770,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 7,
+          "playState": "running"
+        },
+        {
+          "name": "il-glyph",
+          "duration": 1200,
+          "delay": -880,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 5,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/matrix": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -520,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -398,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -276,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -414.00000000000006,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -552,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -430,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -308,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -186,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -324,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -462,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -340,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -218,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -96,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -234,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -372,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -510,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -388,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -266,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -404,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -542,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -680,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -558,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -436,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -574.0000000000001,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-matrix",
+          "duration": 1200,
+          "delay": -712,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/orbit": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-turn",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 37,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/ripple": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-ripple",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 14,
+          "playState": "running"
+        },
+        {
+          "name": "il-ripple",
+          "duration": 1200,
+          "delay": -399.99999999999994,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 23,
+          "playState": "running"
+        },
+        {
+          "name": "il-ripple",
+          "duration": 1200,
+          "delay": -799.9999999999999,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/signal": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-signal",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-signal",
+          "duration": 1200,
+          "delay": -120,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-signal",
+          "duration": 1200,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-signal",
+          "duration": 1200,
+          "delay": -360,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-signal",
+          "duration": 1200,
+          "delay": -480,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/spark": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-spark",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 18,
+          "playState": "running"
+        },
+        {
+          "name": "il-spark",
+          "duration": 1200,
+          "delay": -408.00000000000006,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 5,
+          "playState": "running"
+        },
+        {
+          "name": "il-spark",
+          "duration": 1200,
+          "delay": -804,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/rotor": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-rotor",
+          "duration": 1680,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 39,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/pixel-drift": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -100,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 5,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -200,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -300.00000000000006,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -100,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 5,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -200,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -300.00000000000006,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -400,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -200,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -300.00000000000006,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -400,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -500,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -300.00000000000006,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -400,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -500,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-pixel-drift",
+          "duration": 1200,
+          "delay": -600.0000000000001,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/chomp": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-chomp",
+          "duration": 672,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "b",
+          "size": 13,
+          "playState": "running"
+        },
+        {
+          "name": "il-chomp-lower",
+          "duration": 672,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "b",
+          "size": 13,
+          "playState": "running"
+        },
+        {
+          "name": "il-chomp-dot",
+          "duration": 1380,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-chomp-dot",
+          "duration": 1380,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-chomp-dot",
+          "duration": 1380,
+          "delay": -480,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-chomp-dot",
+          "duration": 1380,
+          "delay": -720,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/snake": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-snake",
+          "duration": 2160,
+          "delay": -2160,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-snake",
+          "duration": 2160,
+          "delay": -2069.28,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-snake",
+          "duration": 2160,
+          "delay": -1978.5600000000004,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-snake",
+          "duration": 2160,
+          "delay": -1887.8400000000001,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-snake",
+          "duration": 2160,
+          "delay": -1797.1200000000001,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-snake",
+          "duration": 2160,
+          "delay": -1706.4,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-snake",
+          "duration": 2160,
+          "delay": -1615.68,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-snake-food",
+          "duration": 2160,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "b",
+          "size": 2,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/fold": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-fold",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "il-fold",
+          "duration": 1200,
+          "delay": -180,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "il-fold",
+          "duration": 1200,
+          "delay": -360,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 12,
+          "playState": "running"
+        },
+        {
+          "name": "il-fold",
+          "duration": 1200,
+          "delay": -540,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 13,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/gravity": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-gravity-warp",
+          "duration": 2160,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 28,
+          "playState": "running"
+        },
+        {
+          "name": "il-gravity",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-gravity",
+          "duration": 1200,
+          "delay": -190,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-gravity",
+          "duration": 1200,
+          "delay": -380,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 0,
+          "playState": "running"
+        },
+        {
+          "name": "il-gravity",
+          "duration": 1200,
+          "delay": -570.0000000000001,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 0,
+          "playState": "running"
+        },
+        {
+          "name": "il-gravity",
+          "duration": 1200,
+          "delay": -760,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-gravity-core",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "b",
+          "size": 7,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/domino": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-domino",
+          "duration": 1380,
+          "delay": -414.00000000000006,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 5,
+          "playState": "running"
+        },
+        {
+          "name": "il-domino",
+          "duration": 1380,
+          "delay": -276,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-domino",
+          "duration": 1380,
+          "delay": -138,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-domino",
+          "duration": 1380,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/aperture": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-aperture-turn",
+          "duration": 2400,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 32,
+          "playState": "running"
+        },
+        {
+          "name": "il-aperture",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 13,
+          "playState": "running"
+        },
+        {
+          "name": "il-aperture",
+          "duration": 1200,
+          "delay": -80,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 5,
+          "playState": "running"
+        },
+        {
+          "name": "il-aperture",
+          "duration": 1200,
+          "delay": -160,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "il-aperture",
+          "duration": 1200,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "il-aperture",
+          "duration": 1200,
+          "delay": -320,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "il-aperture",
+          "duration": 1200,
+          "delay": -400,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 8,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/dot-pulse": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-dot-pulse",
+          "duration": 1200,
+          "delay": -539.9999999999999,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-dot-pulse",
+          "duration": 1200,
+          "delay": -360,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 5,
+          "playState": "running"
+        },
+        {
+          "name": "il-dot-pulse",
+          "duration": 1200,
+          "delay": -180,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-dot-pulse",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/vortex": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-vortex-turn",
+          "duration": 3840,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 2,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -125,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -250,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -375,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -500,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -625,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -750,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -875,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -120,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -203.33333333333331,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -286.66666666666663,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -370,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -453.3333333333333,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -536.6666666666666,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -620,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -703.3333333333334,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -786.6666666666666,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -870,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -953.3333333333334,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -1036.6666666666665,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -302.5,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -365,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -427.5,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -490,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -552.5,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -615,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -677.5,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -740,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -802.5,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -865,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -927.5,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -990,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -1052.5,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -1115,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-dot",
+          "duration": 1200,
+          "delay": -1177.5,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "il-vortex-core",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "b",
+          "size": 3,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/halo": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "il-halo-drift",
+          "duration": 2880,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 28,
+          "playState": "running"
+        },
+        {
+          "name": "il-halo",
+          "duration": 1200,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-halo",
+          "duration": 1200,
+          "delay": -126,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 5,
+          "playState": "running"
+        },
+        {
+          "name": "il-halo",
+          "duration": 1200,
+          "delay": -252,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-halo",
+          "duration": 1200,
+          "delay": -378,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "il-halo",
+          "duration": 1200,
+          "delay": -504,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "il-halo",
+          "duration": 1200,
+          "delay": -630,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 5,
+          "playState": "running"
+        },
+        {
+          "name": "il-halo",
+          "duration": 1200,
+          "delay": -756,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 3,
+          "playState": "running"
+        },
+        {
+          "name": "il-halo",
+          "duration": 1200,
+          "delay": -882,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        }
+      ]
+    },
+    "generative-loaders/inline/count-up": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": []
+    },
+    "generative-loaders/image/skeleton": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "iml-skeleton",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "b",
+          "size": 61,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 4,
+        "spanMs": 2856,
+        "medianGapMs": 914.1,
+        "p90GapMs": 1635.6,
+        "approxChars": 0
+      }
+    },
+    "generative-loaders/image/bands": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "iml-band",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 126,
+          "playState": "running"
+        },
+        {
+          "name": "iml-band",
+          "duration": 2350,
+          "delay": -188,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 126,
+          "playState": "running"
+        },
+        {
+          "name": "iml-band",
+          "duration": 2350,
+          "delay": -376,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 121,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 4,
+        "spanMs": 2856,
+        "medianGapMs": 905.6,
+        "p90GapMs": 1640.7,
+        "approxChars": 0
+      }
+    },
+    "generative-loaders/image/tiles": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -120,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -120,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -360,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -360,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -360,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -360,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -120,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -240,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        },
+        {
+          "name": "iml-tile",
+          "duration": 2350,
+          "delay": -120,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 29,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 3,
+        "spanMs": 1219,
+        "medianGapMs": 914.7,
+        "p90GapMs": 914.7,
+        "approxChars": 0
+      }
+    },
+    "generative-loaders/image/scan": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "iml-scan-fill",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 127,
+          "playState": "running"
+        },
+        {
+          "name": "iml-scan-line",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "b",
+          "size": 127,
+          "playState": "running"
+        },
+        {
+          "name": "iml-scan-frame",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "em",
+          "size": 95,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 3,
+        "spanMs": 1216,
+        "medianGapMs": 906.5,
+        "p90GapMs": 906.5,
+        "approxChars": 0
+      }
+    },
+    "generative-loaders/image/pixel-grid": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [],
+      "cadence": {
+        "mutations": 4,
+        "spanMs": 3518,
+        "medianGapMs": 905.7,
+        "p90GapMs": 2304.3,
+        "approxChars": 0
+      }
+    },
+    "generative-loaders/image/resolution": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [],
+      "cadence": {
+        "mutations": 3,
+        "spanMs": 2612,
+        "medianGapMs": 2304.7,
+        "p90GapMs": 2304.7,
+        "approxChars": 0
+      }
+    },
+    "generative-loaders/image/coalesce": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [],
+      "cadence": {
+        "mutations": 3,
+        "spanMs": 2613,
+        "medianGapMs": 2301.7,
+        "p90GapMs": 2301.7,
+        "approxChars": 0
+      }
+    },
+    "generative-loaders/image/diffusion": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [],
+      "cadence": {
+        "mutations": 2,
+        "spanMs": 2302,
+        "medianGapMs": 2301.5,
+        "p90GapMs": 2301.5,
+        "approxChars": 0
+      }
+    },
+    "generative-loaders/image/raster": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "image-resolve-raster",
+          "duration": 682.5000000000001,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 150,
+          "playState": "finished"
+        },
+        {
+          "name": "image-resolve-raster",
+          "duration": 682.5000000000001,
+          "delay": 18.000000000000004,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 150,
+          "playState": "finished"
+        },
+        {
+          "name": "image-resolve-raster",
+          "duration": 682.5000000000001,
+          "delay": 36.00000000000001,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 150,
+          "playState": "running"
+        },
+        {
+          "name": "image-resolve-raster",
+          "duration": 682.5000000000001,
+          "delay": 54.00000000000001,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 150,
+          "playState": "running"
+        },
+        {
+          "name": "image-resolve-raster",
+          "duration": 682.5000000000001,
+          "delay": 72.00000000000001,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 149,
+          "playState": "running"
+        },
+        {
+          "name": "image-resolve-raster",
+          "duration": 682.5000000000001,
+          "delay": 90.00000000000001,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 149,
+          "playState": "running"
+        },
+        {
+          "name": "image-resolve-raster",
+          "duration": 682.5000000000001,
+          "delay": 108.00000000000001,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 148,
+          "playState": "running"
+        },
+        {
+          "name": "image-resolve-raster",
+          "duration": 682.5000000000001,
+          "delay": 126,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 147,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 2,
+        "spanMs": 1639,
+        "medianGapMs": 1638.8,
+        "p90GapMs": 1638.8,
+        "approxChars": 0
+      }
+    },
+    "generative-loaders/image/bloom": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "iml-bloom-ring",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 30,
+          "playState": "running"
+        },
+        {
+          "name": "iml-bloom-fill",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "b",
+          "size": 30,
+          "playState": "running"
+        },
+        {
+          "name": "iml-bloom-core",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "em",
+          "size": 12,
+          "playState": "running"
+        },
+        {
+          "name": "image-resolve-bloom",
+          "duration": 1050,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 154,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.65, 0, 0.35, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 149,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 3,
+        "spanMs": 2557,
+        "medianGapMs": 1650.9,
+        "p90GapMs": 1650.9,
+        "approxChars": 0
+      }
+    },
+    "generative-loaders/image/focus": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "iml-focus",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 134,
+          "playState": "running"
+        },
+        {
+          "name": "iml-focus",
+          "duration": 2350,
+          "delay": -164.50000000000003,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 94,
+          "playState": "running"
+        },
+        {
+          "name": "iml-focus",
+          "duration": 2350,
+          "delay": -329.00000000000006,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 52,
+          "playState": "running"
+        },
+        {
+          "name": "iml-focus-core",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "b",
+          "size": 23,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 4,
+        "spanMs": 2860,
+        "medianGapMs": 913.9,
+        "p90GapMs": 1642.3,
+        "approxChars": 0
+      }
+    },
+    "generative-loaders/image/shutter": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "iml-shutter-panel",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 63,
+          "playState": "running"
+        },
+        {
+          "name": "iml-shutter-panel",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 63,
+          "playState": "running"
+        },
+        {
+          "name": "iml-shutter-seam",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "b",
+          "size": 1,
+          "playState": "running"
+        },
+        {
+          "name": "iml-shutter-mark",
+          "duration": 2350,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "em",
+          "size": 94,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 3,
+        "spanMs": 1158,
+        "medianGapMs": 933.9,
+        "p90GapMs": 933.9,
+        "approxChars": 0
       }
     },
     "generative-loaders/__speed-check": {
@@ -1713,7 +4054,7 @@
           "direction": "normal",
           "tag": "span",
           "size": 44,
-          "playState": "finished"
+          "playState": "running"
         },
         {
           "name": "stream-in",
@@ -1806,9 +4147,9 @@
       ],
       "cadence": {
         "mutations": 58,
-        "spanMs": 1584,
+        "spanMs": 1596,
         "medianGapMs": 0,
-        "p90GapMs": 57,
+        "p90GapMs": 58,
         "approxChars": 173
       },
       "transitions": [
@@ -2016,7 +4357,7 @@
           "easing": "linear",
           "direction": "normal",
           "tag": "svg",
-          "size": 32,
+          "size": 33,
           "playState": "running"
         },
         {
@@ -2146,9 +4487,9 @@
       ],
       "cadence": {
         "mutations": 6,
-        "spanMs": 2003,
+        "spanMs": 2001,
         "medianGapMs": 0,
-        "p90GapMs": 1201.4,
+        "p90GapMs": 1200.5,
         "approxChars": 65
       },
       "transitions": [
@@ -2538,9 +4879,9 @@
       ],
       "cadence": {
         "mutations": 17,
-        "spanMs": 1611,
+        "spanMs": 1608,
         "medianGapMs": 0,
-        "p90GapMs": 242,
+        "p90GapMs": 241.8,
         "approxChars": 202
       },
       "transitions": [
@@ -3240,8 +5581,8 @@
       ],
       "cadence": {
         "mutations": 183,
-        "spanMs": 7957,
-        "medianGapMs": 34.7,
+        "spanMs": 7956,
+        "medianGapMs": 34.2,
         "p90GapMs": 100.1,
         "approxChars": 966
       }

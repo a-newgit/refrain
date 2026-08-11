@@ -102,10 +102,10 @@ async function captureGenerativeLoaders(browser, manifest) {
         continue;
       }
 
-      // cards are article.loader-card with a <strong> name
+      // cards are article.{loader,inline,image}-card with a <strong> name
       const cards = await page.evaluate(() => {
         const out = [];
-        document.querySelectorAll("article.loader-card").forEach((card, i) => {
+        document.querySelectorAll('article[class*="-card"]').forEach((card, i) => {
           const nameEl = card.querySelector("strong");
           const name = nameEl ? nameEl.textContent.trim() : `card-${i}`;
           const marker = "cap-" + i + "-" + name.toLowerCase().replace(/[^a-z]+/g, "");
