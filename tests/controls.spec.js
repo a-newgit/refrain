@@ -8,6 +8,19 @@ const { inventory } = require("./helpers/inventory");
 
 const TEMPO = 2 / 3; // the site's 1.5× speed setting
 
+// The manual theme toggle must cascade into embedded demos even when it
+// disagrees with the OS preference (light-dark() re-resolution bug guard).
+test("site theme toggle cascades into ui demos", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "light" });
+  await page.goto("/ui/decision-card/");
+  const bg = () =>
+    page.$eval(".stage [data-ptn-demo] > *", (el) => getComputedStyle(el).backgroundColor);
+  await page.evaluate(() => (document.documentElement.dataset.theme = "dark"));
+  expect(await bg()).not.toBe("rgb(255, 255, 255)");
+  await page.evaluate(() => (document.documentElement.dataset.theme = "light"));
+  expect(await bg()).toBe("rgb(255, 255, 255)");
+});
+
 for (const p of inventory()) {
   test(`controls: ${p.id}`, async ({ page }) => {
     await page.goto(p.url);

@@ -2,18 +2,48 @@
   "slug": "muncher",
   "name": "Muncher",
   "family": "inline",
-  "summary": "An arcade mouth chomps along a trail of drifting dots — an em-sized wait state for queued work.",
-  "tags": ["spinner", "dots", "arcade", "button", "css-only"],
+  "summary": "An arcade mouth chomps along a trail of drifting dots. An em-sized wait state for queued work.",
+  "tags": [
+    "spinner",
+    "dots",
+    "arcade",
+    "button",
+    "css-only"
+  ],
   "complexity": "medium",
   "js": false,
   "options": [
-    { "css": "--ptn-muncher-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+    {
+      "css": "--ptn-muncher-size",
+      "type": "string",
+      "default": "1.15em",
+      "desc": "Loader size: any CSS length. Defaults to text scale."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-muncher__dot", "role": "travel", "duration": 1420, "easing": "linear", "iterations": "infinite", "refDuration": 1380 },
-    { "selector": ".ptn-muncher__jaw--top", "role": "chomp", "duration": 690, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 672 }
+    {
+      "selector": ".ptn-muncher__dot",
+      "role": "travel",
+      "duration": 1420,
+      "easing": "linear",
+      "iterations": "infinite",
+      "refDuration": 1380
+    },
+    {
+      "selector": ".ptn-muncher__jaw--top",
+      "role": "chomp",
+      "duration": 690,
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "refDuration": 672
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "inline/chomp" },
-  "a11y": { "decorative": true },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "inline/chomp"
+  },
+  "a11y": {
+    "decorative": true
+  },
   "order": 9
 }

@@ -2,17 +2,41 @@
   "slug": "rain",
   "name": "Rain",
   "family": "inline",
-  "summary": "A 5×5 grid of dots pulses in rings from the center — an em-sized wait state for buttons and status rows.",
-  "tags": ["dots", "grid", "pulse", "spinner", "status", "css-only"],
+  "summary": "A 5×5 grid of dots pulses in rings from the center. An em-sized wait state for buttons and status rows.",
+  "tags": [
+    "dots",
+    "grid",
+    "pulse",
+    "spinner",
+    "status",
+    "css-only"
+  ],
   "complexity": "medium",
   "js": false,
   "options": [
-    { "css": "--ptn-rain-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+    {
+      "css": "--ptn-rain-size",
+      "type": "string",
+      "default": "1.15em",
+      "desc": "Loader size: any CSS length. Defaults to text scale."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-rain__drop--center", "role": "pulse", "duration": 1240, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 1200 }
+    {
+      "selector": ".ptn-rain__drop--center",
+      "role": "pulse",
+      "duration": 1240,
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "refDuration": 1200
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "inline/matrix" },
-  "a11y": { "decorative": true },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "inline/matrix"
+  },
+  "a11y": {
+    "decorative": true
+  },
   "order": 2
 }

@@ -9,7 +9,7 @@ const { workbenchPage } = require("../templates/workbench");
 const { highlight } = require("./highlight");
 
 const FAMILY_LEADS = {
-  ui: "Primitives for AI-native interfaces — streaming answers, reasoning traces, approvals, live task state.",
+  ui: "Primitives for AI-native interfaces: streaming answers, reasoning traces, approvals, live task state.",
   text: "Ways for streamed text to arrive. Each one animates only the newest characters, so long responses stay calm.",
   inline: "Glyph-scale loaders for buttons, status rows, and the wait before the first token.",
   image: "Square placeholders that hold the frame while an image generates.",
@@ -31,7 +31,7 @@ function renderPages({ patterns, artifacts, patternAssets, ctx }) {
     "index.html",
     page(ctx, {
       title: null,
-      description: "Hand-built interface patterns for AI products. Plain HTML, CSS, and JavaScript — copy, paste, own.",
+      description: "Hand-built interface patterns for AI products in plain HTML, CSS, and JavaScript. Copy, paste, own.",
       path: "/",
       current: "/",
       ...gridCtxDeps(patterns),
@@ -41,7 +41,7 @@ function renderPages({ patterns, artifacts, patternAssets, ctx }) {
         counts,
         family: null,
         heroTitle: "Interface patterns for AI products",
-        heroLead: "Hand-built patterns for the moments AI products share: waiting, streaming, thinking, deciding. Every demo is plain HTML, CSS, and JavaScript — copy it, paste it, own it.",
+        heroLead: "Hand-built patterns for the moments AI products share: waiting, streaming, thinking, deciding. Every demo is plain HTML, CSS, and JavaScript. Copy it, paste it, own it.",
       }),
     })
   );
@@ -104,6 +104,20 @@ function renderPages({ patterns, artifacts, patternAssets, ctx }) {
     })
   );
 
+  const WB_SLOTS = [
+    ["nav", "ui/workspace-nav"],
+    ["main", "ui/thread"],
+    ["side-a", "ui/task-list"],
+    ["side-b", "ui/decision-card"],
+    ["wide-a", "ui/diff-table"],
+    ["wide-b", "ui/insight-cards"],
+  ];
+  const bySlugKey = new Map(patterns.map((p) => [`${p.family}/${p.slug}`, p]));
+  const wbPanels = WB_SLOTS.filter(([, key]) => bySlugKey.has(key)).map(([slot, key]) => {
+    const p = bySlugKey.get(key);
+    return { slot, pattern: { ...p, demo: artifacts.get(p).demo } };
+  });
+  const wbPatterns = wbPanels.map(({ pattern }) => bySlugKey.get(`${pattern.family}/${pattern.slug}`));
   pages.set(
     "workbench/index.html",
     page(ctx, {
@@ -111,7 +125,8 @@ function renderPages({ patterns, artifacts, patternAssets, ctx }) {
       description: "The patterns composed into one working AI surface.",
       path: "/workbench/",
       current: "/workbench/",
-      body: workbenchPage(),
+      ...gridCtxDeps(wbPatterns),
+      body: workbenchPage({ panels: wbPanels }),
     })
   );
 

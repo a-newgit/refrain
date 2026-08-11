@@ -109,7 +109,7 @@
 
 .ptn-highlight-actions__act[aria-pressed="true"],
 .ptn-highlight-actions__item[aria-pressed="true"] {
-  background: color-mix(in srgb, var(--ptn-accent) 14%, transparent);
+  background: color-mix(in srgb, var(--ptn-accent) 6%, transparent);
   color: var(--ptn-accent);
 }
 

@@ -2,17 +2,45 @@
   "slug": "insight-cards",
   "name": "Insight Cards",
   "family": "ui",
-  "summary": "A paged deck of agent findings — metric chips, a delta table, and a scrubbable trend snapshot.",
-  "tags": ["insight", "carousel", "metrics", "chart", "analysis", "deltas"],
+  "summary": "A paged deck of agent findings. Metric chips, a delta table, and a scrubbable trend snapshot.",
+  "tags": [
+    "insight",
+    "carousel",
+    "metrics",
+    "chart",
+    "analysis",
+    "deltas"
+  ],
   "complexity": "complex",
   "js": true,
-  "helpers": ["ticker"],
+  "helpers": [
+    "ticker"
+  ],
   "options": [],
   "animations": [
-    { "selector": ".ptn-insight-cards", "role": "entrance", "duration": 640, "easing": "linear", "iterations": 1, "refDuration": 600 },
-    { "selector": ".ptn-insight-cards__line", "role": "chart-draw", "duration": 700, "easing": "ease-out", "iterations": 1, "refDuration": 600 }
+    {
+      "selector": ".ptn-insight-cards",
+      "role": "entrance",
+      "duration": 640,
+      "easing": "linear",
+      "iterations": 1,
+      "refDuration": 600
+    },
+    {
+      "selector": ".ptn-insight-cards__line",
+      "role": "chart-draw",
+      "duration": 700,
+      "easing": "ease-out",
+      "iterations": 1,
+      "refDuration": 600
+    }
   ],
-  "reference": { "site": "beautiful-ui", "key": "insight-cards" },
-  "a11y": { "status": "page changes and actions announced" },
+  "reference": {
+    "site": "beautiful-ui",
+    "key": "insight-cards"
+  },
+  "a11y": {
+    "status": "page changes and actions announced"
+  },
   "order": 16
 }

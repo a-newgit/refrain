@@ -3,17 +3,44 @@
   "name": "Mosaic",
   "family": "image",
   "summary": "Sixteen tiles scatter off-grid, soften, and drift home in a diagonal wave while the image generates.",
-  "tags": ["grid", "mosaic", "pixels", "drift", "css-only"],
+  "tags": [
+    "grid",
+    "mosaic",
+    "pixels",
+    "drift",
+    "css-only"
+  ],
   "complexity": "medium",
   "js": false,
   "options": [
-    { "css": "--ptn-mosaic-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
-    { "css": "--ptn-mosaic-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+    {
+      "css": "--ptn-mosaic-size",
+      "type": "string",
+      "default": "10rem",
+      "desc": "Frame size: any CSS length."
+    },
+    {
+      "css": "--ptn-mosaic-radius",
+      "type": "string",
+      "default": "10%",
+      "desc": "Corner radius of the frame."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-mosaic__cell", "role": "drift", "duration": 2300, "easing": "cubic-bezier(0.65, 0, 0.35, 1)", "iterations": "infinite" }
+    {
+      "selector": ".ptn-mosaic__cell",
+      "role": "drift",
+      "duration": 2300,
+      "easing": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "iterations": "infinite"
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "image/pixel-grid" },
-  "a11y": { "status": "Generating image" },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "image/pixel-grid"
+  },
+  "a11y": {
+    "status": "Generating image"
+  },
   "order": 5
 }

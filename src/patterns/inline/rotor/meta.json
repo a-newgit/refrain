@@ -2,17 +2,41 @@
   "slug": "rotor",
   "name": "Rotor",
   "family": "inline",
-  "summary": "Three rings spoked to a hub turn in uneven lunges — an em-sized mechanical wait state for buttons and status rows.",
-  "tags": ["spinner", "gear", "mechanism", "button", "status", "css-only"],
+  "summary": "Three rings spoked to a hub turn in uneven lunges. An em-sized mechanical wait state for buttons and status rows.",
+  "tags": [
+    "spinner",
+    "gear",
+    "mechanism",
+    "button",
+    "status",
+    "css-only"
+  ],
   "complexity": "medium",
   "js": false,
   "options": [
-    { "css": "--ptn-rotor-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+    {
+      "css": "--ptn-rotor-size",
+      "type": "string",
+      "default": "1.15em",
+      "desc": "Loader size: any CSS length. Defaults to text scale."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-rotor__gear", "role": "spin", "duration": 1740, "easing": "cubic-bezier(0.6, 0.05, 0.35, 0.95)", "iterations": "infinite", "refDuration": 1680 }
+    {
+      "selector": ".ptn-rotor__gear",
+      "role": "spin",
+      "duration": 1740,
+      "easing": "cubic-bezier(0.6, 0.05, 0.35, 0.95)",
+      "iterations": "infinite",
+      "refDuration": 1680
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "inline/rotor" },
-  "a11y": { "decorative": true },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "inline/rotor"
+  },
+  "a11y": {
+    "decorative": true
+  },
   "order": 7
 }

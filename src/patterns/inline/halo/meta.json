@@ -3,17 +3,47 @@
   "name": "Halo",
   "family": "inline",
   "summary": "Eight dots hold a wide ring while a bright pulse travels around it and the whole halo sways a few degrees.",
-  "tags": ["spinner", "ring", "dots", "pulse", "css-only"],
+  "tags": [
+    "spinner",
+    "ring",
+    "dots",
+    "pulse",
+    "css-only"
+  ],
   "complexity": "medium",
   "js": false,
   "options": [
-    { "css": "--ptn-halo-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+    {
+      "css": "--ptn-halo-size",
+      "type": "string",
+      "default": "1.15em",
+      "desc": "Loader size: any CSS length. Defaults to text scale."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-halo__dot", "role": "pulse", "duration": 1240, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 1200 },
-    { "selector": ".ptn-halo__ring", "role": "sway", "duration": 3000, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 2880 }
+    {
+      "selector": ".ptn-halo__dot",
+      "role": "pulse",
+      "duration": 1240,
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "refDuration": 1200
+    },
+    {
+      "selector": ".ptn-halo__ring",
+      "role": "sway",
+      "duration": 3000,
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "refDuration": 2880
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "inline/halo" },
-  "a11y": { "decorative": true },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "inline/halo"
+  },
+  "a11y": {
+    "decorative": true
+  },
   "order": 17
 }

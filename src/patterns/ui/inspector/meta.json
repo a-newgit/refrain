@@ -2,17 +2,45 @@
   "slug": "inspector",
   "name": "Inspector",
   "family": "ui",
-  "summary": "The agent sweeps an inspector's controls — size, radius, opacity, type — while the card preview re-renders live.",
-  "tags": ["inspector", "controls", "preview", "agent", "fields"],
+  "summary": "The agent sweeps an inspector's controls (size, radius, opacity, type) while the card preview re-renders live.",
+  "tags": [
+    "inspector",
+    "controls",
+    "preview",
+    "agent",
+    "fields"
+  ],
   "complexity": "medium",
   "js": true,
-  "helpers": ["ticker"],
+  "helpers": [
+    "ticker"
+  ],
   "options": [],
   "animations": [
-    { "selector": ".ptn-inspector", "role": "entrance", "duration": 560, "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 600 },
-    { "selector": ".ptn-inspector__working", "role": "working pulse", "duration": 1300, "easing": "linear", "iterations": "infinite", "refDuration": 1400, "dynamic": true }
+    {
+      "selector": ".ptn-inspector",
+      "role": "entrance",
+      "duration": 560,
+      "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)",
+      "iterations": 1,
+      "refDuration": 600
+    },
+    {
+      "selector": ".ptn-inspector__working",
+      "role": "working pulse",
+      "duration": 1300,
+      "easing": "linear",
+      "iterations": "infinite",
+      "refDuration": 1400,
+      "dynamic": true
+    }
   ],
-  "reference": { "site": "beautiful-ui", "key": "fine-tune-card" },
-  "a11y": { "status": "adjustments announced" },
+  "reference": {
+    "site": "beautiful-ui",
+    "key": "fine-tune-card"
+  },
+  "a11y": {
+    "status": "adjustments announced"
+  },
   "order": 18
 }

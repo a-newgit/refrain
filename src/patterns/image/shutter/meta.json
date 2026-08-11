@@ -2,19 +2,53 @@
   "slug": "shutter",
   "name": "Shutter",
   "family": "image",
-  "summary": "Two edge panels slide in to meet at a center seam, then part again — a shutter cycling over the reserved frame.",
-  "tags": ["placeholder", "shutter", "panels", "css-only"],
+  "summary": "Two edge panels slide in to meet at a center seam, then part again. A shutter cycling over the reserved frame.",
+  "tags": [
+    "placeholder",
+    "shutter",
+    "panels",
+    "css-only"
+  ],
   "complexity": "medium",
   "js": false,
   "options": [
-    { "css": "--ptn-shutter-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
-    { "css": "--ptn-shutter-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+    {
+      "css": "--ptn-shutter-size",
+      "type": "string",
+      "default": "10rem",
+      "desc": "Frame size: any CSS length."
+    },
+    {
+      "css": "--ptn-shutter-radius",
+      "type": "string",
+      "default": "10%",
+      "desc": "Corner radius of the frame."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-shutter__panel", "role": "slide", "duration": 2400, "easing": "linear", "iterations": "infinite", "refDuration": 2350 },
-    { "selector": ".ptn-shutter__seam", "role": "pulse", "duration": 2400, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 2350 }
+    {
+      "selector": ".ptn-shutter__panel",
+      "role": "slide",
+      "duration": 2400,
+      "easing": "linear",
+      "iterations": "infinite",
+      "refDuration": 2350
+    },
+    {
+      "selector": ".ptn-shutter__seam",
+      "role": "pulse",
+      "duration": 2400,
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "refDuration": 2350
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "image/shutter" },
-  "a11y": { "status": "Generating image" },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "image/shutter"
+  },
+  "a11y": {
+    "status": "Generating image"
+  },
   "order": 12
 }

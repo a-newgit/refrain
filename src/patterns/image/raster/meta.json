@@ -3,17 +3,44 @@
   "name": "Raster",
   "family": "image",
   "summary": "Eight thin rows fill across the frame in a staggered scan while the image generates.",
-  "tags": ["placeholder", "rows", "scanline", "crt", "css-only"],
+  "tags": [
+    "placeholder",
+    "rows",
+    "scanline",
+    "crt",
+    "css-only"
+  ],
   "complexity": "simple",
   "js": false,
   "options": [
-    { "css": "--ptn-raster-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
-    { "css": "--ptn-raster-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+    {
+      "css": "--ptn-raster-size",
+      "type": "string",
+      "default": "10rem",
+      "desc": "Frame size: any CSS length."
+    },
+    {
+      "css": "--ptn-raster-radius",
+      "type": "string",
+      "default": "10%",
+      "desc": "Corner radius of the frame."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-raster__row", "role": "scan", "duration": 2400, "easing": "cubic-bezier(0.65, 0, 0.35, 1)", "iterations": "infinite" }
+    {
+      "selector": ".ptn-raster__row",
+      "role": "scan",
+      "duration": 2400,
+      "easing": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "iterations": "infinite"
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "image/raster" },
-  "a11y": { "status": "Generating image" },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "image/raster"
+  },
+  "a11y": {
+    "status": "Generating image"
+  },
   "order": 9
 }

@@ -12,7 +12,11 @@ const STATIC_PAGES = ["/", "/about/", "/workbench/"];
 
 for (const url of STATIC_PAGES) {
   test(`axe: ${url}`, async ({ page }) => {
+    // audit the settled page: perpetual streaming demos otherwise put some
+    // text mid-fade at the moment axe samples colors
+    await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto(url);
+    await page.waitForTimeout(400);
     const results = await new AxeBuilder({ page }).analyze();
     const serious = results.violations.filter((v) => ["serious", "critical"].includes(v.impact));
     expect(serious.map((v) => `${v.id}: ${v.nodes.length} nodes`)).toEqual([]);
@@ -35,6 +39,7 @@ async function settleAnimations(page) {
 
 for (const p of inventory()) {
   test(`axe: ${p.id}`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto(p.url);
     await settleAnimations(page);
     const results = await new AxeBuilder({ page }).analyze();

@@ -2,17 +2,41 @@
   "slug": "domino",
   "name": "Domino",
   "family": "inline",
-  "summary": "Four upright blocks tip over one after another, each toppling as its neighbor lands — an em-sized wait state for buttons and status rows.",
-  "tags": ["blocks", "cascade", "sequence", "button", "status", "css-only"],
+  "summary": "Four upright blocks tip over one after another, each toppling as its neighbor lands. An em-sized wait state for buttons and status rows.",
+  "tags": [
+    "blocks",
+    "cascade",
+    "sequence",
+    "button",
+    "status",
+    "css-only"
+  ],
   "complexity": "simple",
   "js": false,
   "options": [
-    { "css": "--ptn-domino-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+    {
+      "css": "--ptn-domino-size",
+      "type": "string",
+      "default": "1.15em",
+      "desc": "Loader size: any CSS length. Defaults to text scale."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-domino__block", "role": "tip", "duration": 1400, "easing": "cubic-bezier(0.55, 0, 0.3, 1)", "iterations": "infinite", "refDuration": 1380 }
+    {
+      "selector": ".ptn-domino__block",
+      "role": "tip",
+      "duration": 1400,
+      "easing": "cubic-bezier(0.55, 0, 0.3, 1)",
+      "iterations": "infinite",
+      "refDuration": 1380
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "inline/domino" },
-  "a11y": { "decorative": true },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "inline/domino"
+  },
+  "a11y": {
+    "decorative": true
+  },
   "order": 13
 }

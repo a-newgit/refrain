@@ -2,17 +2,41 @@
   "slug": "spark",
   "name": "Spark",
   "family": "inline",
-  "summary": "Three four-point stars twinkle out of phase — an em-sized wait state for generative actions.",
-  "tags": ["sparkle", "twinkle", "star", "button", "status", "css-only"],
+  "summary": "Three four-point stars twinkle out of phase. An em-sized wait state for generative actions.",
+  "tags": [
+    "sparkle",
+    "twinkle",
+    "star",
+    "button",
+    "status",
+    "css-only"
+  ],
   "complexity": "medium",
   "js": false,
   "options": [
-    { "css": "--ptn-spark-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+    {
+      "css": "--ptn-spark-size",
+      "type": "string",
+      "default": "1.15em",
+      "desc": "Loader size: any CSS length. Defaults to text scale."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-spark__star", "role": "twinkle", "duration": 1260, "easing": "linear", "iterations": "infinite", "refDuration": 1200 }
+    {
+      "selector": ".ptn-spark__star",
+      "role": "twinkle",
+      "duration": 1260,
+      "easing": "linear",
+      "iterations": "infinite",
+      "refDuration": 1200
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "inline/spark" },
-  "a11y": { "decorative": true },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "inline/spark"
+  },
+  "a11y": {
+    "decorative": true
+  },
   "order": 6
 }

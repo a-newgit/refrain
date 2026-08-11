@@ -2,17 +2,40 @@
   "slug": "pulse",
   "name": "Pulse",
   "family": "inline",
-  "summary": "Four dots rise and brighten in a right-to-left chase — an em-sized wait state for buttons and status rows.",
-  "tags": ["dots", "spinner", "button", "status", "css-only"],
+  "summary": "Four dots rise and brighten in a right-to-left chase. An em-sized wait state for buttons and status rows.",
+  "tags": [
+    "dots",
+    "spinner",
+    "button",
+    "status",
+    "css-only"
+  ],
   "complexity": "simple",
   "js": false,
   "options": [
-    { "css": "--ptn-pulse-size", "type": "string", "default": "1.15em", "desc": "Loader height — any CSS length. Defaults to text scale." }
+    {
+      "css": "--ptn-pulse-size",
+      "type": "string",
+      "default": "1.15em",
+      "desc": "Loader height: any CSS length. Defaults to text scale."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-pulse__dot", "role": "pulse", "duration": 1260, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 1200 }
+    {
+      "selector": ".ptn-pulse__dot",
+      "role": "pulse",
+      "duration": 1260,
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "refDuration": 1200
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "inline/dot-pulse" },
-  "a11y": { "decorative": true },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "inline/dot-pulse"
+  },
+  "a11y": {
+    "decorative": true
+  },
   "order": 15
 }

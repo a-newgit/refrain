@@ -3,18 +3,52 @@
   "name": "Bloom",
   "family": "image",
   "summary": "A concentric glow swells from the center of a reserved square while the image generates.",
-  "tags": ["glow", "swell", "concentric", "css-only"],
+  "tags": [
+    "glow",
+    "swell",
+    "concentric",
+    "css-only"
+  ],
   "complexity": "medium",
   "js": false,
   "options": [
-    { "css": "--ptn-bloom-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
-    { "css": "--ptn-bloom-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+    {
+      "css": "--ptn-bloom-size",
+      "type": "string",
+      "default": "10rem",
+      "desc": "Frame size: any CSS length."
+    },
+    {
+      "css": "--ptn-bloom-radius",
+      "type": "string",
+      "default": "10%",
+      "desc": "Corner radius of the frame."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-bloom__ring", "role": "bloom", "duration": 2400, "easing": "cubic-bezier(0.22, 1, 0.36, 1)", "iterations": "infinite", "refDuration": 2350 },
-    { "selector": ".ptn-bloom__glow", "role": "swell", "duration": 2400, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 2350 }
+    {
+      "selector": ".ptn-bloom__ring",
+      "role": "bloom",
+      "duration": 2400,
+      "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "iterations": "infinite",
+      "refDuration": 2350
+    },
+    {
+      "selector": ".ptn-bloom__glow",
+      "role": "swell",
+      "duration": 2400,
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "refDuration": 2350
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "image/bloom" },
-  "a11y": { "status": "Generating image" },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "image/bloom"
+  },
+  "a11y": {
+    "status": "Generating image"
+  },
   "order": 10
 }

@@ -3,17 +3,44 @@
   "name": "Bands",
   "family": "image",
   "summary": "Stacked horizontal bands breathe in a cascading wave while the image generates.",
-  "tags": ["placeholder", "bands", "breathe", "css-only"],
+  "tags": [
+    "placeholder",
+    "bands",
+    "breathe",
+    "css-only"
+  ],
   "complexity": "simple",
   "js": false,
   "options": [
-    { "css": "--ptn-bands-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
-    { "css": "--ptn-bands-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+    {
+      "css": "--ptn-bands-size",
+      "type": "string",
+      "default": "10rem",
+      "desc": "Frame size: any CSS length."
+    },
+    {
+      "css": "--ptn-bands-radius",
+      "type": "string",
+      "default": "10%",
+      "desc": "Corner radius of the frame."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-bands__bar", "role": "breathe", "duration": 2400, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 2350 }
+    {
+      "selector": ".ptn-bands__bar",
+      "role": "breathe",
+      "duration": 2400,
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "refDuration": 2350
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "image/bands" },
-  "a11y": { "status": "Generating image" },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "image/bands"
+  },
+  "a11y": {
+    "status": "Generating image"
+  },
   "order": 2
 }

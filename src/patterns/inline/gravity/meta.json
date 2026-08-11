@@ -2,19 +2,57 @@
   "slug": "gravity",
   "name": "Gravity",
   "family": "inline",
-  "summary": "Five specks spiral into a pulsing core inside faint elliptical rings — an em-sized wait state for buttons and status rows.",
-  "tags": ["spinner", "particles", "orbit", "button", "status", "css-only"],
+  "summary": "Five specks spiral into a pulsing core inside faint elliptical rings. An em-sized wait state for buttons and status rows.",
+  "tags": [
+    "spinner",
+    "particles",
+    "orbit",
+    "button",
+    "status",
+    "css-only"
+  ],
   "complexity": "medium",
   "js": false,
   "options": [
-    { "css": "--ptn-gravity-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+    {
+      "css": "--ptn-gravity-size",
+      "type": "string",
+      "default": "1.15em",
+      "desc": "Loader size: any CSS length. Defaults to text scale."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-gravity__mote", "role": "orbit", "duration": 1240, "easing": "cubic-bezier(0.5, 0, 0.2, 1)", "iterations": "infinite", "refDuration": 1200 },
-    { "selector": ".ptn-gravity__core", "role": "pulse", "duration": 1240, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 1200 },
-    { "selector": ".ptn-gravity__field", "role": "drift", "duration": 2210, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 2160 }
+    {
+      "selector": ".ptn-gravity__mote",
+      "role": "orbit",
+      "duration": 1240,
+      "easing": "cubic-bezier(0.5, 0, 0.2, 1)",
+      "iterations": "infinite",
+      "refDuration": 1200
+    },
+    {
+      "selector": ".ptn-gravity__core",
+      "role": "pulse",
+      "duration": 1240,
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "refDuration": 1200
+    },
+    {
+      "selector": ".ptn-gravity__field",
+      "role": "drift",
+      "duration": 2210,
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "refDuration": 2160
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "inline/gravity" },
-  "a11y": { "decorative": true },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "inline/gravity"
+  },
+  "a11y": {
+    "decorative": true
+  },
   "order": 12
 }

@@ -2,17 +2,41 @@
   "slug": "signal",
   "name": "Signal",
   "family": "inline",
-  "summary": "Five slim bars rise and fall in a traveling wave — an em-sized activity meter for buttons and status rows.",
-  "tags": ["equalizer", "bars", "meter", "button", "status", "css-only"],
+  "summary": "Five slim bars rise and fall in a traveling wave. An em-sized activity meter for buttons and status rows.",
+  "tags": [
+    "equalizer",
+    "bars",
+    "meter",
+    "button",
+    "status",
+    "css-only"
+  ],
   "complexity": "simple",
   "js": false,
   "options": [
-    { "css": "--ptn-signal-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+    {
+      "css": "--ptn-signal-size",
+      "type": "string",
+      "default": "1.15em",
+      "desc": "Loader size: any CSS length. Defaults to text scale."
+    }
   ],
   "animations": [
-    { "selector": ".ptn-signal__bar", "role": "wave", "duration": 1260, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 1200 }
+    {
+      "selector": ".ptn-signal__bar",
+      "role": "wave",
+      "duration": 1260,
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "refDuration": 1200
+    }
   ],
-  "reference": { "site": "generative-loaders", "key": "inline/signal" },
-  "a11y": { "decorative": true },
+  "reference": {
+    "site": "generative-loaders",
+    "key": "inline/signal"
+  },
+  "a11y": {
+    "decorative": true
+  },
   "order": 5
 }

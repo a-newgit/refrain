@@ -271,6 +271,12 @@ button {
 
 .card-demo > * { max-width: 100%; }
 
+/* On-site, the site's theme choice wins over a pattern root's own
+   `color-scheme: light dark` (which must keep following the OS when the
+   snippet is pasted standalone). :is() carries the specificity needed to
+   beat the pattern-root declaration regardless of stylesheet order. */
+:is(.card-demo, .stage [data-ptn-demo], .wb-panel-body) * { color-scheme: inherit; }
+
 /* Em-scale loaders get shown large */
 .card-demo[data-family="inline"] { font-size: 2.5rem; }
 .stage [data-ptn-demo][data-family="inline"] { font-size: 3rem; }
@@ -484,6 +490,61 @@ table.props td:first-child { font-family: var(--font-mono); font-size: 0.75rem; 
 .pagenav a:hover { text-decoration: none; color: var(--fg); border-color: var(--border-strong); }
 
 .pagenav .dir { display: block; font-family: var(--font-mono); font-size: 0.625rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-faint); margin-bottom: 0.15rem; }
+
+/* ---------- workbench ---------- */
+
+.wb {
+  display: grid;
+  grid-template-columns: minmax(12rem, 16rem) minmax(0, 2fr) minmax(16rem, 1.2fr);
+  grid-template-areas:
+    "nav main side-a"
+    "nav main side-b"
+    "wide-a wide-a wide-b";
+  gap: var(--gap);
+  margin-bottom: 4rem;
+  align-items: start;
+}
+
+.wb-nav { grid-area: nav; }
+.wb-main { grid-area: main; }
+.wb-side-a { grid-area: side-a; }
+.wb-side-b { grid-area: side-b; }
+.wb-wide-a { grid-area: wide-a; }
+.wb-wide-b { grid-area: wide-b; }
+
+.wb-panel {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.wb-panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.5rem 0.85rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.wb-panel-link { color: var(--fg-muted); }
+.wb-panel-link:hover { color: var(--fg); text-decoration: none; }
+
+.wb-panel-body {
+  padding: 1rem;
+  overflow: auto;
+  max-height: 34rem;
+}
+
+.wb-panel-body > * { max-width: 100%; }
+
+@media (max-width: 900px) {
+  .wb {
+    grid-template-columns: 1fr;
+    grid-template-areas: "main" "side-a" "side-b" "wide-a" "wide-b" "nav";
+  }
+}
 
 /* ---------- footer ---------- */
 
