@@ -180,7 +180,10 @@ function highlightTag(rawTag) {
   let rest = rawTag.slice(m[0].length);
   const attrRe = /([a-zA-Z-:]+)(=("[^"]*"|'[^']*'|[^\s>]+))?|(\/?>)|(\s+)/g;
   let match;
+  let last = 0;
   while ((match = attrRe.exec(rest)) !== null) {
+    if (match.index > last) out += escapeHtml(rest.slice(last, match.index));
+    last = attrRe.lastIndex;
     if (match[5]) out += match[5];
     else if (match[4]) out += span("punct", match[4]);
     else {
@@ -188,6 +191,7 @@ function highlightTag(rawTag) {
       if (match[2]) out += span("punct", "=") + span("string", match[3]);
     }
   }
+  if (last < rest.length) out += escapeHtml(rest.slice(last));
   return out;
 }
 

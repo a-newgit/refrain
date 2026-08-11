@@ -1,12 +1,13 @@
 "use strict";
 
 const { FAMILY_LABELS } = require("./grid");
+const { esc } = require("../lib/esc");
 
 function optionControl(opt) {
   const key = opt.css || opt.attr;
   const kind = opt.css ? "css" : "attr";
   const id = "opt-" + key.replace(/[^a-z0-9]+/gi, "-");
-  const common = `id="${id}" data-opt="${key}" data-opt-kind="${kind}" data-opt-default="${opt.default ?? ""}"`;
+  const common = `id="${id}" data-opt="${esc(key)}" data-opt-kind="${kind}" data-opt-default="${esc(opt.default ?? "")}"`;
   let control;
   if (opt.type === "enum" && Array.isArray(opt.values)) {
     control = `<select ${common}>` +
@@ -28,7 +29,7 @@ function optionsTable(options) {
     .map((opt) => {
       const key = opt.css || opt.attr;
       const kind = opt.css ? "CSS property" : "attribute";
-      return `<tr><td>${key}</td><td>${kind}</td><td>${opt.type}</td><td>${opt.default ?? "—"}</td><td>${opt.desc}</td></tr>`;
+      return `<tr><td>${esc(key)}</td><td>${kind}</td><td>${esc(opt.type)}</td><td>${esc(opt.default ?? "—")}</td><td>${esc(opt.desc)}</td></tr>`;
     })
     .join("\n");
   return `<section class="section">
@@ -55,17 +56,17 @@ ${options.map(optionControl).join("\n")}
     : "";
 
   const pagenav = `<nav class="pagenav" aria-label="Adjacent patterns">
-    ${prev ? `<a href="/${prev.family}/${prev.slug}/"><span class="dir">&larr; Previous</span>${prev.name}</a>` : "<span></span>"}
-    ${next ? `<a href="/${next.family}/${next.slug}/" style="text-align:right"><span class="dir">Next &rarr;</span>${next.name}</a>` : "<span></span>"}
+    ${prev ? `<a href="/${prev.family}/${prev.slug}/"><span class="dir">&larr; Previous</span>${esc(prev.name)}</a>` : "<span></span>"}
+    ${next ? `<a href="/${next.family}/${next.slug}/" style="text-align:right"><span class="dir">Next &rarr;</span>${esc(next.name)}</a>` : "<span></span>"}
   </nav>`;
 
   return `<div class="wrap">
   <nav class="crumbs micro" aria-label="Breadcrumb">
-    <a href="/">Patterns</a><span class="sep">/</span><a href="/${pattern.family}/">${familyLabel}</a><span class="sep">/</span><span aria-current="page">${pattern.name}</span>
+    <a href="/">Patterns</a><span class="sep">/</span><a href="/${pattern.family}/">${familyLabel}</a><span class="sep">/</span><span aria-current="page">${esc(pattern.name)}</span>
   </nav>
   <header class="detail-head">
-    <h1>${pattern.name}</h1>
-    <p>${pattern.summary}</p>
+    <h1>${esc(pattern.name)}</h1>
+    <p>${esc(pattern.summary)}</p>
   </header>
   <div class="stage">
     <div data-ptn-demo data-family="${pattern.family}">

@@ -21,6 +21,12 @@ function assemble(pattern, helpersDir, siteUrl) {
     });
     const body = helperSrc.concat(fs.readFileSync(pattern.files.js, "utf8").trim()).join("\n\n");
     js = `(function () {\n"use strict";\n\n${body}\n})();`;
+    if (js.includes("</script")) {
+      throw new Error(
+        `${pattern.family}/${pattern.slug}: pattern JS contains the literal "</script" — ` +
+        `it would truncate the copyable snippet; rewrite it (e.g. "<\\/script")`
+      );
+    }
   }
 
   const header = `<!-- ${pattern.name} · Refrain — ${siteUrl}/${pattern.family}/${pattern.slug}/ -->`;

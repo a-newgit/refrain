@@ -32,7 +32,13 @@ const RELOAD_CLIENT = `<script>new EventSource("/__reload").onmessage=function()
 const sseClients = new Set();
 
 const server = http.createServer((req, res) => {
-  const url = decodeURIComponent(req.url.split("?")[0]);
+  let url;
+  try {
+    url = decodeURIComponent(req.url.split("?")[0]);
+  } catch (e) {
+    res.writeHead(400).end("bad request");
+    return;
+  }
 
   if (WATCH && url === "/__reload") {
     res.writeHead(200, {
@@ -47,7 +53,7 @@ const server = http.createServer((req, res) => {
   }
 
   let filePath = path.normalize(path.join(DIST, url));
-  if (!filePath.startsWith(DIST)) {
+  if (filePath !== DIST && !filePath.startsWith(DIST + path.sep)) {
     res.writeHead(403).end("forbidden");
     return;
   }

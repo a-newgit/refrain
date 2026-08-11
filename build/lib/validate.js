@@ -17,11 +17,13 @@ function validate({ outputs, snippets, themeBoot, rootDir }) {
     return outputPaths.has(p);
   };
 
-  // Internal link + asset integrity across all HTML outputs
+  // Internal link + asset integrity across all HTML outputs (both quote styles)
   const referenced = new Set();
   for (const [outPath, content] of outputs) {
     if (!outPath.endsWith(".html")) continue;
-    const refs = [...content.matchAll(/(?:href|src|data-copy-url)="([^"]+)"/g)].map((m) => m[1]);
+    const refs = [...content.matchAll(/(?:href|src|data-copy-url)=("([^"]+)"|'([^']+)')/g)].map(
+      (m) => m[2] ?? m[3]
+    );
     for (const ref of refs) {
       if (/^(https?:|mailto:|data:|#)/.test(ref)) continue;
       if (!ref.startsWith("/")) {
@@ -33,6 +35,19 @@ function validate({ outputs, snippets, themeBoot, rootDir }) {
     }
   }
 
+  // CSS url() references also count as "referenced" (and must resolve)
+  for (const [outPath, content] of outputs) {
+    if (!outPath.endsWith(".css")) continue;
+    for (const m of content.matchAll(/url\(\s*['"]?([^'")]+)['"]?\s*\)/g)) {
+      const ref = m[1];
+      if (/^(data:|#|https?:)/.test(ref)) continue;
+      if (ref.startsWith("/")) {
+        if (!resolvable(ref)) errors.push(`${outPath}: broken css url() "${ref}"`);
+        referenced.add(ref.split("#")[0].split("?")[0].replace(/^\//, ""));
+      }
+    }
+  }
+
   // Orphan assets: everything under assets/ must be referenced somewhere
   for (const outPath of outputPaths) {
     if (outPath.startsWith("assets/") && !referenced.has(outPath)) {
@@ -40,10 +55,11 @@ function validate({ outputs, snippets, themeBoot, rootDir }) {
     }
   }
 
-  // Snippet self-containment: nothing that reaches outside the fragment
+  // Snippet self-containment: nothing that reaches outside the fragment.
+  // url(data:) and url(#…) are fine — they never leave the document.
   const FORBIDDEN = [
-    [/\b(?:src|href)\s*=/i, "src/href attribute"],
-    [/url\s*\(/i, "css url()"],
+    [/\b(?:src|href|srcset|poster|xlink:href)\s*=/i, "external-reference attribute"],
+    [/url\s*\(\s*['"]?(?!data:|#)/i, "non-inline css url()"],
     [/@import\b/i, "@import"],
     [/\bfetch\s*\(/, "fetch()"],
     [/\bXMLHttpRequest\b/, "XHR"],

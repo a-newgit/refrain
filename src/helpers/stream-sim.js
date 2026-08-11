@@ -7,10 +7,22 @@ function ptnStream(root, text, consumer) {
   var words = text.split(" ");
   var at = 0;
   var holdUntil = 0;
+  var reduced = matchMedia("(prefers-reduced-motion: reduce)");
 
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if (reduced.matches) {
     consumer.update(text);
     return;
+  }
+  reduced.addEventListener("change", function () {
+    if (reduced.matches) {
+      at = words.length;
+      consumer.update(text);
+    }
+  });
+
+  function tempo() {
+    var t = parseFloat(getComputedStyle(root).getPropertyValue("--ptn-tempo"));
+    return isFinite(t) && t > 0 ? t : 1;
   }
 
   ptnTicker(root, 110, function (now) {
@@ -24,7 +36,7 @@ function ptnStream(root, text, consumer) {
     at += at === 0 ? 1 : 1 + Math.floor(Math.random() * 2);
     if (at > words.length) at = words.length;
     consumer.update(words.slice(0, at).join(" "));
-    if (at === words.length) holdUntil = now + 2600;
+    if (at === words.length) holdUntil = now + 2600 * tempo();
   });
 
   root.addEventListener("ptn:restart", function () {

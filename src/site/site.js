@@ -52,7 +52,11 @@
           a.currentTime = 0;
         });
       }
-      demo.dispatchEvent(new CustomEvent("ptn:restart", { bubbles: true }));
+      // dispatch on each pattern root (wrapper children) — bubbling goes up,
+      // so an event on the wrapper would never reach root-level listeners
+      Array.prototype.forEach.call(demo.children, function (el) {
+        el.dispatchEvent(new CustomEvent("ptn:restart", { bubbles: true }));
+      });
     });
   }
 

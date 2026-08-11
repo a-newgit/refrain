@@ -7,6 +7,11 @@ const FAMILIES = ["ui", "text", "inline", "image"];
 
 const REQUIRED_META = ["slug", "name", "family", "summary", "complexity", "order"];
 const COMPLEXITIES = ["simple", "medium", "complex"];
+const ARRAY_FIELDS = ["tags", "helpers", "options", "animations"];
+
+/* Helpers that depend on other helpers: dependency must be listed FIRST
+   in meta.helpers so it's concatenated ahead of its dependent. */
+const HELPER_DEPS = { "stream-sim": ["ticker"] };
 
 /** Discover pattern folders under srcDir/patterns, parse and validate meta.json.
  *  Returns patterns sorted by family (FAMILIES order) then meta.order. */
@@ -43,6 +48,22 @@ function scanPatterns(srcDir) {
       if (meta.family !== family) errors.push(`${family}/${slug}: meta.family "${meta.family}" != folder family`);
       if (meta.complexity && !COMPLEXITIES.includes(meta.complexity)) {
         errors.push(`${family}/${slug}: meta.complexity "${meta.complexity}" invalid`);
+      }
+      for (const field of ARRAY_FIELDS) {
+        if (meta[field] !== undefined && !Array.isArray(meta[field])) {
+          errors.push(`${family}/${slug}: meta.${field} must be an array`);
+        }
+      }
+      if (typeof meta.name !== "string" || typeof meta.summary !== "string") {
+        errors.push(`${family}/${slug}: meta.name and meta.summary must be strings`);
+      }
+      const helpers = Array.isArray(meta.helpers) ? meta.helpers : [];
+      for (const h of helpers) {
+        for (const dep of HELPER_DEPS[h] || []) {
+          if (helpers.indexOf(dep) === -1 || helpers.indexOf(dep) > helpers.indexOf(h)) {
+            errors.push(`${family}/${slug}: helper "${h}" needs "${dep}" listed before it in meta.helpers`);
+          }
+        }
       }
       for (const anim of meta.animations || []) {
         if (!anim.selector || typeof anim.duration !== "number") {

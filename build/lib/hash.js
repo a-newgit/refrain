@@ -9,6 +9,7 @@ function contentHash(content) {
 /** "site.css" + content → "site.3fa09c12.css" */
 function hashedName(name, content) {
   const dot = name.lastIndexOf(".");
+  if (dot <= 0) return `${name}.${contentHash(content)}`;
   return `${name.slice(0, dot)}.${contentHash(content)}${name.slice(dot)}`;
 }
 
