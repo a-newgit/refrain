@@ -2,9 +2,9 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "refrain",
+      "name": "refrain-static",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["build/serve.js"],
+      "runtimeArgs": ["build/serve.js", "--no-watch"],
       "port": 4173
     }
   ]

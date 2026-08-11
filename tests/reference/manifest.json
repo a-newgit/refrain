@@ -1,0 +1,3250 @@
+{
+  "capturedAt": "2026-08-11T09:47:07.741Z",
+  "viewport": "1440x2400",
+  "entries": {
+    "generative-loaders/text/decode": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 260,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "b",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 160,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "ease-out",
+          "direction": "normal",
+          "tag": "i",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 260,
+          "delay": 5,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "b",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 160,
+          "delay": 5,
+          "iterations": 1,
+          "easing": "ease-out",
+          "direction": "normal",
+          "tag": "i",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 260,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "b",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 160,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "ease-out",
+          "direction": "normal",
+          "tag": "i",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 260,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "b",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 160,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "ease-out",
+          "direction": "normal",
+          "tag": "i",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 260,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "b",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 160,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "ease-out",
+          "direction": "normal",
+          "tag": "i",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 260,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "b",
+          "size": 11,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 160,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "ease-out",
+          "direction": "normal",
+          "tag": "i",
+          "size": 11,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 72,
+        "spanMs": 3508,
+        "medianGapMs": 0,
+        "p90GapMs": 320.9,
+        "approxChars": 112
+      }
+    },
+    "generative-loaders/text/typewriter": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 850,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "ease-out",
+          "direction": "normal",
+          "tag": "i",
+          "size": 1,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 26,
+        "spanMs": 2256,
+        "medianGapMs": 0,
+        "p90GapMs": 322.2,
+        "approxChars": 49
+      }
+    },
+    "generative-loaders/text/skeleton": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "tl-shimmer",
+          "duration": 1400,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 225,
+          "playState": "running"
+        },
+        {
+          "name": "tl-shimmer",
+          "duration": 1400,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "i",
+          "size": 162,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 6,
+        "spanMs": 1246,
+        "medianGapMs": 0,
+        "p90GapMs": 1245.7,
+        "approxChars": 50
+      }
+    },
+    "generative-loaders/text/cascade": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 5,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 28,
+        "spanMs": 3510,
+        "medianGapMs": 0,
+        "p90GapMs": 324.3,
+        "approxChars": 56
+      }
+    },
+    "generative-loaders/text/focus": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 5,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 5,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 26,
+        "spanMs": 2258,
+        "medianGapMs": 0,
+        "p90GapMs": 322,
+        "approxChars": 49
+      }
+    },
+    "generative-loaders/text/wipe": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 0,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 240,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 289,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 28,
+        "spanMs": 3837,
+        "medianGapMs": 0,
+        "p90GapMs": 325,
+        "approxChars": 215
+      }
+    },
+    "generative-loaders/text/flip": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 30,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 35,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 5,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 30,
+        "spanMs": 3837,
+        "medianGapMs": 0,
+        "p90GapMs": 327.4,
+        "approxChars": 61
+      }
+    },
+    "generative-loaders/text/redact": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 420,
+          "delay": 80,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 42,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 420,
+          "delay": 80,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 42,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 480,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 31,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 21,
+        "spanMs": 2269,
+        "medianGapMs": 0,
+        "p90GapMs": 325.8,
+        "approxChars": 196
+      }
+    },
+    "generative-loaders/text/line-by-line": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 240,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 289,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 28,
+        "spanMs": 3829,
+        "medianGapMs": 0,
+        "p90GapMs": 324,
+        "approxChars": 202
+      }
+    },
+    "generative-loaders/text/terminal": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 800,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "ease-out",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 180,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 83,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 26,
+        "spanMs": 3508,
+        "medianGapMs": 0,
+        "p90GapMs": 324.5,
+        "approxChars": 223
+      }
+    },
+    "generative-loaders/text/wave": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 5,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 15,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 30,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 35,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 35,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 27,
+        "spanMs": 3516,
+        "medianGapMs": 0,
+        "p90GapMs": 325.4,
+        "approxChars": 55
+      }
+    },
+    "generative-loaders/text/dissolve": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [],
+      "cadence": {
+        "mutations": 267,
+        "spanMs": 3516,
+        "medianGapMs": 0,
+        "p90GapMs": 0,
+        "approxChars": 49
+      }
+    },
+    "generative-loaders/text/slice": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 5,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 30,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 6,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 35,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 30,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 40,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 35,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 45,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 30,
+        "spanMs": 3834,
+        "medianGapMs": 0,
+        "p90GapMs": 325.5,
+        "approxChars": 174
+      }
+    },
+    "generative-loaders/text/tracking": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 5,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 15,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 10,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 29,
+        "spanMs": 3842,
+        "medianGapMs": 0,
+        "p90GapMs": 324.8,
+        "approxChars": 65
+      }
+    },
+    "generative-loaders/text/coalesce": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [],
+      "cadence": {
+        "mutations": 140,
+        "spanMs": 2265,
+        "medianGapMs": 0,
+        "p90GapMs": 0,
+        "approxChars": 49
+      }
+    },
+    "generative-loaders/text/fragments": {
+      "url": "https://generativeloaders.com/#loaders",
+      "animations": [
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 30,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 5,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 34.99999999999999,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 10,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 30,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 40,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 10,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 15,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 25,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 35,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 45,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 20,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 30,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 40,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        },
+        {
+          "name": "Animation",
+          "duration": 280,
+          "delay": 50,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.22, 0.65, 0.3, 1)",
+          "direction": "normal",
+          "tag": "i",
+          "size": 9,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 30,
+        "spanMs": 3841,
+        "medianGapMs": 0,
+        "p90GapMs": 325,
+        "approxChars": 238
+      }
+    },
+    "generative-loaders/__speed-check": {
+      "at1x": [
+        2350,
+        2350,
+        2350,
+        2350,
+        2350,
+        2350
+      ],
+      "at15x": [
+        1566.6666666666667,
+        1566.6666666666667,
+        1566.6666666666667,
+        1566.6666666666667,
+        1566.6666666666667,
+        1566.6666666666667
+      ]
+    },
+    "beautiful-ui/loading-state": {
+      "url": "https://beautiful-ui-five.vercel.app/#loading-state",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 90,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 180,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 270,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 90,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 180,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 90,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 180,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 270,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "shimmer-text",
+          "duration": 1400,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 56,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 50,
+        "spanMs": 4900,
+        "medianGapMs": 100,
+        "p90GapMs": 100.8,
+        "approxChars": 200
+      },
+      "transitions": [
+        "0.15s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, color, box-shadow",
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/thinking-state": {
+      "url": "https://beautiful-ui-five.vercel.app/#thinking-state",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 60,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 350,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 139,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 320,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 359,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 320,
+          "delay": 120,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 359,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 320,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 359,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 320,
+          "delay": 360,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 359,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d",
+        "0.15s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, color, box-shadow"
+      ]
+    },
+    "beautiful-ui/streaming-text": {
+      "url": "https://beautiful-ui-five.vercel.app/#streaming-text",
+      "animations": [
+        {
+          "name": "CSSTransition",
+          "duration": 400,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "direction": "normal",
+          "tag": "div",
+          "size": 380,
+          "playState": "running"
+        },
+        {
+          "name": "CSSTransition",
+          "duration": 400,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "direction": "normal",
+          "tag": "div",
+          "size": 380,
+          "playState": "running"
+        },
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 120,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 58,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 13,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 30,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 98,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 38,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 16,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 35,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 23,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 19,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 28,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 25,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 42,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 26,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 52,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 30,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 42,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 18,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 11,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 40,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "a",
+          "size": 96,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 68,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 44,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 23,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 53,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 14,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 23,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 33,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 38,
+          "playState": "running"
+        },
+        {
+          "name": "fade-up",
+          "duration": 350,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "button",
+          "size": 392,
+          "playState": "running"
+        },
+        {
+          "name": "fade-up",
+          "duration": 350,
+          "delay": 90,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "button",
+          "size": 392,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 58,
+        "spanMs": 1584,
+        "medianGapMs": 0,
+        "p90GapMs": 57,
+        "approxChars": 173
+      },
+      "transitions": [
+        "0.15s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d",
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/approval-card": {
+      "url": "https://beautiful-ui-five.vercel.app/#approval-card",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 180,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 350,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 320,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d",
+        "0.3s|cubic-bezier(0.4, 0, 0.2, 1)|all",
+        "0.2s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, color, transform"
+      ]
+    },
+    "beautiful-ui/tool-chips": {
+      "url": "https://beautiful-ui-five.vercel.app/#tool-chips",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 316,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 316,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 316,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 316,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 117,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 250,
+          "delay": 80,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 184,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 250,
+          "delay": 160,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 102,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 300,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "button",
+          "size": 59,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/task-rows": {
+      "url": "https://beautiful-ui-five.vercel.app/#task-rows",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 440,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 22,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 80,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 440,
+          "playState": "finished"
+        },
+        {
+          "name": "spin",
+          "duration": 1100,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "svg",
+          "size": 32,
+          "playState": "running"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 160,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 440,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 22,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 200,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 75,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d",
+        "0.15s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, color, box-shadow"
+      ]
+    },
+    "beautiful-ui/chat-composer": {
+      "url": "https://beautiful-ui-five.vercel.app/#chat-composer",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 400,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 400,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, opacity",
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d",
+        "0.2s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, color, transform"
+      ]
+    },
+    "beautiful-ui/prompt-bar": {
+      "url": "https://beautiful-ui-five.vercel.app/#prompt-bar",
+      "animations": [
+        {
+          "name": "CSSTransition",
+          "duration": 220,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "direction": "normal",
+          "tag": "span",
+          "size": 412,
+          "playState": "running"
+        },
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 180,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 420,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 6,
+        "spanMs": 2003,
+        "medianGapMs": 0,
+        "p90GapMs": 1201.4,
+        "approxChars": 65
+      },
+      "transitions": [
+        "0.15s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, color, transform",
+        "0.15s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d",
+        "0.2s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, color, transform",
+        "0.15s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, color, box-shadow",
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/recommendation-card": {
+      "url": "https://beautiful-ui-five.vercel.app/#recommendation-card",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 180,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "p",
+          "size": 356,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d",
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, transform",
+        "0.15s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, transform"
+      ]
+    },
+    "beautiful-ui/context-cards": {
+      "url": "https://beautiful-ui-five.vercel.app/#context-cards",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 400,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 380,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 400,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 380,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 400,
+          "delay": 100,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 380,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/diff-table": {
+      "url": "https://beautiful-ui-five.vercel.app/#diff-table",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/records-table": {
+      "url": "https://beautiful-ui-five.vercel.app/#records-table",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.12s, 0.12s|ease-out, ease-out|background-color, color",
+        "0.12s, 0.12s|ease-out, ease-out|color, text-decoration-color",
+        "0.12s, 0.14s|ease-out, cubic-bezier(0.23, 1, 0.32, 1)|color, transform",
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/filter-table": {
+      "url": "https://beautiful-ui-five.vercel.app/#filter-table",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.2s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, box-shadow, color",
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/sidebar-nav": {
+      "url": "https://beautiful-ui-five.vercel.app/#sidebar-nav",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 18,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, transform",
+        "0.15s|cubic-bezier(0.4, 0, 0.2, 1)|color, transform",
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/search": {
+      "url": "https://beautiful-ui-five.vercel.app/#search",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 200,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "button",
+          "size": 280,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 200,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "button",
+          "size": 280,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 200,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "button",
+          "size": 280,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 200,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "button",
+          "size": 280,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 200,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "button",
+          "size": 280,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/insight-cards": {
+      "url": "https://beautiful-ui-five.vercel.app/#insight-cards",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, color, transform",
+        "0.2s, 0.15s, 0.2s|ease, ease, ease|opacity, background, color",
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/code-block": {
+      "url": "https://beautiful-ui-five.vercel.app/#code-block",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 17,
+        "spanMs": 1611,
+        "medianGapMs": 0,
+        "p90GapMs": 242,
+        "approxChars": 202
+      },
+      "transitions": [
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/fine-tune-card": {
+      "url": "https://beautiful-ui-five.vercel.app/#fine-tune-card",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "shimmer-text",
+          "duration": 1400,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 36,
+          "playState": "running"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.2s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d",
+        "0.2s|cubic-bezier(0.4, 0, 0.2, 1)|box-shadow",
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/selection-actions": {
+      "url": "https://beautiful-ui-five.vercel.app/#selection-actions",
+      "animations": [
+        {
+          "name": "fade-up",
+          "duration": 600,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "section",
+          "size": 672,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 220,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 370,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 0
+      },
+      "transitions": [
+        "0.15s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, color, transform",
+        "0.2s|cubic-bezier(0.4, 0, 0.2, 1)|background-color, transform",
+        "0.2s|cubic-bezier(0.4, 0, 0.2, 1)|opacity, transform",
+        "0.1s|cubic-bezier(0.4, 0, 0.2, 1)|color, background-color, border-color, outline-color, text-d"
+      ]
+    },
+    "beautiful-ui/chat-page": {
+      "url": "https://beautiful-ui-five.vercel.app/chat",
+      "animations": [
+        {
+          "name": "pop-in",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 18,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "article",
+          "size": 724,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 350,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 110,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 359,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 320,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "a",
+          "size": 359,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 320,
+          "delay": 120,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "a",
+          "size": 359,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 320,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "a",
+          "size": 359,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 359,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 316,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 316,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 316,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 316,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 117,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 250,
+          "delay": 80,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 184,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 250,
+          "delay": 160,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 102,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 300,
+          "delay": 240,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "button",
+          "size": 59,
+          "playState": "finished"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 90,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 180,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 270,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 90,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 180,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 90,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 180,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "pixel-on",
+          "duration": 650,
+          "delay": 270,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 4,
+          "playState": "running"
+        },
+        {
+          "name": "shimmer-text",
+          "duration": 1400,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 147,
+          "playState": "running"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "article",
+          "size": 724,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 58,
+          "playState": "finished"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 13,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 30,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 98,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 38,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 16,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 35,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 23,
+          "playState": "running"
+        },
+        {
+          "name": "stream-in",
+          "duration": 420,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 19,
+          "playState": "running"
+        },
+        {
+          "name": "fade-in",
+          "duration": 150,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 2,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "article",
+          "size": 724,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 180,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "p",
+          "size": 356,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "article",
+          "size": 724,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 350,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 320,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "article",
+          "size": 724,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 440,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 22,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 80,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 440,
+          "playState": "finished"
+        },
+        {
+          "name": "spin",
+          "duration": 1100,
+          "delay": 0,
+          "iterations": "infinite",
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "svg",
+          "size": 27,
+          "playState": "running"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 160,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 440,
+          "playState": "finished"
+        },
+        {
+          "name": "pop-in",
+          "duration": 300,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 22,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-in",
+          "duration": 200,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "span",
+          "size": 75,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "article",
+          "size": 724,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "article",
+          "size": 724,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 250,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "running"
+        },
+        {
+          "name": "fade-up",
+          "duration": 450,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "article",
+          "size": 724,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 400,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "finished"
+        },
+        {
+          "name": "fade-up",
+          "duration": 400,
+          "delay": 0,
+          "iterations": 1,
+          "easing": "linear",
+          "direction": "normal",
+          "tag": "div",
+          "size": 356,
+          "playState": "finished"
+        }
+      ],
+      "cadence": {
+        "mutations": 183,
+        "spanMs": 7957,
+        "medianGapMs": 34.7,
+        "p90GapMs": 100.1,
+        "approxChars": 966
+      }
+    }
+  }
+}
