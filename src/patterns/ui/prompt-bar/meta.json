@@ -1,0 +1,18 @@
+{
+  "slug": "prompt-bar",
+  "name": "Prompt Bar",
+  "family": "ui",
+  "summary": "A composer with @-mention and slash-command menus, a model picker, and a rounded or pill shell.",
+  "tags": ["composer", "input", "mentions", "slash-commands", "model-picker", "chips"],
+  "complexity": "complex",
+  "js": true,
+  "helpers": ["ticker"],
+  "options": [],
+  "animations": [
+    { "selector": ".ptn-prompt-bar", "role": "entrance", "duration": 560, "easing": "cubic-bezier(0.22, 0.61, 0.36, 1)", "iterations": 1, "refDuration": 600 },
+    { "selector": ".ptn-prompt-bar__menu[data-open]", "role": "menu pop", "duration": 190, "easing": "cubic-bezier(0.23, 1, 0.32, 1)", "iterations": 1, "refDuration": 180, "dynamic": true }
+  ],
+  "reference": { "site": "beautiful-ui", "key": "prompt-bar" },
+  "a11y": { "status": "mention, command, model, and send announced" },
+  "order": 8
+}

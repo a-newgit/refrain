@@ -1,0 +1,18 @@
+{
+  "slug": "records-grid",
+  "name": "Records Grid",
+  "family": "ui",
+  "summary": "A sortable records table with tag chips, graded relationship badges, and a footer aggregate that recalculates.",
+  "tags": ["table", "records", "sorting", "chips", "aggregate"],
+  "complexity": "complex",
+  "js": true,
+  "helpers": ["ticker"],
+  "options": [],
+  "animations": [
+    { "selector": ".ptn-records-grid", "role": "entrance", "duration": 640, "easing": "cubic-bezier(0.25, 0.6, 0.3, 1)", "iterations": 1, "refDuration": 600 },
+    { "selector": ".ptn-records-grid__row", "role": "row-settle", "duration": 520, "easing": "cubic-bezier(0.25, 0.6, 0.3, 1)", "iterations": 1, "refDuration": 600 }
+  ],
+  "reference": { "site": "beautiful-ui", "key": "records-table" },
+  "a11y": { "status": "sort order announced" },
+  "order": 12
+}

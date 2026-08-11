@@ -1,0 +1,18 @@
+{
+  "slug": "diff-table",
+  "name": "Diff Table",
+  "family": "ui",
+  "summary": "Proposed edits sweep down a table as del/ins diffs, then hold for apply or revert.",
+  "tags": ["diff", "table", "edits", "review", "human-in-the-loop"],
+  "complexity": "medium",
+  "js": true,
+  "helpers": ["ticker"],
+  "options": [],
+  "animations": [
+    { "selector": ".ptn-diff-table", "role": "entrance", "duration": 560, "easing": "cubic-bezier(0.25, 0.6, 0.3, 1)", "iterations": 1, "refDuration": 600 },
+    { "selector": ".ptn-diff-table__new", "role": "reveal", "duration": 500, "easing": "ease-out", "iterations": 1, "refDuration": 600, "dynamic": true }
+  ],
+  "reference": { "site": "beautiful-ui", "key": "diff-table" },
+  "a11y": { "status": "sweep and outcome announced" },
+  "order": 11
+}

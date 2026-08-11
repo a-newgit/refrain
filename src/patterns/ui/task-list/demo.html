@@ -1,0 +1,58 @@
+<section class="ptn-task-list" data-view="capsule" aria-label="Agent task list">
+  <header class="ptn-task-list__bar">
+    <p class="ptn-task-list__title">Roast-day tasks</p>
+    <div class="ptn-task-list__views" role="group" aria-label="Row layout">
+      <button type="button" class="ptn-task-list__view" data-ptn-view="capsule" aria-pressed="true">Capsules</button>
+      <button type="button" class="ptn-task-list__view" data-ptn-view="list" aria-pressed="false">List</button>
+    </div>
+  </header>
+  <ol class="ptn-task-list__rows">
+    <li class="ptn-task-list__row" data-state="running">
+      <span class="ptn-task-list__glyph" aria-hidden="true">
+        <svg class="ptn-task-list__check" viewBox="0 0 12 12"><path d="M2.4 6.6l2.5 2.5 4.7-5.4"/></svg>
+        <span class="ptn-task-list__spinner"></span>
+        <span class="ptn-task-list__badge">14</span>
+      </span>
+      <span class="ptn-task-list__task">Verify green-lot intake</span>
+      <span class="ptn-task-list__metric">4/14 lots</span>
+    </li>
+    <li class="ptn-task-list__row" data-state="queued">
+      <span class="ptn-task-list__glyph" aria-hidden="true">
+        <svg class="ptn-task-list__check" viewBox="0 0 12 12"><path d="M2.4 6.6l2.5 2.5 4.7-5.4"/></svg>
+        <span class="ptn-task-list__spinner"></span>
+        <span class="ptn-task-list__badge">5</span>
+      </span>
+      <span class="ptn-task-list__task">Score batch freshness risk</span>
+      <span class="ptn-task-list__metric">queued</span>
+    </li>
+    <li class="ptn-task-list__row" data-state="queued">
+      <span class="ptn-task-list__glyph" aria-hidden="true">
+        <svg class="ptn-task-list__check" viewBox="0 0 12 12"><path d="M2.4 6.6l2.5 2.5 4.7-5.4"/></svg>
+        <span class="ptn-task-list__spinner"></span>
+        <span class="ptn-task-list__badge">7</span>
+      </span>
+      <span class="ptn-task-list__task">Rebuild café reorder queue</span>
+      <span class="ptn-task-list__metric">queued</span>
+    </li>
+    <li class="ptn-task-list__row" data-state="queued">
+      <span class="ptn-task-list__glyph" aria-hidden="true">
+        <svg class="ptn-task-list__check" viewBox="0 0 12 12"><path d="M2.4 6.6l2.5 2.5 4.7-5.4"/></svg>
+        <span class="ptn-task-list__spinner"></span>
+        <span class="ptn-task-list__badge">2</span>
+      </span>
+      <span class="ptn-task-list__task">Draft supplier follow-ups</span>
+      <span class="ptn-task-list__metric">queued</span>
+      <ul class="ptn-task-list__subs" hidden>
+        <li class="ptn-task-list__sub" hidden>
+          <span class="ptn-task-list__sub-name">Cloudforest Estate — freshness query</span>
+          <span class="ptn-task-list__sub-tag">draft</span>
+        </li>
+        <li class="ptn-task-list__sub" hidden>
+          <span class="ptn-task-list__sub-name">Kanzu Hills — reorder note</span>
+          <span class="ptn-task-list__sub-tag">draft</span>
+        </li>
+      </ul>
+    </li>
+  </ol>
+  <p class="ptn-task-list__sr" role="status" aria-live="polite"></p>
+</section>

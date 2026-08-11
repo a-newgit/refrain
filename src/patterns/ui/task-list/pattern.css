@@ -1,0 +1,296 @@
+.ptn-task-list {
+  color-scheme: light dark;
+  --ptn-fg: light-dark(#1b1b1f, #e8e8ec);
+  --ptn-fg-muted: light-dark(#6e6e78, #94949e);
+  --ptn-surface: light-dark(#ffffff, #1c1c21);
+  --ptn-bg: light-dark(#fafafa, #131316);
+  --ptn-border: light-dark(#e2e2e6, #2c2c33);
+  --ptn-accent: light-dark(#3663d8, #7a9bf0);
+
+  position: relative;
+  max-width: 26rem;
+  padding: 0.9rem 1rem 1rem;
+  border: 1px solid var(--ptn-border);
+  border-radius: 12px;
+  background: var(--ptn-surface);
+  color: var(--ptn-fg);
+  font-size: 0.875em;
+  line-height: 1.45;
+}
+
+.ptn-task-list__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0 0 0.7rem;
+}
+
+.ptn-task-list__title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.ptn-task-list__views {
+  display: flex;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--ptn-border);
+  border-radius: 8px;
+  background: var(--ptn-bg);
+}
+
+.ptn-task-list__view {
+  font: inherit;
+  font-size: 0.78em;
+  color: var(--ptn-fg-muted);
+  background: none;
+  border: 0;
+  border-radius: 6px;
+  padding: 0.18rem 0.6rem;
+  cursor: pointer;
+  transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1),
+    color 150ms cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ptn-task-list__view:hover {
+  color: var(--ptn-fg);
+}
+
+.ptn-task-list__view[aria-pressed="true"] {
+  background: var(--ptn-surface);
+  color: var(--ptn-fg);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.14);
+}
+
+.ptn-task-list__view:focus-visible {
+  outline: 2px solid var(--ptn-accent);
+  outline-offset: 1px;
+}
+
+.ptn-task-list__rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.ptn-task-list__row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--ptn-border);
+  border-radius: 999px;
+  background: var(--ptn-bg);
+  transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  animation: ptn-task-list-in calc(0.47s * var(--ptn-tempo, 1)) cubic-bezier(0.25, 0.6, 0.3, 1) both;
+}
+
+.ptn-task-list__row:nth-child(2) { animation-delay: calc(90ms * var(--ptn-tempo, 1)); }
+.ptn-task-list__row:nth-child(3) { animation-delay: calc(180ms * var(--ptn-tempo, 1)); }
+.ptn-task-list__row:nth-child(4) { animation-delay: calc(270ms * var(--ptn-tempo, 1)); }
+
+.ptn-task-list__row:has(.ptn-task-list__subs:not([hidden])) {
+  border-radius: 18px;
+}
+
+.ptn-task-list[data-view="list"] .ptn-task-list__rows {
+  gap: 0;
+}
+
+.ptn-task-list[data-view="list"] .ptn-task-list__row {
+  border-color: transparent;
+  border-bottom-color: var(--ptn-border);
+  border-radius: 0;
+  background: transparent;
+  padding: 0.5rem 0.2rem;
+}
+
+.ptn-task-list[data-view="list"] .ptn-task-list__row:last-child {
+  border-bottom-color: transparent;
+}
+
+.ptn-task-list__glyph {
+  position: relative;
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.ptn-task-list__check,
+.ptn-task-list__spinner,
+.ptn-task-list__badge {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ptn-task-list__check {
+  fill: none;
+  stroke: var(--ptn-accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+  scale: 0.4;
+}
+
+.ptn-task-list__row[data-state="done"] .ptn-task-list__check {
+  opacity: 1;
+  scale: 1;
+  animation: ptn-task-list-pop calc(0.3s * var(--ptn-tempo, 1)) cubic-bezier(0.34, 1.4, 0.44, 1) both;
+}
+
+.ptn-task-list__spinner {
+  visibility: hidden;
+  box-sizing: border-box;
+  border: 2px solid color-mix(in srgb, var(--ptn-accent) 25%, transparent);
+  border-top-color: var(--ptn-accent);
+  border-radius: 50%;
+  animation: ptn-task-list-spin calc(1.14s * var(--ptn-tempo, 1)) linear infinite;
+}
+
+.ptn-task-list__row[data-state="running"] .ptn-task-list__spinner {
+  visibility: visible;
+}
+
+.ptn-task-list__badge {
+  display: none;
+  place-items: center;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ptn-fg) 8%, transparent);
+  color: var(--ptn-fg);
+  font-size: 0.68em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.ptn-task-list__row[data-state="queued"] .ptn-task-list__badge {
+  display: grid;
+}
+
+.ptn-task-list__task {
+  min-width: 0;
+  font-weight: 500;
+}
+
+.ptn-task-list__row[data-state="queued"] .ptn-task-list__task {
+  color: var(--ptn-fg-muted);
+  font-weight: 400;
+}
+
+.ptn-task-list__metric {
+  color: var(--ptn-fg-muted);
+  font-size: 0.82em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ptn-task-list__row[data-state="running"] .ptn-task-list__metric {
+  color: var(--ptn-accent);
+}
+
+.ptn-task-list__subs {
+  grid-column: 1 / -1;
+  list-style: none;
+  margin: 0.15rem 0 0.1rem;
+  padding: 0 0 0 1.75rem;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.ptn-task-list__subs[hidden] {
+  display: none;
+}
+
+.ptn-task-list__sub {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82em;
+  color: var(--ptn-fg-muted);
+  animation: ptn-task-list-sub-in calc(0.2s * var(--ptn-tempo, 1)) ease both;
+}
+
+.ptn-task-list__sub[hidden] {
+  display: none;
+}
+
+.ptn-task-list__sub-name {
+  min-width: 0;
+}
+
+.ptn-task-list__sub-tag {
+  font-size: 0.78em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid var(--ptn-border);
+  border-radius: 999px;
+  padding: 0.02rem 0.4rem;
+}
+
+.ptn-task-list__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@keyframes ptn-task-list-in {
+  from {
+    opacity: 0;
+    translate: 0 0.55rem;
+  }
+}
+
+@keyframes ptn-task-list-spin {
+  to {
+    rotate: 1turn;
+  }
+}
+
+@keyframes ptn-task-list-pop {
+  from {
+    opacity: 0;
+    scale: 0.4;
+  }
+  65% {
+    scale: 1.15;
+  }
+}
+
+@keyframes ptn-task-list-sub-in {
+  from {
+    opacity: 0;
+    translate: 0 0.3rem;
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-task-list .ptn-task-list__row,
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-task-list .ptn-task-list__spinner,
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-task-list .ptn-task-list__check,
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-task-list .ptn-task-list__sub {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-task-list__row,
+  .ptn-task-list__spinner,
+  .ptn-task-list__check,
+  .ptn-task-list__sub {
+    animation: none;
+  }
+  .ptn-task-list__row,
+  .ptn-task-list__view {
+    transition: none;
+  }
+}

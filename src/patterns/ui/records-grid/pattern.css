@@ -1,0 +1,256 @@
+.ptn-records-grid {
+  color-scheme: light dark;
+  --ptn-fg: light-dark(#1b1b1f, #e8e8ec);
+  --ptn-fg-muted: light-dark(#6e6e78, #94949e);
+  --ptn-surface: light-dark(#ffffff, #1c1c21);
+  --ptn-bg: light-dark(#fafafa, #131316);
+  --ptn-border: light-dark(#e2e2e6, #2c2c33);
+  --ptn-accent: light-dark(#3663d8, #7a9bf0);
+  --ptn-records-grid-strong: light-dark(#25794a, #7bcf9e);
+  --ptn-records-grid-weak: light-dark(#96691d, #d8ab58);
+
+  position: relative;
+  max-width: 42rem;
+  border: 1px solid var(--ptn-border);
+  border-radius: 10px;
+  background: var(--ptn-surface);
+  color: var(--ptn-fg);
+  font-size: 0.875em;
+  line-height: 1.45;
+  overflow: hidden;
+  animation: ptn-records-grid-in calc(0.64s * var(--ptn-tempo, 1)) cubic-bezier(0.25, 0.6, 0.3, 1) both;
+}
+
+.ptn-records-grid__scroll {
+  overflow-x: auto;
+}
+
+.ptn-records-grid__table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+}
+
+.ptn-records-grid__caption {
+  text-align: left;
+  padding: 0.75rem 0.9rem 0.55rem;
+  font-weight: 550;
+}
+
+.ptn-records-grid__caption small {
+  margin-left: 0.4rem;
+  font-size: 0.86em;
+  font-weight: 400;
+  color: var(--ptn-fg-muted);
+}
+
+.ptn-records-grid__table thead th {
+  text-align: left;
+  font-size: 0.72em;
+  font-weight: 550;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--ptn-fg-muted);
+  padding: 0.35rem 0.9rem;
+  background: var(--ptn-bg);
+  border-block: 1px solid var(--ptn-border);
+  white-space: nowrap;
+}
+
+.ptn-records-grid__sort {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  background: none;
+  border: 0;
+  margin: 0;
+  padding: 0.15rem 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: color 120ms ease-out;
+}
+
+.ptn-records-grid__sort:hover {
+  color: var(--ptn-fg);
+}
+
+.ptn-records-grid th[aria-sort="ascending"] .ptn-records-grid__sort,
+.ptn-records-grid th[aria-sort="descending"] .ptn-records-grid__sort {
+  color: var(--ptn-fg);
+}
+
+.ptn-records-grid__dir {
+  display: inline-block;
+  opacity: 0;
+  rotate: 0deg;
+  transition: rotate 140ms cubic-bezier(0.23, 1, 0.32, 1), opacity 120ms ease-out;
+}
+
+.ptn-records-grid__dir::before {
+  content: "▾";
+}
+
+.ptn-records-grid th[aria-sort="descending"] .ptn-records-grid__dir {
+  opacity: 1;
+}
+
+.ptn-records-grid th[aria-sort="ascending"] .ptn-records-grid__dir {
+  opacity: 1;
+  rotate: 180deg;
+}
+
+.ptn-records-grid__sort:focus-visible,
+.ptn-records-grid__calc:focus-visible {
+  outline: 2px solid var(--ptn-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.ptn-records-grid__row {
+  animation: ptn-records-grid-row calc(0.52s * var(--ptn-tempo, 1)) cubic-bezier(0.25, 0.6, 0.3, 1) both;
+  animation-delay: calc(var(--ptn-records-grid-i, 0) * 60ms * var(--ptn-tempo, 1));
+  transition: background-color 120ms ease-out;
+}
+
+.ptn-records-grid__row:hover {
+  background-color: color-mix(in srgb, var(--ptn-accent) 5%, transparent);
+}
+
+.ptn-records-grid__row > th,
+.ptn-records-grid__row > td {
+  text-align: left;
+  vertical-align: top;
+  font-weight: 400;
+  padding: 0.5rem 0.9rem;
+  border-bottom: 1px solid var(--ptn-border);
+}
+
+.ptn-records-grid__co {
+  font-weight: 550;
+}
+
+.ptn-records-grid__city {
+  display: block;
+  font-size: 0.82em;
+  font-weight: 400;
+  color: var(--ptn-fg-muted);
+}
+
+.ptn-records-grid__chip {
+  display: inline-block;
+  padding: 0.05rem 0.45rem;
+  margin: 0 0.15rem 0.15rem 0;
+  border-radius: 999px;
+  font-size: 0.82em;
+  white-space: nowrap;
+  color: color-mix(in srgb, var(--ptn-accent) 72%, var(--ptn-fg));
+  background: color-mix(in srgb, var(--ptn-accent) 9%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ptn-accent) 22%, transparent);
+}
+
+.ptn-records-grid__when {
+  color: var(--ptn-fg-muted);
+  white-space: nowrap;
+}
+
+.ptn-records-grid__grade {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.ptn-records-grid__dot {
+  flex: none;
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.ptn-records-grid__grade[data-ptn-grade="strong"] { color: var(--ptn-records-grid-strong); }
+.ptn-records-grid__grade[data-ptn-grade="steady"] { color: var(--ptn-accent); }
+.ptn-records-grid__grade[data-ptn-grade="weak"] { color: var(--ptn-records-grid-weak); }
+.ptn-records-grid__grade[data-ptn-grade="dormant"] { color: var(--ptn-fg-muted); }
+
+.ptn-records-grid__site {
+  color: var(--ptn-accent);
+  white-space: nowrap;
+}
+
+.ptn-records-grid__site--none {
+  color: var(--ptn-fg-muted);
+}
+
+.ptn-records-grid__sum td {
+  padding: 0.45rem 0.9rem;
+  background: var(--ptn-bg);
+  color: var(--ptn-fg-muted);
+  font-size: 0.86em;
+  white-space: nowrap;
+}
+
+.ptn-records-grid__calc {
+  font: inherit;
+  color: var(--ptn-accent);
+  background: none;
+  border: 1px dashed color-mix(in srgb, var(--ptn-accent) 45%, transparent);
+  border-radius: 6px;
+  padding: 0.05rem 0.5rem;
+  cursor: pointer;
+  transition: background-color 120ms ease-out, border-color 120ms ease-out;
+}
+
+.ptn-records-grid__calc:hover {
+  background-color: color-mix(in srgb, var(--ptn-accent) 8%, transparent);
+  border-color: var(--ptn-accent);
+}
+
+.ptn-records-grid__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@keyframes ptn-records-grid-in {
+  from {
+    opacity: 0;
+    translate: 0 0.6rem;
+  }
+}
+
+@keyframes ptn-records-grid-row {
+  from {
+    opacity: 0;
+    translate: 0 0.4rem;
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-records-grid,
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-records-grid .ptn-records-grid__row {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-records-grid,
+  .ptn-records-grid .ptn-records-grid__row {
+    animation: none;
+  }
+
+  .ptn-records-grid__sort,
+  .ptn-records-grid__dir,
+  .ptn-records-grid__calc,
+  .ptn-records-grid__row {
+    transition: none;
+  }
+}

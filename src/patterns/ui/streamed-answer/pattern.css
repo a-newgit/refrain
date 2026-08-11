@@ -1,0 +1,196 @@
+.ptn-streamed-answer {
+  color-scheme: light dark;
+  max-width: 26rem;
+  padding: 1rem 1.1rem 1.1rem;
+  border: 1px solid var(--ptn-border, light-dark(#e2e2e6, #2c2c33));
+  border-radius: 10px;
+  background: var(--ptn-surface, light-dark(#ffffff, #1c1c21));
+  color: var(--ptn-fg, light-dark(#1b1b1f, #e8e8ec));
+  font-size: 0.875em;
+  line-height: 1.55;
+  animation: ptn-streamed-answer-in calc(0.56s * var(--ptn-tempo, 1)) cubic-bezier(0.22, 0.7, 0.3, 1) both;
+}
+
+.ptn-streamed-answer__q {
+  margin: 0 0 0.6rem;
+  font-weight: 550;
+}
+
+.ptn-streamed-answer__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.ptn-streamed-answer__avatars {
+  display: flex;
+}
+
+.ptn-streamed-answer__avatar {
+  display: grid;
+  place-items: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 50%;
+  font-size: 0.6em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: color-mix(in srgb, var(--ptn-accent, light-dark(#3663d8, #7a9bf0)) 85%, var(--ptn-fg, light-dark(#1b1b1f, #e8e8ec)));
+  background: color-mix(in srgb, var(--ptn-accent, light-dark(#3663d8, #7a9bf0)) 14%, var(--ptn-surface, light-dark(#ffffff, #1c1c21)));
+  border: 2px solid var(--ptn-surface, light-dark(#ffffff, #1c1c21));
+}
+
+.ptn-streamed-answer__avatar + .ptn-streamed-answer__avatar {
+  margin-left: -0.45rem;
+}
+
+.ptn-streamed-answer__count {
+  color: var(--ptn-fg-muted, light-dark(#6e6e78, #94949e));
+  font-size: 0.85em;
+}
+
+.ptn-streamed-answer__body {
+  margin: 0;
+  min-height: 4.65em;
+}
+
+.ptn-streamed-answer__seg {
+  animation: ptn-streamed-answer-seg calc(450ms * var(--ptn-tempo, 1)) linear both;
+}
+
+.ptn-streamed-answer__cite {
+  font: inherit;
+  font-size: 0.85em;
+  color: var(--ptn-accent, light-dark(#3663d8, #7a9bf0));
+  background: color-mix(in srgb, var(--ptn-accent, light-dark(#3663d8, #7a9bf0)) 8%, transparent);
+  border: 0;
+  border-radius: 999px;
+  padding: 0.05rem 0.45rem;
+  cursor: pointer;
+  transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ptn-streamed-answer__cite:hover {
+  background: color-mix(in srgb, var(--ptn-accent, light-dark(#3663d8, #7a9bf0)) 18%, transparent);
+}
+
+.ptn-streamed-answer__cite[aria-pressed="true"] {
+  color: var(--ptn-surface, light-dark(#ffffff, #1c1c21));
+  background: var(--ptn-accent, light-dark(#3663d8, #7a9bf0));
+}
+
+.ptn-streamed-answer__after {
+  display: none;
+  margin-top: 0.85rem;
+}
+
+.ptn-streamed-answer[data-ptn-done] .ptn-streamed-answer__after {
+  display: block;
+}
+
+.ptn-streamed-answer__actions {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+  animation: ptn-streamed-answer-up calc(350ms * var(--ptn-tempo, 1)) ease both;
+}
+
+.ptn-streamed-answer__followups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  animation: ptn-streamed-answer-up calc(350ms * var(--ptn-tempo, 1)) ease both;
+  animation-delay: calc(90ms * var(--ptn-tempo, 1));
+}
+
+.ptn-streamed-answer__action,
+.ptn-streamed-answer__followup {
+  font: inherit;
+  color: var(--ptn-fg, light-dark(#1b1b1f, #e8e8ec));
+  background: none;
+  border: 1px solid var(--ptn-border, light-dark(#e2e2e6, #2c2c33));
+  border-radius: 999px;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 150ms cubic-bezier(0.4, 0, 0.2, 1), background-color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ptn-streamed-answer__action {
+  font-size: 0.85em;
+  color: var(--ptn-fg-muted, light-dark(#6e6e78, #94949e));
+}
+
+.ptn-streamed-answer__action:hover,
+.ptn-streamed-answer__followup:hover {
+  border-color: var(--ptn-fg-muted, light-dark(#6e6e78, #94949e));
+}
+
+.ptn-streamed-answer__followup {
+  color: var(--ptn-accent, light-dark(#3663d8, #7a9bf0));
+}
+
+.ptn-streamed-answer button:focus-visible {
+  outline: 2px solid var(--ptn-accent, light-dark(#3663d8, #7a9bf0));
+  outline-offset: 2px;
+}
+
+.ptn-streamed-answer__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@keyframes ptn-streamed-answer-in {
+  from {
+    opacity: 0;
+    translate: 0 0.5rem;
+  }
+}
+
+/* Streamed and settled text wipes in via clip-path instead of an opacity
+   fade: mid-reveal glyphs stay at full contrast, so an accessibility audit
+   can land at any instant without catching half-faded text. The negative
+   inset leaves room for focus outlines once the animation fills forward. */
+@keyframes ptn-streamed-answer-seg {
+  from {
+    clip-path: inset(-0.5em 100% -0.5em -0.5em);
+  }
+  to {
+    clip-path: inset(-0.5em);
+  }
+}
+
+@keyframes ptn-streamed-answer-up {
+  from {
+    translate: 0 0.35rem;
+    clip-path: inset(-0.5em 100% -0.5em -0.5em);
+  }
+  to {
+    clip-path: inset(-0.5em);
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-streamed-answer,
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-streamed-answer :is(.ptn-streamed-answer__seg, .ptn-streamed-answer__actions, .ptn-streamed-answer__followups) {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-streamed-answer,
+  .ptn-streamed-answer__seg,
+  .ptn-streamed-answer__actions,
+  .ptn-streamed-answer__followups {
+    animation: none;
+  }
+
+  .ptn-streamed-answer__cite,
+  .ptn-streamed-answer__action,
+  .ptn-streamed-answer__followup {
+    transition: none;
+  }
+}

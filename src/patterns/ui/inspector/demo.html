@@ -1,0 +1,49 @@
+<section class="ptn-inspector" aria-label="Card inspector">
+  <header class="ptn-inspector__head">
+    <p class="ptn-inspector__title">Inspector <span class="ptn-inspector__target">Harbor Blend · shelf card</span></p>
+    <button type="button" class="ptn-inspector__adjust">Adjust to spec</button>
+  </header>
+  <div class="ptn-inspector__body">
+    <div class="ptn-inspector__stage">
+      <div class="ptn-inspector__card">
+        <span class="ptn-inspector__band" aria-hidden="true"></span>
+        <p class="ptn-inspector__kicker">Roastline · No. 7</p>
+        <p class="ptn-inspector__name">Harbor Blend</p>
+        <p class="ptn-inspector__notes">cocoa · orange peel</p>
+      </div>
+    </div>
+    <div class="ptn-inspector__panel">
+      <fieldset class="ptn-inspector__group">
+        <legend class="ptn-inspector__legend">Layout</legend>
+        <div class="ptn-inspector__pair">
+          <label class="ptn-inspector__field" data-ptn-prop="w">
+            <span class="ptn-inspector__key">W</span>
+            <input class="ptn-inspector__input" type="number" value="168" min="120" max="240" step="4" aria-label="Width">
+          </label>
+          <label class="ptn-inspector__field" data-ptn-prop="h">
+            <span class="ptn-inspector__key">H</span>
+            <input class="ptn-inspector__input" type="number" value="96" min="72" max="160" step="4" aria-label="Height">
+          </label>
+        </div>
+      </fieldset>
+      <label class="ptn-inspector__field" data-ptn-prop="r">
+        <span class="ptn-inspector__key">Radius</span>
+        <input class="ptn-inspector__input" type="number" value="0" min="0" max="24" step="2" aria-label="Corner radius">
+      </label>
+      <label class="ptn-inspector__field" data-ptn-prop="o">
+        <span class="ptn-inspector__key">Opacity</span>
+        <span class="ptn-inspector__unitwrap"><input class="ptn-inspector__input" type="number" value="72" min="40" max="100" step="4" aria-label="Opacity"><span class="ptn-inspector__unit">%</span></span>
+      </label>
+      <label class="ptn-inspector__field" data-ptn-prop="t">
+        <span class="ptn-inspector__key">Type</span>
+        <select class="ptn-inspector__select">
+          <option value="">Select type…</option>
+          <option value="sans">Roastline Sans</option>
+          <option value="serif">Batch Serif</option>
+          <option value="mono">Crate Mono</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  <p class="ptn-inspector__status" role="status" aria-live="polite"></p>
+</section>

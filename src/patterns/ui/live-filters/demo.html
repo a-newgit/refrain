@@ -1,0 +1,51 @@
+<section class="ptn-live-filters" aria-label="Roast queue">
+  <div class="ptn-live-filters__chips" role="group" aria-label="Filter tasks by status">
+    <button type="button" class="ptn-live-filters__chip" data-ptn-filter="all">All <span class="ptn-live-filters__count">5</span></button>
+    <button type="button" class="ptn-live-filters__chip" data-ptn-filter="todo">To do <span class="ptn-live-filters__count">2</span></button>
+    <button type="button" class="ptn-live-filters__chip" data-ptn-filter="roasting">Roasting <span class="ptn-live-filters__count">2</span></button>
+    <button type="button" class="ptn-live-filters__chip" data-ptn-filter="done">Done <span class="ptn-live-filters__count">1</span></button>
+  </div>
+  <table class="ptn-live-filters__table">
+    <thead>
+      <tr>
+        <th scope="col">Task</th>
+        <th scope="col">Date</th>
+        <th scope="col">Status</th>
+        <th scope="col">Partner</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="ptn-live-filters__row" data-ptn-status="roasting">
+        <td>Roast Midnight Ember, batch 88</td>
+        <td>Aug 11</td>
+        <td><span class="ptn-live-filters__badge ptn-live-filters__badge--roasting">Roasting</span></td>
+        <td>Cascara Supply Co.</td>
+      </tr>
+      <tr class="ptn-live-filters__row" data-ptn-status="todo">
+        <td>Cup Kiambu AB samples</td>
+        <td>Aug 12</td>
+        <td><span class="ptn-live-filters__badge ptn-live-filters__badge--todo">To do</span></td>
+        <td>Nordlys Imports</td>
+      </tr>
+      <tr class="ptn-live-filters__row" data-ptn-status="roasting">
+        <td>Degas check, Harbor Blend</td>
+        <td>Aug 11</td>
+        <td><span class="ptn-live-filters__badge ptn-live-filters__badge--roasting">Roasting</span></td>
+        <td>Roastline QC</td>
+      </tr>
+      <tr class="ptn-live-filters__row" data-ptn-status="todo">
+        <td>Restock Huila lot 214</td>
+        <td>Aug 14</td>
+        <td><span class="ptn-live-filters__badge ptn-live-filters__badge--todo">To do</span></td>
+        <td>Finca El Roble</td>
+      </tr>
+      <tr class="ptn-live-filters__row" data-ptn-status="done">
+        <td>Ship order #1042</td>
+        <td>Aug 8</td>
+        <td><span class="ptn-live-filters__badge ptn-live-filters__badge--done">Done</span></td>
+        <td>Driftwood Cafe</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="ptn-live-filters__status" role="status" aria-live="polite"></p>
+</section>

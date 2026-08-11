@@ -1,0 +1,18 @@
+{
+  "slug": "thinking-trace",
+  "name": "Thinking Trace",
+  "family": "ui",
+  "summary": "The agent's working trace, streamed line by line — steps, reasoning, searches, or code — then folded to a one-line summary.",
+  "tags": ["thinking", "reasoning", "trace", "agent", "collapsible"],
+  "complexity": "medium",
+  "js": true,
+  "helpers": ["ticker"],
+  "options": [],
+  "animations": [
+    { "selector": ".ptn-thinking-trace", "role": "entrance", "duration": 560, "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 600 },
+    { "selector": ".ptn-thinking-trace__line", "role": "line entrance", "duration": 340, "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 320, "dynamic": true }
+  ],
+  "reference": { "site": "beautiful-ui", "key": "thinking-state" },
+  "a11y": { "status": "thinking label announced" },
+  "order": 2
+}

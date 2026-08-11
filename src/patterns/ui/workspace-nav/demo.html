@@ -1,0 +1,46 @@
+<nav class="ptn-workspace-nav" aria-label="Roastline workspace">
+  <header class="ptn-workspace-nav__id">
+    <span class="ptn-workspace-nav__mark" aria-hidden="true">RL</span>
+    <span class="ptn-workspace-nav__names">
+      <span class="ptn-workspace-nav__title">Roastline</span>
+      <span class="ptn-workspace-nav__sub">production workspace</span>
+    </span>
+  </header>
+  <button type="button" class="ptn-workspace-nav__jump">
+    <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="7" r="3.8"/><path d="m10 10 3 3"/></svg>
+    <span class="ptn-workspace-nav__jump-label">New task or search</span>
+    <kbd class="ptn-workspace-nav__kbd" aria-hidden="true">/</kbd>
+  </button>
+  <ul class="ptn-workspace-nav__list">
+    <li><button type="button" class="ptn-workspace-nav__item" data-ptn-nav="home" aria-current="true">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 7.3 8 3.2l4.8 4.1v5.5H3.2Z"/></svg>
+      Overview</button></li>
+    <li><button type="button" class="ptn-workspace-nav__item" data-ptn-nav="tasks">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2.4 9.6 6.4 13.6 8 9.6 9.6 8 13.6 6.4 9.6 2.4 8 6.4 6.4Z"/></svg>
+      Agent tasks<span class="ptn-workspace-nav__badge">4</span></button></li>
+    <li><button type="button" class="ptn-workspace-nav__item" data-ptn-nav="inbox">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 4.4h10.8v7.2H2.6Z"/><path d="M2.6 8.4h3.2a2.2 2.2 0 0 0 4.4 0h3.2"/></svg>
+      Inbox</button></li>
+  </ul>
+  <section class="ptn-workspace-nav__group">
+    <button type="button" class="ptn-workspace-nav__group-toggle" aria-expanded="true">
+      <svg class="ptn-workspace-nav__chev" aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5.4 6.6 2.6 2.8 2.6-2.8"/></svg>
+      Objects
+    </button>
+    <ul class="ptn-workspace-nav__group-list ptn-workspace-nav__group-list--objects">
+      <li><button type="button" class="ptn-workspace-nav__item" data-ptn-nav="suppliers"><span class="ptn-workspace-nav__dot" aria-hidden="true"></span>Suppliers</button></li>
+      <li><button type="button" class="ptn-workspace-nav__item" data-ptn-nav="inventory"><span class="ptn-workspace-nav__dot" aria-hidden="true"></span>Green inventory</button></li>
+      <li><button type="button" class="ptn-workspace-nav__item" data-ptn-nav="blends"><span class="ptn-workspace-nav__dot" aria-hidden="true"></span>Blends</button></li>
+      <li><button type="button" class="ptn-workspace-nav__item" data-ptn-nav="cafes"><span class="ptn-workspace-nav__dot" aria-hidden="true"></span>Cafés</button></li>
+    </ul>
+  </section>
+  <section class="ptn-workspace-nav__group">
+    <p class="ptn-workspace-nav__group-label">Recent</p>
+    <ul class="ptn-workspace-nav__group-list">
+      <li><button type="button" class="ptn-workspace-nav__item ptn-workspace-nav__item--recent" data-ptn-nav="recent-1"><span class="ptn-workspace-nav__trunc">Worka lot held at port</span></button></li>
+      <li><button type="button" class="ptn-workspace-nav__item ptn-workspace-nav__item--recent" data-ptn-nav="recent-2"><span class="ptn-workspace-nav__trunc">Q4 espresso blend margins</span></button></li>
+      <li><button type="button" class="ptn-workspace-nav__item ptn-workspace-nav__item--recent" data-ptn-nav="recent-3"><span class="ptn-workspace-nav__trunc">Café reorder cadence check</span></button></li>
+    </ul>
+  </section>
+  <p class="ptn-workspace-nav__sr" role="status" aria-live="polite"></p>
+</nav>

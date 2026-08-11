@@ -1,0 +1,18 @@
+{
+  "slug": "task-list",
+  "name": "Task List",
+  "family": "ui",
+  "summary": "A checklist the agent works through in place — queued badges, live metrics, checks as tasks land.",
+  "tags": ["tasks", "checklist", "status", "progress", "agent"],
+  "complexity": "medium",
+  "js": true,
+  "helpers": ["ticker"],
+  "options": [],
+  "animations": [
+    { "selector": ".ptn-task-list__row", "role": "entrance", "duration": 470, "easing": "cubic-bezier(0.25, 0.6, 0.3, 1)", "iterations": 1, "refDuration": 450 },
+    { "selector": ".ptn-task-list__spinner", "role": "spin", "duration": 1140, "easing": "linear", "iterations": "infinite", "refDuration": 1100 }
+  ],
+  "reference": { "site": "beautiful-ui", "key": "task-rows" },
+  "a11y": { "status": "task completions announced" },
+  "order": 6
+}

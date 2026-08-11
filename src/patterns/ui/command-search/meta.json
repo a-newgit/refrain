@@ -1,0 +1,18 @@
+{
+  "slug": "command-search",
+  "name": "Command Search",
+  "family": "ui",
+  "summary": "Type-to-filter palette of agent commands with an arrow-key highlight, Enter to queue, and an empty state that names terms that do match.",
+  "tags": ["command-palette", "search", "filter", "keyboard", "empty-state"],
+  "complexity": "medium",
+  "js": true,
+  "helpers": ["ticker"],
+  "options": [],
+  "animations": [
+    { "selector": ".ptn-command-search", "role": "entrance", "duration": 560, "easing": "cubic-bezier(0.25, 0.6, 0.3, 1)", "iterations": 1, "refDuration": 600 },
+    { "selector": ".ptn-command-search__row", "role": "row-in", "duration": 180, "easing": "ease-out", "iterations": 1, "refDuration": 200 }
+  ],
+  "reference": { "site": "beautiful-ui", "key": "search" },
+  "a11y": { "status": "match count and queued command announced" },
+  "order": 15
+}

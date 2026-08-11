@@ -1,0 +1,49 @@
+<div class="ptn-prompt-bar" data-ptn-shape="rounded">
+  <div class="ptn-prompt-bar__top">
+    <div class="ptn-prompt-bar__shapes" role="group" aria-label="Bar shape">
+      <button type="button" class="ptn-prompt-bar__shape" data-ptn-shape-btn="rounded" aria-pressed="true">Rounded</button>
+      <button type="button" class="ptn-prompt-bar__shape" data-ptn-shape-btn="pill" aria-pressed="false">Pill</button>
+    </div>
+  </div>
+  <div class="ptn-prompt-bar__dock">
+    <div class="ptn-prompt-bar__bar">
+      <button type="button" class="ptn-prompt-bar__trigger" data-ptn-trigger="mention" aria-label="Mention a batch, cafe, or supplier">@</button>
+      <button type="button" class="ptn-prompt-bar__trigger" data-ptn-trigger="command" aria-label="Insert a command">/</button>
+      <div class="ptn-prompt-bar__field" data-empty aria-hidden="true">
+        <span class="ptn-prompt-bar__placeholder">Ask about batches, blends, or caf&eacute;s</span>
+        <span class="ptn-prompt-bar__text"></span><span class="ptn-prompt-bar__caret"></span>
+      </div>
+      <button type="button" class="ptn-prompt-bar__model" aria-haspopup="menu" aria-expanded="false">
+        <span class="ptn-prompt-bar__model-name">Ember 2</span>
+        <span class="ptn-prompt-bar__chev" aria-hidden="true">&#9662;</span>
+      </button>
+      <button type="button" class="ptn-prompt-bar__mic" aria-pressed="false" aria-label="Dictate">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>
+      </button>
+      <button type="button" class="ptn-prompt-bar__send" aria-label="Send" disabled>
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+      </button>
+    </div>
+    <div class="ptn-prompt-bar__menu" data-ptn-menu="mention" role="menu" aria-label="Mention a source">
+      <button type="button" class="ptn-prompt-bar__item" role="menuitem" data-ptn-insert="Marrow Street Caf&eacute;">Marrow Street Caf&eacute;<small>retail &middot; 6 batches on bar</small></button>
+      <button type="button" class="ptn-prompt-bar__item" role="menuitem" data-ptn-insert="Batch R-0834">Batch R-0834<small>Yirgacheffe &middot; roasted Aug 8</small></button>
+      <button type="button" class="ptn-prompt-bar__item" role="menuitem" data-ptn-insert="Batch R-0841">Batch R-0841<small>Huila decaf &middot; roasted Aug 9</small></button>
+      <button type="button" class="ptn-prompt-bar__item" role="menuitem" data-ptn-insert="Finca La Rota">Finca La Rota<small>supplier &middot; Colombia</small></button>
+    </div>
+    <div class="ptn-prompt-bar__menu" data-ptn-menu="command" role="menu" aria-label="Commands">
+      <button type="button" class="ptn-prompt-bar__item" role="menuitem" data-ptn-insert="/compare">/compare<small>two freshness windows, side by side</small></button>
+      <button type="button" class="ptn-prompt-bar__item" role="menuitem" data-ptn-insert="/forecast">/forecast<small>demand by blend and caf&eacute;</small></button>
+      <button type="button" class="ptn-prompt-bar__item" role="menuitem" data-ptn-insert="/draft">/draft<small>launch checklist for a new blend</small></button>
+    </div>
+    <div class="ptn-prompt-bar__menu" data-ptn-menu="model" role="menu" aria-label="Model">
+      <button type="button" class="ptn-prompt-bar__item" role="menuitem" data-ptn-insert="Ember 2">Ember 2<small>full reasoning</small></button>
+      <button type="button" class="ptn-prompt-bar__item" role="menuitem" data-ptn-insert="Ember 2 Mini">Ember 2 Mini<small>fast replies</small></button>
+    </div>
+  </div>
+  <div class="ptn-prompt-bar__chips" role="group" aria-label="Suggestions">
+    <button type="button" class="ptn-prompt-bar__chip">Forecast holiday demand</button>
+    <button type="button" class="ptn-prompt-bar__chip">Compare caf&eacute; freshness</button>
+    <button type="button" class="ptn-prompt-bar__chip">Draft the Solstice blend launch</button>
+  </div>
+  <p class="ptn-prompt-bar__sr" role="status" aria-live="polite"></p>
+</div>
