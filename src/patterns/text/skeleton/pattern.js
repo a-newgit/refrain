@@ -1,39 +1,53 @@
-/* Skeleton — gray placeholder bars shimmer while the response is still
-   empty; once text arrives, each streamed chunk rises into place and
-   sharpens from a slight blur. Only the newest chunk animates — settled
-   text is folded back into a plain text node. Call update() with the FULL
+/* Skeleton — shimmer bars stand in for the text that hasn't arrived yet.
+   Empty: two placeholder lines. Streaming: each chunk rises in and sharpens
+   while a shrinking remainder keeps shimmering below. Settled (no chunk for
+   ~900ms of running time): the bars retire. Call update() with the FULL
    accumulated response on every chunk. */
 function createSkeleton(root) {
   var textEl = root.querySelector(".ptn-skeleton__text");
   var sr = root.querySelector(".ptn-skeleton__sr");
-  var settled = null;
+  var reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  var settledNode = null;
   var chunk = null;
   var shown = "";
+  var quietBeats = 0;
 
   function clear() {
     textEl.textContent = "";
-    settled = null;
+    settledNode = null;
     chunk = null;
     shown = "";
+    quietBeats = 0;
+    root.classList.add("ptn-skeleton--empty");
+    root.classList.remove("ptn-skeleton--settled");
   }
+
+  /* Beat counter instead of wall-clock so pause/offscreen freeze the
+     settle timer along with everything else. */
+  ptnTicker(root, 150, function () {
+    if (shown && !root.classList.contains("ptn-skeleton--settled")) {
+      quietBeats++;
+      if (quietBeats >= 6) root.classList.add("ptn-skeleton--settled");
+    }
+  });
 
   return {
     update: function (full) {
       if (full.indexOf(shown) !== 0) clear();
       var tail = full.slice(shown.length);
       if (tail) {
-        if (!settled) {
-          settled = document.createTextNode("");
-          textEl.appendChild(settled);
+        if (!settledNode) {
+          settledNode = document.createTextNode("");
+          textEl.appendChild(settledNode);
         }
         if (chunk) {
-          settled.data += chunk.textContent;
+          settledNode.data += chunk.textContent;
           textEl.removeChild(chunk);
           chunk = null;
         }
         var space = tail.match(/^\s+/);
         if (space) {
-          settled.data += space[0];
+          settledNode.data += space[0];
           tail = tail.slice(space[0].length);
         }
         if (tail) {
@@ -44,13 +58,17 @@ function createSkeleton(root) {
         }
         shown = full;
         sr.textContent = full;
+        quietBeats = 0;
+        root.classList.remove("ptn-skeleton--settled");
       }
       root.classList.toggle("ptn-skeleton--empty", shown === "");
+      if (reduced.matches && shown) {
+        root.classList.add("ptn-skeleton--settled");
+      }
     },
     restart: function () {
       clear();
       sr.textContent = "";
-      root.classList.add("ptn-skeleton--empty");
     }
   };
 }

@@ -7,14 +7,16 @@
   min-height: 3.2em;
 }
 
+/* Bars stand in for the text that hasn't arrived yet: two full lines while
+   empty, still shimmering below the text as it streams, gone once settled. */
 .ptn-skeleton__bars {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
+  display: block;
+  transition: opacity calc(240ms * var(--ptn-tempo, 1)) ease;
 }
 
-.ptn-skeleton:not(.ptn-skeleton--empty) .ptn-skeleton__bars {
+.ptn-skeleton--settled .ptn-skeleton__bars {
   opacity: 0;
+  visibility: hidden;
 }
 
 .ptn-skeleton__bar {
@@ -35,6 +37,11 @@
 .ptn-skeleton__bar + .ptn-skeleton__bar {
   margin-top: 0.9em;
   width: 72%;
+}
+
+/* While streaming, the remainder shrinks to one narrowing line */
+.ptn-skeleton:not(.ptn-skeleton--empty) .ptn-skeleton__bar + .ptn-skeleton__bar {
+  width: 44%;
 }
 
 .ptn-skeleton__chunk {
@@ -68,4 +75,5 @@
 @media (prefers-reduced-motion: reduce) {
   .ptn-skeleton__bar { animation: none; }
   .ptn-skeleton__chunk { animation: none; }
+  .ptn-skeleton__bars { transition: none; }
 }
