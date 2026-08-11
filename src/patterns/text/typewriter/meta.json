@@ -1,0 +1,21 @@
+{
+  "slug": "typewriter",
+  "name": "Typewriter",
+  "family": "text",
+  "summary": "Streamed text lands character by character behind a blinking caret.",
+  "tags": ["streaming", "caret", "character"],
+  "complexity": "medium",
+  "js": true,
+  "helpers": ["ticker", "stream-sim"],
+  "options": [
+    { "attr": "data-ptn-sample", "type": "string", "default": "", "desc": "Override the demo sentence. Clear it to use the built-in sample." }
+  ],
+  "animations": [
+    { "selector": ".ptn-typewriter__caret", "role": "caret-blink", "duration": 900, "easing": "steps(2, jump-none)", "iterations": "infinite", "refDuration": 850 },
+    { "selector": ".ptn-typewriter__ch", "role": "char-reveal", "duration": 40, "easing": "linear", "iterations": 1, "dynamic": true }
+  ],
+  "cadence": { "stepMs": 240, "refCharsPerSec": 21.6 },
+  "reference": { "site": "generative-loaders", "key": "text/typewriter" },
+  "a11y": { "live": "polite" },
+  "order": 2
+}

@@ -1,0 +1,35 @@
+.ptn-imgsk {
+  --ptn-imgsk-size: 10rem;
+  --ptn-imgsk-radius: 10%;
+  position: relative;
+  width: var(--ptn-imgsk-size);
+  aspect-ratio: 1;
+  border-radius: var(--ptn-imgsk-radius);
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  overflow: hidden;
+}
+
+.ptn-imgsk__sweep {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    100deg,
+    transparent 32%,
+    color-mix(in srgb, currentColor 9%, transparent) 50%,
+    transparent 68%
+  );
+  transform: translateX(-100%);
+  animation: ptn-imgsk-sweep calc(2.2s * var(--ptn-tempo, 1)) linear infinite;
+}
+
+@keyframes ptn-imgsk-sweep {
+  to { transform: translateX(100%); }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-imgsk .ptn-imgsk__sweep {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-imgsk__sweep { animation: none; transform: none; opacity: 0.5; }
+}

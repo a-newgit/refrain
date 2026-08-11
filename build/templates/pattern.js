@@ -86,7 +86,7 @@ ${notes}
         <span class="micro">html &middot; css${artifacts.js ? " &middot; js" : ""} &mdash; self-contained</span>
         <button type="button" class="copy-btn" data-copy-url="${snippetUrl}"><span>copy</span></button>
       </div>
-      <pre><code>${highlighted}</code></pre>
+      <pre tabindex="0"><code>${highlighted}</code></pre>
     </div>
   </section>
   ${pagenav}

@@ -1,0 +1,16 @@
+{
+  "slug": "decision-card",
+  "name": "Decision Card",
+  "family": "ui",
+  "summary": "The agent pauses and hands a choice back to you before it acts.",
+  "tags": ["human-in-the-loop", "approval", "choice"],
+  "complexity": "simple",
+  "js": true,
+  "options": [],
+  "animations": [
+    { "selector": ".ptn-decision", "role": "entrance", "duration": 550, "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 600 }
+  ],
+  "reference": { "site": "beautiful-ui", "key": "approval-card" },
+  "a11y": { "status": "confirmation announced" },
+  "order": 4
+}

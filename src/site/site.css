@@ -250,10 +250,6 @@ button {
 .card {
   content-visibility: auto;
   contain-intrinsic-size: 16rem;
-}
-
-.card > a {
-  display: block;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: var(--surface);
@@ -261,7 +257,7 @@ button {
   transition: border-color 120ms ease;
 }
 
-.card > a:hover { text-decoration: none; border-color: var(--border-strong); }
+.card:hover { border-color: var(--border-strong); }
 
 .card-demo {
   display: grid;
@@ -279,22 +275,24 @@ button {
 .card-demo[data-family="inline"] { font-size: 2.5rem; }
 .stage [data-ptn-demo][data-family="inline"] { font-size: 3rem; }
 
-.card-meta {
+.card-link {
   display: flex;
   align-items: baseline;
   gap: 0.5rem;
   padding: 0.65rem 0.85rem;
 }
 
-.card-meta .name { font-size: 0.8125rem; font-weight: 550; }
+.card-link:hover { text-decoration: none; }
 
-.card-meta .idx {
+.card-link .name { font-size: 0.8125rem; font-weight: 550; }
+
+.card-link .idx {
   font-family: var(--font-mono);
   font-size: 0.625rem;
   color: var(--fg-faint);
 }
 
-.card-meta .family {
+.card-link .family {
   margin-left: auto;
   font-family: var(--font-mono);
   font-size: 0.625rem;

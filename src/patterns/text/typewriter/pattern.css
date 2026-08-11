@@ -1,0 +1,49 @@
+.ptn-typewriter {
+  margin: 0;
+  max-width: 34em;
+  font-size: 0.9375em;
+  line-height: 1.6;
+  min-height: 3.2em;
+}
+
+.ptn-typewriter__ch {
+  opacity: 0;
+  animation: ptn-typewriter-in calc(40ms * var(--ptn-tempo, 1)) linear forwards;
+}
+
+.ptn-typewriter__caret {
+  display: inline-block;
+  width: 1px;
+  height: 1em;
+  margin-left: 0.08em;
+  vertical-align: -0.12em;
+  background: currentColor;
+  animation: ptn-typewriter-blink calc(0.9s * var(--ptn-tempo, 1)) steps(2, jump-none) infinite;
+}
+
+@keyframes ptn-typewriter-in {
+  to { opacity: 1; }
+}
+
+@keyframes ptn-typewriter-blink {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+.ptn-typewriter__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-typewriter :is(.ptn-typewriter__ch, .ptn-typewriter__caret) {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-typewriter__ch { animation: none; opacity: 1; }
+  .ptn-typewriter__caret { animation: none; }
+}

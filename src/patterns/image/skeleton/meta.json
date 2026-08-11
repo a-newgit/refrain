@@ -1,0 +1,19 @@
+{
+  "slug": "skeleton",
+  "name": "Skeleton",
+  "family": "image",
+  "summary": "A quiet shimmer sweeps a reserved square while the image generates.",
+  "tags": ["placeholder", "shimmer", "css-only"],
+  "complexity": "simple",
+  "js": false,
+  "options": [
+    { "css": "--ptn-imgsk-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
+    { "css": "--ptn-imgsk-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+  ],
+  "animations": [
+    { "selector": ".ptn-imgsk__sweep", "role": "shimmer", "duration": 2200, "easing": "linear", "iterations": "infinite", "refDuration": 2350 }
+  ],
+  "reference": { "site": "generative-loaders", "key": "image/skeleton" },
+  "a11y": { "status": "Generating image" },
+  "order": 1
+}

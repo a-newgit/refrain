@@ -7,7 +7,7 @@
     "build": "node build/build.js",
     "dev": "node build/serve.js",
     "capture": "node tools/capture-reference.js",
-    "test": "playwright test"
+    "test": "playwright test --config tests/playwright.config.js"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.12.1",
