@@ -1,35 +1,41 @@
-/* Typewriter — reveals only the newly streamed tail of the text, one
-   character at a time, behind a blinking caret. Call update() with the FULL
-   accumulated response on every chunk; earlier characters never re-animate. */
+/* Typewriter — characters appear one at a time, instantly, with the caret
+   trailing the newest visible character. Incoming chunks join a queue; a
+   ticker reveals them at a steady per-character rhythm. Call update() with
+   the FULL accumulated response on every chunk; revealed characters never
+   re-render. */
 function createTypewriter(root) {
   var textEl = root.querySelector(".ptn-typewriter__text");
   var sr = root.querySelector(".ptn-typewriter__sr");
-  var shown = "";
+  var reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  var target = "";
+  var revealed = 0;
+
+  ptnTicker(root, 26, function () {
+    if (revealed < target.length) {
+      revealed++;
+      textEl.textContent = target.slice(0, revealed);
+    }
+  });
 
   return {
     update: function (full) {
-      if (full.indexOf(shown) !== 0) {
+      if (full.indexOf(target) !== 0) {
+        target = "";
+        revealed = 0;
         textEl.textContent = "";
-        shown = "";
       }
-      var tail = full.slice(shown.length);
-      if (!tail) return;
-      var frag = document.createDocumentFragment();
-      for (var i = 0; i < tail.length; i++) {
-        var ch = document.createElement("span");
-        ch.className = "ptn-typewriter__ch";
-        ch.textContent = tail[i];
-        ch.style.animationDelay = "calc(" + Math.min(i * 24, 240) + "ms * var(--ptn-tempo, 1))";
-        frag.appendChild(ch);
-      }
-      textEl.appendChild(frag);
-      shown = full;
+      target = full;
       sr.textContent = full;
+      if (reduced.matches) {
+        revealed = full.length;
+        textEl.textContent = full;
+      }
     },
     restart: function () {
+      target = "";
+      revealed = 0;
       textEl.textContent = "";
       sr.textContent = "";
-      shown = "";
     }
   };
 }
