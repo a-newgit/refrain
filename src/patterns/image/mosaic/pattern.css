@@ -1,0 +1,103 @@
+.ptn-mosaic {
+  --ptn-mosaic-size: 10rem;
+  --ptn-mosaic-radius: 10%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4.5%;
+  padding: 8%;
+  box-sizing: border-box;
+  width: var(--ptn-mosaic-size);
+  aspect-ratio: 1;
+  border-radius: var(--ptn-mosaic-radius);
+  background: color-mix(in srgb, currentColor 6%, transparent);
+  overflow: hidden;
+}
+
+.ptn-mosaic__cell {
+  background: color-mix(in srgb, currentColor 65%, transparent);
+  opacity: 0.65;
+  clip-path: inset(0 round 2%);
+  animation: ptn-mosaic-drift calc(2.3s * var(--ptn-tempo, 1))
+    cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+/* Per-cell scatter offsets: each tile drifts up to ~7% of the frame
+   (~38% of its own box) away from home at mid-cycle. */
+.ptn-mosaic__cell:nth-child(1)  { --ptn-mosaic-x: -34%; --ptn-mosaic-y: -26%; }
+.ptn-mosaic__cell:nth-child(2)  { --ptn-mosaic-x: -12%; --ptn-mosaic-y: -36%; }
+.ptn-mosaic__cell:nth-child(3)  { --ptn-mosaic-x: 16%;  --ptn-mosaic-y: -30%; }
+.ptn-mosaic__cell:nth-child(4)  { --ptn-mosaic-x: 34%;  --ptn-mosaic-y: -22%; }
+.ptn-mosaic__cell:nth-child(5)  { --ptn-mosaic-x: -38%; --ptn-mosaic-y: -8%; }
+.ptn-mosaic__cell:nth-child(6)  { --ptn-mosaic-x: -16%; --ptn-mosaic-y: -14%; }
+.ptn-mosaic__cell:nth-child(7)  { --ptn-mosaic-x: 12%;  --ptn-mosaic-y: -18%; }
+.ptn-mosaic__cell:nth-child(8)  { --ptn-mosaic-x: 32%;  --ptn-mosaic-y: -6%; }
+.ptn-mosaic__cell:nth-child(9)  { --ptn-mosaic-x: -30%; --ptn-mosaic-y: 14%; }
+.ptn-mosaic__cell:nth-child(10) { --ptn-mosaic-x: -14%; --ptn-mosaic-y: 22%; }
+.ptn-mosaic__cell:nth-child(11) { --ptn-mosaic-x: 18%;  --ptn-mosaic-y: 10%; }
+.ptn-mosaic__cell:nth-child(12) { --ptn-mosaic-x: 38%;  --ptn-mosaic-y: 16%; }
+.ptn-mosaic__cell:nth-child(13) { --ptn-mosaic-x: -24%; --ptn-mosaic-y: 32%; }
+.ptn-mosaic__cell:nth-child(14) { --ptn-mosaic-x: -8%;  --ptn-mosaic-y: 36%; }
+.ptn-mosaic__cell:nth-child(15) { --ptn-mosaic-x: 20%;  --ptn-mosaic-y: 30%; }
+.ptn-mosaic__cell:nth-child(16) { --ptn-mosaic-x: 30%;  --ptn-mosaic-y: 34%; }
+
+/* Diagonal (x + y) delays in 90ms steps: the settle sweeps corner to
+   corner as a wavefront. Negative offsets keep every tile mid-cycle at
+   load; the first tile stays at delay 0. */
+.ptn-mosaic__cell:nth-child(2),
+.ptn-mosaic__cell:nth-child(5) {
+  animation-delay: calc(-2.21s * var(--ptn-tempo, 1));
+}
+
+.ptn-mosaic__cell:nth-child(3),
+.ptn-mosaic__cell:nth-child(6),
+.ptn-mosaic__cell:nth-child(9) {
+  animation-delay: calc(-2.12s * var(--ptn-tempo, 1));
+}
+
+.ptn-mosaic__cell:nth-child(4),
+.ptn-mosaic__cell:nth-child(7),
+.ptn-mosaic__cell:nth-child(10),
+.ptn-mosaic__cell:nth-child(13) {
+  animation-delay: calc(-2.03s * var(--ptn-tempo, 1));
+}
+
+.ptn-mosaic__cell:nth-child(8),
+.ptn-mosaic__cell:nth-child(11),
+.ptn-mosaic__cell:nth-child(14) {
+  animation-delay: calc(-1.94s * var(--ptn-tempo, 1));
+}
+
+.ptn-mosaic__cell:nth-child(12),
+.ptn-mosaic__cell:nth-child(15) {
+  animation-delay: calc(-1.85s * var(--ptn-tempo, 1));
+}
+
+.ptn-mosaic__cell:nth-child(16) {
+  animation-delay: calc(-1.76s * var(--ptn-tempo, 1));
+}
+
+@keyframes ptn-mosaic-drift {
+  0%, 100% {
+    transform: none;
+    opacity: 0.65;
+    clip-path: inset(0 round 2%);
+  }
+  50% {
+    transform: translate(var(--ptn-mosaic-x, 0%), var(--ptn-mosaic-y, 0%))
+      scale(0.72);
+    opacity: 0.06;
+    clip-path: inset(0 round 12%);
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-mosaic .ptn-mosaic__cell {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-mosaic__cell {
+    animation: none;
+    transform: none;
+    opacity: 0.4;
+  }
+}

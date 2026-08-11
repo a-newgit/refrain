@@ -1,0 +1,20 @@
+{
+  "slug": "focus",
+  "name": "Focus",
+  "family": "image",
+  "summary": "Concentric lens rings blur and sharpen around a pulsing center dot while the image generates.",
+  "tags": ["lens", "rings", "pulse", "css-only"],
+  "complexity": "medium",
+  "js": false,
+  "options": [
+    { "css": "--ptn-focus-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
+    { "css": "--ptn-focus-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+  ],
+  "animations": [
+    { "selector": ".ptn-focus__ring", "role": "focus", "duration": 2300, "easing": "cubic-bezier(0.22, 1, 0.36, 1)", "iterations": "infinite", "refDuration": 2350 },
+    { "selector": ".ptn-focus__core", "role": "pulse", "duration": 2300, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 2350 }
+  ],
+  "reference": { "site": "generative-loaders", "key": "image/focus" },
+  "a11y": { "status": "Generating image" },
+  "order": 11
+}

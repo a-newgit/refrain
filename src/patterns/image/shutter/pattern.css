@@ -1,0 +1,128 @@
+.ptn-shutter {
+  --ptn-shutter-size: 10rem;
+  --ptn-shutter-radius: 10%;
+  position: relative;
+  width: var(--ptn-shutter-size);
+  aspect-ratio: 1;
+  border-radius: var(--ptn-shutter-radius);
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  overflow: hidden;
+}
+
+.ptn-shutter__panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  opacity: 0.08;
+}
+
+.ptn-shutter__panel--left {
+  left: 0;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, currentColor 8%, transparent),
+    color-mix(in srgb, currentColor 20%, transparent)
+  );
+  transform: translateX(-100%);
+  animation: ptn-shutter-close-left calc(2.4s * var(--ptn-tempo, 1)) linear infinite;
+}
+
+.ptn-shutter__panel--right {
+  right: 0;
+  background: linear-gradient(
+    270deg,
+    color-mix(in srgb, currentColor 8%, transparent),
+    color-mix(in srgb, currentColor 20%, transparent)
+  );
+  transform: translateX(100%);
+  animation: ptn-shutter-close-right calc(2.4s * var(--ptn-tempo, 1)) linear infinite;
+}
+
+.ptn-shutter__seam {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(50% - 0.5px);
+  width: 1px;
+  background: color-mix(in srgb, currentColor 55%, transparent);
+  opacity: 0;
+  animation: ptn-shutter-seam calc(2.4s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-shutter__mark {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 74%;
+  aspect-ratio: 1;
+  border: 1px solid color-mix(in srgb, currentColor 45%, transparent);
+  border-radius: calc(var(--ptn-shutter-radius) * 0.6);
+  opacity: 0.12;
+  animation: ptn-shutter-mark calc(2.4s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+@keyframes ptn-shutter-close-left {
+  0%, 100% {
+    transform: translateX(-100%);
+    opacity: 0.08;
+  }
+  50% {
+    transform: translateX(0);
+    opacity: 0.68;
+  }
+}
+
+@keyframes ptn-shutter-close-right {
+  0%, 100% {
+    transform: translateX(100%);
+    opacity: 0.08;
+  }
+  50% {
+    transform: translateX(0);
+    opacity: 0.68;
+  }
+}
+
+@keyframes ptn-shutter-seam {
+  0%, 26%, 74%, 100% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+@keyframes ptn-shutter-mark {
+  0%, 100% {
+    transform: scale(0.94);
+    opacity: 0.12;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 0.42;
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-shutter .ptn-shutter__panel,
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-shutter .ptn-shutter__seam,
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-shutter .ptn-shutter__mark {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-shutter__panel {
+    animation: none;
+    transform: none;
+    opacity: 0.2;
+  }
+  .ptn-shutter__seam {
+    animation: none;
+    opacity: 0.35;
+  }
+  .ptn-shutter__mark {
+    animation: none;
+    transform: none;
+    opacity: 0.4;
+  }
+}

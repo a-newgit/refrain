@@ -1,0 +1,79 @@
+.ptn-scan {
+  --ptn-scan-size: 10rem;
+  --ptn-scan-radius: 10%;
+  position: relative;
+  width: var(--ptn-scan-size);
+  aspect-ratio: 1;
+  border-radius: var(--ptn-scan-radius);
+  border: 1px solid color-mix(in srgb, currentColor 28%, transparent);
+  background: color-mix(in srgb, currentColor 5%, transparent);
+  overflow: hidden;
+}
+
+.ptn-scan__fill {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, currentColor 14%, transparent),
+    color-mix(in srgb, currentColor 5%, transparent)
+  );
+  clip-path: inset(0 0 100% 0);
+  animation: ptn-scan-fill calc(2.4s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-scan__line {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+      color-mix(in srgb, currentColor 85%, transparent),
+      color-mix(in srgb, currentColor 85%, transparent)
+    ),
+    linear-gradient(
+      180deg,
+      transparent,
+      color-mix(in srgb, currentColor 16%, transparent) 50%,
+      transparent
+    );
+  background-size: 100% 2px, 100% 16px;
+  background-repeat: no-repeat;
+  background-position: 0 0, 0 0;
+  opacity: 0;
+  animation: ptn-scan-line calc(2.4s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-scan__mark {
+  position: absolute;
+  inset: 12%;
+  border: 1.5px solid color-mix(in srgb, currentColor 55%, transparent);
+  border-radius: calc(var(--ptn-scan-radius) / 2);
+  opacity: 0.08;
+  animation: ptn-scan-mark calc(2.4s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+@keyframes ptn-scan-fill {
+  from { clip-path: inset(0 0 100% 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes ptn-scan-line {
+  0% { background-position: 0 0, 0 0; opacity: 0; }
+  6% { opacity: 1; }
+  94% { opacity: 1; }
+  100% { background-position: 0 100%, 0 100%; opacity: 0; }
+}
+
+@keyframes ptn-scan-mark {
+  0%, 100% { opacity: 0.08; scale: 0.94; }
+  50% { opacity: 0.72; scale: 1; }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-scan :is(.ptn-scan__fill, .ptn-scan__line, .ptn-scan__mark) {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-scan__fill { animation: none; clip-path: inset(0 0 45% 0); }
+  .ptn-scan__line { animation: none; background-position: 0 55%, 0 55%; opacity: 0.9; }
+  .ptn-scan__mark { animation: none; opacity: 0.35; scale: none; }
+}

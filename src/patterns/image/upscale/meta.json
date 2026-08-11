@@ -1,0 +1,19 @@
+{
+  "slug": "upscale",
+  "name": "Upscale",
+  "family": "image",
+  "summary": "A coarse tone mosaic resolves outward from the center, one ring at a time.",
+  "tags": ["mosaic", "grid", "resolution", "css-only"],
+  "complexity": "complex",
+  "js": false,
+  "options": [
+    { "css": "--ptn-upscale-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
+    { "css": "--ptn-upscale-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+  ],
+  "animations": [
+    { "selector": ".ptn-upscale__cell--r0", "role": "resolve", "duration": 2400, "easing": "cubic-bezier(0.4, 0, 0.2, 1)", "iterations": "infinite" }
+  ],
+  "reference": { "site": "generative-loaders", "key": "image/resolution" },
+  "a11y": { "status": "Generating image" },
+  "order": 6
+}

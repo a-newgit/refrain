@@ -1,0 +1,126 @@
+.ptn-gather {
+  --ptn-gather-size: 10rem;
+  --ptn-gather-radius: 10%;
+  position: relative;
+  width: var(--ptn-gather-size);
+  aspect-ratio: 1;
+  border-radius: var(--ptn-gather-radius);
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  overflow: hidden;
+}
+
+/* Fragments: absolute-centered dots, pushed out to their start/mid waypoints
+   by the keyframes. Per-particle geometry lives in the nth-child rules below. */
+.ptn-gather__p {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: calc(var(--ptn-gather-size) * var(--ptn-gather-s, 0.05));
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: color-mix(in srgb, currentColor 72%, transparent);
+  opacity: 0;
+  animation: ptn-gather-stream calc(2.1s * var(--ptn-tempo, 1)) linear infinite;
+  animation-delay: calc(var(--ptn-gather-d, 0s) * var(--ptn-tempo, 1));
+}
+
+.ptn-gather__core {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: calc(var(--ptn-gather-size) * 0.18);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: color-mix(in srgb, currentColor 55%, transparent);
+  opacity: 0.8;
+  animation: ptn-gather-pulse calc(2.1s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+/* Three-point drift: edge start, mid waypoint, center — grows on approach,
+   then collapses into the core. */
+@keyframes ptn-gather-stream {
+  0% {
+    translate: calc(var(--ptn-gather-size) * var(--ptn-gather-x0, 0.55))
+      calc(var(--ptn-gather-size) * var(--ptn-gather-y0, 0));
+    scale: 0.35;
+    opacity: 0;
+  }
+  10% {
+    opacity: var(--ptn-gather-o, 0.5);
+  }
+  38% {
+    translate: calc(var(--ptn-gather-size) * var(--ptn-gather-x1, 0.25))
+      calc(var(--ptn-gather-size) * var(--ptn-gather-y1, 0));
+    scale: 0.62;
+  }
+  72% {
+    scale: 0.86;
+  }
+  88% {
+    translate: 0px 0px;
+    scale: 1;
+    opacity: var(--ptn-gather-o, 0.5);
+  }
+  100% {
+    translate: 0px 0px;
+    scale: 0.12;
+    opacity: 0;
+  }
+}
+
+@keyframes ptn-gather-pulse {
+  0%,
+  100% {
+    scale: 0.76;
+  }
+  50% {
+    scale: 1.08;
+  }
+}
+
+/* Per-particle waypoints (fractions of the frame), size, peak opacity, and
+   phase offset. Delays are multiples of 87.5ms (one 24th of the cycle),
+   shuffled so arrivals spread around the frame. */
+.ptn-gather__p:nth-child(1) { --ptn-gather-x0: 0.587; --ptn-gather-y0: 0.049; --ptn-gather-x1: 0.208; --ptn-gather-y1: -0.061; --ptn-gather-s: 0.046; --ptn-gather-o: 0.311; }
+.ptn-gather__p:nth-child(2) { --ptn-gather-x0: 0.575; --ptn-gather-y0: 0.175; --ptn-gather-x1: 0.195; --ptn-gather-y1: -0.048; --ptn-gather-s: 0.037; --ptn-gather-o: 0.525; --ptn-gather-d: -350ms; }
+.ptn-gather__p:nth-child(3) { --ptn-gather-x0: 0.528; --ptn-gather-y0: 0.25; --ptn-gather-x1: 0.284; --ptn-gather-y1: -0.001; --ptn-gather-s: 0.043; --ptn-gather-o: 0.419; --ptn-gather-d: -962.5ms; }
+.ptn-gather__p:nth-child(4) { --ptn-gather-x0: 0.37; --ptn-gather-y0: 0.446; --ptn-gather-x1: 0.304; --ptn-gather-y1: 0.069; --ptn-gather-s: 0.032; --ptn-gather-o: 0.484; --ptn-gather-d: -175ms; }
+.ptn-gather__p:nth-child(5) { --ptn-gather-x0: 0.316; --ptn-gather-y0: 0.449; --ptn-gather-x1: 0.233; --ptn-gather-y1: 0.075; --ptn-gather-s: 0.056; --ptn-gather-o: 0.543; --ptn-gather-d: -1225ms; }
+.ptn-gather__p:nth-child(6) { --ptn-gather-x0: 0.14; --ptn-gather-y0: 0.541; --ptn-gather-x1: -0.097; --ptn-gather-y1: 0.267; --ptn-gather-s: 0.065; --ptn-gather-o: 0.34; --ptn-gather-d: -875ms; }
+.ptn-gather__p:nth-child(7) { --ptn-gather-x0: -0.012; --ptn-gather-y0: 0.607; --ptn-gather-x1: -0.071; --ptn-gather-y1: 0.203; --ptn-gather-s: 0.04; --ptn-gather-o: 0.297; --ptn-gather-d: -1400ms; }
+.ptn-gather__p:nth-child(8) { --ptn-gather-x0: -0.111; --ptn-gather-y0: 0.557; --ptn-gather-x1: -0.197; --ptn-gather-y1: 0.202; --ptn-gather-s: 0.045; --ptn-gather-o: 0.369; --ptn-gather-d: -2012.5ms; }
+.ptn-gather__p:nth-child(9) { --ptn-gather-x0: -0.326; --ptn-gather-y0: 0.523; --ptn-gather-x1: -0.255; --ptn-gather-y1: 0.094; --ptn-gather-s: 0.065; --ptn-gather-o: 0.56; --ptn-gather-d: -1137.5ms; }
+.ptn-gather__p:nth-child(10) { --ptn-gather-x0: -0.395; --ptn-gather-y0: 0.361; --ptn-gather-x1: -0.094; --ptn-gather-y1: 0.231; --ptn-gather-s: 0.064; --ptn-gather-o: 0.674; --ptn-gather-d: -1662.5ms; }
+.ptn-gather__p:nth-child(11) { --ptn-gather-x0: -0.454; --ptn-gather-y0: 0.261; --ptn-gather-x1: -0.117; --ptn-gather-y1: 0.261; --ptn-gather-s: 0.07; --ptn-gather-o: 0.382; --ptn-gather-d: -437.5ms; }
+.ptn-gather__p:nth-child(12) { --ptn-gather-x0: -0.583; --ptn-gather-y0: 0.103; --ptn-gather-x1: -0.248; --ptn-gather-y1: -0.098; --ptn-gather-s: 0.046; --ptn-gather-o: 0.426; --ptn-gather-d: -612.5ms; }
+.ptn-gather__p:nth-child(13) { --ptn-gather-x0: -0.523; --ptn-gather-y0: 0.054; --ptn-gather-x1: -0.26; --ptn-gather-y1: 0.13; --ptn-gather-s: 0.053; --ptn-gather-o: 0.635; --ptn-gather-d: -1050ms; }
+.ptn-gather__p:nth-child(14) { --ptn-gather-x0: -0.588; --ptn-gather-y0: -0.106; --ptn-gather-x1: -0.279; --ptn-gather-y1: 0.094; --ptn-gather-s: 0.031; --ptn-gather-o: 0.441; --ptn-gather-d: -87.5ms; }
+.ptn-gather__p:nth-child(15) { --ptn-gather-x0: -0.529; --ptn-gather-y0: -0.259; --ptn-gather-x1: -0.3; --ptn-gather-y1: 0.047; --ptn-gather-s: 0.052; --ptn-gather-o: 0.511; --ptn-gather-d: -1750ms; }
+.ptn-gather__p:nth-child(16) { --ptn-gather-x0: -0.396; --ptn-gather-y0: -0.466; --ptn-gather-x1: -0.222; --ptn-gather-y1: -0.109; --ptn-gather-s: 0.064; --ptn-gather-o: 0.525; --ptn-gather-d: -1312.5ms; }
+.ptn-gather__p:nth-child(17) { --ptn-gather-x0: -0.312; --ptn-gather-y0: -0.505; --ptn-gather-x1: -0.066; --ptn-gather-y1: -0.275; --ptn-gather-s: 0.05; --ptn-gather-o: 0.341; --ptn-gather-d: -525ms; }
+.ptn-gather__p:nth-child(18) { --ptn-gather-x0: -0.197; --ptn-gather-y0: -0.535; --ptn-gather-x1: 0.027; --ptn-gather-y1: -0.267; --ptn-gather-s: 0.044; --ptn-gather-o: 0.449; --ptn-gather-d: -1575ms; }
+.ptn-gather__p:nth-child(19) { --ptn-gather-x0: 0.032; --ptn-gather-y0: -0.586; --ptn-gather-x1: 0.181; --ptn-gather-y1: -0.218; --ptn-gather-s: 0.068; --ptn-gather-o: 0.341; --ptn-gather-d: -1925ms; }
+.ptn-gather__p:nth-child(20) { --ptn-gather-x0: 0.196; --ptn-gather-y0: -0.578; --ptn-gather-x1: -0.062; --ptn-gather-y1: -0.279; --ptn-gather-s: 0.048; --ptn-gather-o: 0.711; --ptn-gather-d: -1837.5ms; }
+.ptn-gather__p:nth-child(21) { --ptn-gather-x0: 0.27; --ptn-gather-y0: -0.452; --ptn-gather-x1: -0.026; --ptn-gather-y1: -0.296; --ptn-gather-s: 0.051; --ptn-gather-o: 0.487; --ptn-gather-d: -262.5ms; }
+.ptn-gather__p:nth-child(22) { --ptn-gather-x0: 0.437; --ptn-gather-y0: -0.389; --ptn-gather-x1: 0.21; --ptn-gather-y1: -0.074; --ptn-gather-s: 0.075; --ptn-gather-o: 0.325; --ptn-gather-d: -1487.5ms; }
+.ptn-gather__p:nth-child(23) { --ptn-gather-x0: 0.521; --ptn-gather-y0: -0.238; --ptn-gather-x1: 0.144; --ptn-gather-y1: -0.158; --ptn-gather-s: 0.048; --ptn-gather-o: 0.582; --ptn-gather-d: -700ms; }
+.ptn-gather__p:nth-child(24) { --ptn-gather-x0: 0.573; --ptn-gather-y0: -0.167; --ptn-gather-x1: 0.265; --ptn-gather-y1: 0.015; --ptn-gather-s: 0.037; --ptn-gather-o: 0.439; --ptn-gather-d: -787.5ms; }
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-gather .ptn-gather__p,
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-gather .ptn-gather__core {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-gather__p {
+    animation: none;
+    translate: calc(var(--ptn-gather-size) * var(--ptn-gather-x1, 0.25))
+      calc(var(--ptn-gather-size) * var(--ptn-gather-y1, 0));
+    scale: 0.62;
+    opacity: calc(var(--ptn-gather-o, 0.5) * 0.6);
+  }
+  .ptn-gather__core {
+    animation: none;
+    scale: 1;
+  }
+}

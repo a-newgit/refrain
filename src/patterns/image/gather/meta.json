@@ -1,0 +1,20 @@
+{
+  "slug": "gather",
+  "name": "Gather",
+  "family": "image",
+  "summary": "Fragments stream in from the frame edges along bent paths and merge into a pulsing core.",
+  "tags": ["particles", "assemble", "merge", "css-only"],
+  "complexity": "complex",
+  "js": false,
+  "options": [
+    { "css": "--ptn-gather-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
+    { "css": "--ptn-gather-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+  ],
+  "animations": [
+    { "selector": ".ptn-gather__p", "role": "stream", "duration": 2100, "easing": "linear", "iterations": "infinite" },
+    { "selector": ".ptn-gather__core", "role": "pulse", "duration": 2100, "easing": "ease-in-out", "iterations": "infinite" }
+  ],
+  "reference": { "site": "generative-loaders", "key": "image/coalesce" },
+  "a11y": { "status": "Generating image" },
+  "order": 7
+}

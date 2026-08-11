@@ -1,0 +1,41 @@
+.ptn-upscale {
+  --ptn-upscale-size: 10rem;
+  --ptn-upscale-radius: 10%;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 3%;
+  padding: 5%;
+  width: var(--ptn-upscale-size);
+  aspect-ratio: 1;
+  box-sizing: border-box;
+  border-radius: var(--ptn-upscale-radius);
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  overflow: hidden;
+}
+
+.ptn-upscale__cell {
+  background: color-mix(in srgb, currentColor var(--ptn-upscale-tone, 45%), transparent);
+  border-radius: 16%;
+  opacity: 0.1;
+  transform: scale(0.86);
+  animation: ptn-upscale-resolve calc(2.4s * var(--ptn-tempo, 1))
+    cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.ptn-upscale__cell--r1 { animation-delay: calc(55ms * var(--ptn-tempo, 1)); }
+.ptn-upscale__cell--r2 { animation-delay: calc(110ms * var(--ptn-tempo, 1)); }
+
+@keyframes ptn-upscale-resolve {
+  0%   { opacity: 0.1;  transform: scale(0.86); }
+  30%  { opacity: 0.82; transform: scale(1); }
+  82%  { opacity: 0.82; transform: scale(1); }
+  100% { opacity: 0.1;  transform: scale(0.86); }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-upscale .ptn-upscale__cell {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-upscale__cell { animation: none; opacity: 0.82; transform: none; }
+}

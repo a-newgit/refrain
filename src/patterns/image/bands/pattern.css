@@ -1,0 +1,52 @@
+.ptn-bands {
+  --ptn-bands-size: 10rem;
+  --ptn-bands-radius: 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6%;
+  width: var(--ptn-bands-size);
+  aspect-ratio: 1;
+  border-radius: var(--ptn-bands-radius);
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  overflow: hidden;
+}
+
+.ptn-bands__bar {
+  width: 84%;
+  height: 16%;
+  background: color-mix(in srgb, currentColor 60%, transparent);
+  opacity: 0.12;
+  transform: scaleX(0.72);
+  animation: ptn-bands-breathe calc(2.4s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-bands__bar:nth-child(2) {
+  animation-delay: calc(-0.19s * var(--ptn-tempo, 1));
+}
+
+.ptn-bands__bar:nth-child(3) {
+  animation-delay: calc(-0.38s * var(--ptn-tempo, 1));
+}
+
+.ptn-bands__bar:nth-child(4) {
+  animation-delay: calc(-0.57s * var(--ptn-tempo, 1));
+}
+
+.ptn-bands__bar--accent {
+  width: 52%;
+}
+
+@keyframes ptn-bands-breathe {
+  0%, 100% { transform: scaleX(0.72); opacity: 0.12; }
+  50% { transform: scaleX(1); opacity: 0.82; }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-bands .ptn-bands__bar {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-bands__bar { animation: none; transform: none; opacity: 0.45; }
+}

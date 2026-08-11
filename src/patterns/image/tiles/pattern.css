@@ -1,0 +1,81 @@
+.ptn-tiles {
+  --ptn-tiles-size: 10rem;
+  --ptn-tiles-radius: 10%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6%;
+  padding: 9%;
+  box-sizing: border-box;
+  width: var(--ptn-tiles-size);
+  aspect-ratio: 1;
+  border-radius: var(--ptn-tiles-radius);
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  overflow: hidden;
+}
+
+.ptn-tiles__tile {
+  border-radius: 12%;
+  background: color-mix(in srgb, currentColor 60%, transparent);
+  transform: scale(0.76);
+  opacity: 0.1;
+  animation: ptn-tiles-pulse calc(2.4s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+/* Manhattan-distance delays from the top-left tile: the pulse sweeps
+   diagonally corner to corner. Negative offsets keep every tile mid-cycle
+   at load; the first tile stays at delay 0. */
+.ptn-tiles__tile:nth-child(2),
+.ptn-tiles__tile:nth-child(5) {
+  animation-delay: calc(-2.28s * var(--ptn-tempo, 1));
+}
+
+.ptn-tiles__tile:nth-child(3),
+.ptn-tiles__tile:nth-child(6),
+.ptn-tiles__tile:nth-child(9) {
+  animation-delay: calc(-2.16s * var(--ptn-tempo, 1));
+}
+
+.ptn-tiles__tile:nth-child(4),
+.ptn-tiles__tile:nth-child(7),
+.ptn-tiles__tile:nth-child(10),
+.ptn-tiles__tile:nth-child(13) {
+  animation-delay: calc(-2.04s * var(--ptn-tempo, 1));
+}
+
+.ptn-tiles__tile:nth-child(8),
+.ptn-tiles__tile:nth-child(11),
+.ptn-tiles__tile:nth-child(14) {
+  animation-delay: calc(-1.92s * var(--ptn-tempo, 1));
+}
+
+.ptn-tiles__tile:nth-child(12),
+.ptn-tiles__tile:nth-child(15) {
+  animation-delay: calc(-1.8s * var(--ptn-tempo, 1));
+}
+
+.ptn-tiles__tile:nth-child(16) {
+  animation-delay: calc(-1.68s * var(--ptn-tempo, 1));
+}
+
+@keyframes ptn-tiles-pulse {
+  0%, 100% {
+    transform: scale(0.76);
+    opacity: 0.1;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-tiles .ptn-tiles__tile {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-tiles__tile {
+    animation: none;
+    transform: none;
+    opacity: 0.35;
+  }
+}

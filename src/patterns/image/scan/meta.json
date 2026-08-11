@@ -1,0 +1,21 @@
+{
+  "slug": "scan",
+  "name": "Scan",
+  "family": "image",
+  "summary": "A scan line travels down the frame, revealing a tinted fill while an inner mark breathes.",
+  "tags": ["placeholder", "scan", "reveal", "css-only"],
+  "complexity": "medium",
+  "js": false,
+  "options": [
+    { "css": "--ptn-scan-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
+    { "css": "--ptn-scan-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+  ],
+  "animations": [
+    { "selector": ".ptn-scan__fill", "role": "reveal", "duration": 2400, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 2350 },
+    { "selector": ".ptn-scan__line", "role": "sweep", "duration": 2400, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 2350 },
+    { "selector": ".ptn-scan__mark", "role": "breathe", "duration": 2400, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 2350 }
+  ],
+  "reference": { "site": "generative-loaders", "key": "image/scan" },
+  "a11y": { "status": "Generating image" },
+  "order": 4
+}

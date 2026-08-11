@@ -1,0 +1,19 @@
+{
+  "slug": "denoise",
+  "name": "Denoise",
+  "family": "image",
+  "summary": "Twenty-eight scattered specks blur, sharpen, and fade on offset phases — diffusion noise settling toward an image.",
+  "tags": ["diffusion", "noise", "specks", "css-only"],
+  "complexity": "complex",
+  "js": false,
+  "options": [
+    { "css": "--ptn-denoise-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
+    { "css": "--ptn-denoise-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+  ],
+  "animations": [
+    { "selector": ".ptn-denoise__dot", "role": "settle", "duration": 2400, "easing": "ease-in-out", "iterations": "infinite" }
+  ],
+  "reference": { "site": "generative-loaders", "key": "image/diffusion" },
+  "a11y": { "status": "Generating image" },
+  "order": 8
+}

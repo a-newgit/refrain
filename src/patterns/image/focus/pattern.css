@@ -1,0 +1,78 @@
+.ptn-focus {
+  --ptn-focus-size: 10rem;
+  --ptn-focus-radius: 10%;
+  position: relative;
+  width: var(--ptn-focus-size);
+  aspect-ratio: 1;
+  border-radius: var(--ptn-focus-radius);
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  overflow: hidden;
+}
+
+.ptn-focus__ring {
+  position: absolute;
+  border: 2px solid color-mix(in srgb, currentColor 55%, transparent);
+  border-radius: 50%;
+  opacity: 0.58;
+  animation: ptn-focus-ring calc(2.3s * var(--ptn-tempo, 1))
+    cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.ptn-focus__ring--outer { inset: 8%; }
+
+.ptn-focus__ring--mid {
+  inset: 21%;
+  animation-delay: calc(-0.16s * var(--ptn-tempo, 1));
+}
+
+.ptn-focus__ring--inner {
+  inset: 34%;
+  animation-delay: calc(-0.32s * var(--ptn-tempo, 1));
+}
+
+.ptn-focus__core {
+  position: absolute;
+  inset: 42%;
+  border-radius: 50%;
+  background: color-mix(in srgb, currentColor 62%, transparent);
+  opacity: 0.62;
+  animation: ptn-focus-core calc(2.3s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+@keyframes ptn-focus-ring {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.62;
+    filter: blur(0px);
+  }
+  45% {
+    transform: scale(1.06);
+    opacity: 0.26;
+    filter: blur(2.5px);
+  }
+}
+
+@keyframes ptn-focus-core {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.62;
+  }
+  50% {
+    transform: scale(0.78);
+    opacity: 0.3;
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-focus .ptn-focus__ring,
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-focus .ptn-focus__core {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-focus__ring,
+  .ptn-focus__core {
+    animation: none;
+    transform: none;
+    filter: none;
+  }
+}

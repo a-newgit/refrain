@@ -1,0 +1,19 @@
+{
+  "slug": "tiles",
+  "name": "Tiles",
+  "family": "image",
+  "summary": "A 4×4 grid of tiles pulses in a diagonal wave that sweeps corner to corner while the image generates.",
+  "tags": ["grid", "tiles", "pulse", "wave", "css-only"],
+  "complexity": "medium",
+  "js": false,
+  "options": [
+    { "css": "--ptn-tiles-size", "type": "string", "default": "10rem", "desc": "Frame size — any CSS length." },
+    { "css": "--ptn-tiles-radius", "type": "string", "default": "10%", "desc": "Corner radius of the frame." }
+  ],
+  "animations": [
+    { "selector": ".ptn-tiles__tile", "role": "pulse", "duration": 2400, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 2350 }
+  ],
+  "reference": { "site": "generative-loaders", "key": "image/tiles" },
+  "a11y": { "status": "Generating image" },
+  "order": 3
+}

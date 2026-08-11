@@ -1,0 +1,57 @@
+.ptn-raster {
+  --ptn-raster-size: 10rem;
+  --ptn-raster-radius: 10%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: var(--ptn-raster-size);
+  aspect-ratio: 1;
+  padding: 13%;
+  border-radius: var(--ptn-raster-radius);
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  overflow: hidden;
+}
+
+.ptn-raster__row {
+  height: 7.5%;
+  border-radius: calc(var(--ptn-raster-size) / 80);
+  background: color-mix(in srgb, currentColor 92%, transparent);
+  transform: scaleX(0.12);
+  transform-origin: left center;
+  opacity: 0.06;
+  animation: ptn-raster-scan calc(2.4s * var(--ptn-tempo, 1)) cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+/* alternate the anchor edge so rows advance from opposite sides */
+.ptn-raster__row:nth-child(even) {
+  transform-origin: right center;
+}
+
+/* rolling stagger: each row runs slightly ahead of the one above it */
+.ptn-raster__row:nth-child(2) { animation-delay: calc(-84ms * var(--ptn-tempo, 1)); }
+.ptn-raster__row:nth-child(3) { animation-delay: calc(-168ms * var(--ptn-tempo, 1)); }
+.ptn-raster__row:nth-child(4) { animation-delay: calc(-252ms * var(--ptn-tempo, 1)); }
+.ptn-raster__row:nth-child(5) { animation-delay: calc(-336ms * var(--ptn-tempo, 1)); }
+.ptn-raster__row:nth-child(6) { animation-delay: calc(-420ms * var(--ptn-tempo, 1)); }
+.ptn-raster__row:nth-child(7) { animation-delay: calc(-504ms * var(--ptn-tempo, 1)); }
+.ptn-raster__row:nth-child(8) { animation-delay: calc(-588ms * var(--ptn-tempo, 1)); }
+
+/* grow fast in the first third, hold full, snap back on the retrace */
+@keyframes ptn-raster-scan {
+  0%   { transform: scaleX(0.12); opacity: 0.06; }
+  30%  { transform: scaleX(1);    opacity: 0.64; }
+  100% { transform: scaleX(1);    opacity: 0.64; }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-raster .ptn-raster__row {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-raster__row {
+    animation: none;
+    transform: none;
+    opacity: 0.45;
+  }
+}
