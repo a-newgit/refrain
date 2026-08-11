@@ -1,0 +1,986 @@
+{
+  "catalog": [
+    {
+      "site": "beautiful-ui",
+      "root": "https://beautiful-ui-five.vercel.app",
+      "patterns": [
+        {
+          "name": "Loading State",
+          "category": "loader / status indicator",
+          "source_url": "https://beautiful-ui-five.vercel.app/#loading-state",
+          "behavior": "A grid of small square pixels animates with a shimmer-style pass while the agent works; a stopwatch readout counts elapsed time upward starting at 0.0s in tenth-of-a-second increments. Three animation variants can be chosen (labeled roughly Drive, Dots, Orbit), each moving the lit pixels in a different motif: a directional sweep, a dot pulse, and a circular orbit respectively. The animation loops continuously until loading ends. Exact durations and easing were not observable from a static fetch.",
+          "anatomy": "Section heading and one-line description on top; below, a demo card containing a status verb (e.g. 'Churning'), the pixel-grid loader graphic, and an elapsed-time counter formatted like '0.0s'; a horizontal row of three variant toggle buttons sits under or beside the demo.",
+          "states": "Idle/pre-run, running (looping shimmer plus incrementing timer), and per-variant appearance (three motifs). Switching variants swaps the loader motif in place; timer presumably resets or continues per implementation (not observable).",
+          "controls": "Variant switcher with three options; likely restart-on-select. No speed or pause control was visible in the fetched content.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Thinking",
+          "category": "reasoning disclosure / progressive trace",
+          "source_url": "https://beautiful-ui-five.vercel.app/#thinking-state",
+          "behavior": "An expandable panel reveals the agent's working trace. Four demo modes (Steps, Reasoning, Search, Coding) each show a different trace style; content appears progressively as the agent 'thinks', then the panel can collapse to a compact summary. Precise reveal timing/easing not observable from static fetch.",
+          "anatomy": "Heading plus description; a card with a 'Thinking' header row, a four-way mode switcher rendered as adjacent tabs (Steps / Reasoning / Search / Coding), and a collapsible body area where the selected trace type renders.",
+          "states": "Collapsed summary vs expanded trace; four content modes; an in-progress (streaming trace) state versus a finished state implied by the 'expandable traces' description.",
+          "controls": "Tab/mode selection between the four trace types; expand/collapse toggle on the panel.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Streaming Text",
+          "category": "streaming output / answer card",
+          "source_url": "https://beautiful-ui-five.vercel.app/#streaming-text",
+          "behavior": "An answer streams in progressively as if generated token-by-token, with inline source citations attached to the text. A source cluster shows overlapping avatar icons plus a '10 sources' count. After the stream completes, action affordances and tappable follow-up question suggestions appear. Character-level timing not observable statically.",
+          "anatomy": "Answer body text with inline linked source names (demo names: Scoop Data, Trends Index, Market Basket); a stacked row of small circular source avatars with a total-count label; a row of post-answer action icons; pill-shaped follow-up suggestion buttons at the bottom (e.g. seasonal best-seller and margin-comparison questions).",
+          "states": "Streaming (text growing), complete (actions and follow-ups revealed), and interactive source-hover/click states for citations.",
+          "controls": "Clickable inline sources, the source-count cluster, answer action buttons, and follow-up suggestion pills that would seed a next prompt.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Approval Card",
+          "category": "human-in-the-loop prompt",
+          "source_url": "https://beautiful-ui-five.vercel.app/#approval-card",
+          "behavior": "The agent pauses and poses a clarifying question before acting; the card presents mutually exclusive choice buttons. Selecting one presumably confirms with a brief selected animation and lets the agent proceed (post-selection behavior not observable statically).",
+          "anatomy": "A compact card with a question line ('how many flavors to launch' in the demo) and three option buttons with short labels plus parenthetical qualifiers (a core-line option, a full-case option, a single-hero option).",
+          "states": "Awaiting choice, hover/focus per option, selected/confirmed. A resolved/answered state is implied.",
+          "controls": "Click one of three option buttons; keyboard focus likely supported.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Tool Chips",
+          "category": "agent activity summary",
+          "source_url": "https://beautiful-ui-five.vercel.app/#tool-chips",
+          "behavior": "Tool invocations and code edits made by an agent are condensed into small inline chips; an aggregate summary line reads like '4 tool calls, 2 messages'. Chips likely appear sequentially as calls occur and expand on interaction to show detail. Individual chip labels and expansion behavior were not observable in the fetched content.",
+          "anatomy": "Heading and description; a message-stream-like demo where compact rounded chips (tool name / edited file) sit inline between message text, with a count summary. Exact chip contents not captured.",
+          "states": "Chip pending/running vs completed is implied by the concept; collapsed chip vs expanded detail view implied.",
+          "controls": "Likely click-to-expand a chip for its payload; nothing further observable.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Task Rows",
+          "category": "agent task status list",
+          "source_url": "https://beautiful-ui-five.vercel.app/#task-rows",
+          "behavior": "A live list of agent tasks where each row carries a status: completed rows (e.g. verified 12 supplier records, matched 12/12 IDs, flagged 0 stale records), active/running rows with progress metrics (reading 3 files, scoring risk at 68%, drafting 2 emails), and queued counts shown as small numeric badges (2, 3). Rows update in place as work progresses; a view toggle switches between a capsule-style and a list-style presentation. Row-transition animation details not observable statically.",
+          "anatomy": "Stacked rows, each with a task title, a right-aligned metric or count (SKU counts, percentages, file counts), a status glyph (check/spinner/error), and sub-rows for drafts (supplier follow-up, reorder note marked 'draft'); a Capsules/List presentation switcher.",
+          "states": "Running, completed, failed (per the section description), draft, and queued-with-badge; plus the two layout modes.",
+          "controls": "Capsules vs List toggle; rows likely clickable for detail.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Chat",
+          "category": "conversation panel",
+          "source_url": "https://beautiful-ui-five.vercel.app/#chat-composer",
+          "behavior": "A tabbed chat panel replays a conversation: the user asks a comparison question, then the agent shows timed reasoning phases (a data-gathering phase labeled with source chips and 'for 4s', then an analysis phase 'for 2s'), followed by the final synthesized reply streaming in ('pulled 3 summers of sales… up 12% with stronger weekend peaks'). Switching tabs swaps to a different conversation thread. Reasoning phases appear sequentially with duration labels; exact animation cadence not observable statically.",
+          "anatomy": "Panel header with thread tabs (demo: Flavors / Suppliers); scrolling message area with user bubble, collapsible reasoning blocks that name their inputs (sales history, flavor data, comparison, trend detection) plus per-phase duration text, and the assistant's final answer; a composer input docked at the bottom.",
+          "states": "Per-tab thread state; reasoning-in-progress vs reasoning-summarized (with elapsed 'for Ns' label); answer streaming vs complete.",
+          "controls": "Tab switching, expanding/collapsing reasoning blocks, and typing into the composer.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Prompt Bar",
+          "category": "composer / input",
+          "source_url": "https://beautiful-ui-five.vercel.app/#prompt-bar",
+          "behavior": "A standalone prompt composer supporting @-mention source insertion, /-command menus, a model picker (demo model name 'Vanilla 1'), and a dictation affordance. Typing '@' or '/' opens inline pickers; a shape variant switcher toggles the bar between a rounded-rectangle style and a pill style. Menu open/close animation not observable statically.",
+          "anatomy": "A single input bar with placeholder area, left-side trigger affordances for mentions/commands, a model selector control, a microphone/dictation icon, and a send button; above or beside it, a Rounded/Pill style toggle for the demo.",
+          "states": "Empty vs has-text; mention-menu open; command-menu open; model-picker open; recording/dictation active; two visual shape variants.",
+          "controls": "Text entry, @ and / triggers, model dropdown, mic button, send, and the Rounded/Pill variant switch.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Recommendation Card",
+          "category": "decision support / agent suggestion",
+          "source_url": "https://beautiful-ui-five.vercel.app/#recommendation-card",
+          "behavior": "The agent proposes an action (placing a restock order for waffle cones from a named vendor with a 7-day lead time) with a confidence meter reading 'High confidence'. An alternatives area lists other options each annotated with its evidence status ('Needs review', 'No signal'). Accept confirms the primary action; an Alternatives control reveals or cycles the alternates. Meter fill animation not observable statically.",
+          "anatomy": "Card with a question headline, a detail line naming vendor and lead-time parameters in code-style tokens, a confidence meter with label, a collapsible 'other options' list with per-option status tags, and a footer button pair (Alternatives / Accept).",
+          "states": "Default proposal, alternatives-expanded, accepted; per-alternative status states (needs review / no signal); confidence level rendered as a meter.",
+          "controls": "Accept button, Alternatives button/toggle, selectable alternative rows.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Context Cards",
+          "category": "retrieval / RAG evidence",
+          "source_url": "https://beautiful-ui-five.vercel.app/#context-cards",
+          "behavior": "Retrieved knowledge chunks are shown as stacked cards under an 'all chunks' count chip (32 in the demo). Each card presents the chunk title, its size in characters, an excerpt of the retrieved text, and a source-file badge typed by format (PDF, CSV). Cards likely expand to full text on click; expansion behavior not observable statically.",
+          "anatomy": "Count chip header; vertically stacked chunk cards each with title (e.g. a vendor onboarding rule, a seasonal demand row), a character-count label (290 / 1,250 chars), body excerpt, and a source badge combining a file-type tag with the filename.",
+          "states": "Collapsed excerpt vs expanded chunk (implied); per-source-type badge styling.",
+          "controls": "Click a card or its source badge; the total-count chip may filter or open the full list.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Diff Table",
+          "category": "data table / AI edit review",
+          "source_url": "https://beautiful-ui-five.vercel.app/#diff-table",
+          "behavior": "AI-proposed edits sweep row-by-row through a small table titled as a menu cleanup: cells change value with old/new indication as an animated pass moves down the rows. The demo table has Flavor / Category / Supplier columns across four flavor rows with kebab-case supplier slugs. The section description explicitly frames the edits as a moving sweep; the exact sweep timing, highlight styling, and accept/reject affordances were not observable from the static fetch.",
+          "anatomy": "Table header with a proposal title; three-column grid; per-cell change indicators (implied strikethrough/replacement styling) and a progressing row highlight.",
+          "states": "Untouched row, row-being-edited (sweep highlight), edited row showing proposed value; likely an overall reviewing vs applied state.",
+          "controls": "Not observable in fetched content; accept/reject per edit is implied by the review framing.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Records Table",
+          "category": "data table / CRM grid",
+          "source_url": "https://beautiful-ui-five.vercel.app/#records-table",
+          "behavior": "A full CRM-style grid of 26 supplier records with sortable columns, multi-tag category cells, relative-time last-interaction values, a qualitative relationship-strength column (No communication / Very weak / Weak / Very strong), and link cells. A footer summary row aggregates: record count 26, an add-calculation affordance, a 44% average for strength, and 19 links. Sorting/hover animations not observable statically.",
+          "anatomy": "Column headers (company, categories, last interaction, connection strength, links); each row shows company name with city, colored tag chips, relative timestamp, a strength label (likely with a meter or dot glyph), and an external-link cell; a summary/aggregate footer row.",
+          "states": "Sorted-by-column states, row hover, empty-value cells (dashes, 'No contact'), and per-strength visual grades.",
+          "controls": "Column sorting, probable row hover actions, an 'add calculation' control in the summary row, clickable link cells.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Filter Table",
+          "category": "data table / filtered list",
+          "source_url": "https://beautiful-ui-five.vercel.app/#filter-table",
+          "behavior": "A row of status chips with live counts (All 5, To do 2, In Progress 2, Completed 1) filters a task table; selecting a chip reorganizes the visible rows immediately, with rows animating in/out (animation specifics not observable statically). Counts update per filter.",
+          "anatomy": "Chip bar above a four-column table (task name, date, status, advisor); five demo rows mixing statuses with dates and advisor company names; each chip pairs a label with a numeric count.",
+          "states": "One active chip at a time; per-row status rendering (to do / in progress / completed); filtered subsets of the row list.",
+          "controls": "Click a status chip to filter; chips act as a single-select segmented control.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Sidebar Nav",
+          "category": "navigation",
+          "source_url": "https://beautiful-ui-five.vercel.app/#sidebar-nav",
+          "behavior": "A workspace sidebar with a header identity block, a quick-action / search entry ('/ new task' style shortcut hint), primary nav items with a numeric badge on the agent-tasks item (4), and a collapsible objects group. Hover and active-item transitions not observable statically.",
+          "anatomy": "Top block with a monogram avatar, workspace name and 'production workspace' subtitle; a new-task/search row with a slash shortcut hint; nav list (Home, Agent tasks with count badge, Inbox); a labeled 'Objects' subsection listing Suppliers and Inventory.",
+          "states": "Active vs inactive nav item, badge counts, collapsed/expanded object group (implied).",
+          "controls": "Item clicks, quick-search/new-task trigger with keyboard shortcut, section collapse.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Search",
+          "category": "command palette",
+          "source_url": "https://beautiful-ui-five.vercel.app/#search",
+          "behavior": "A command-search overlay filters a suggestion list live as the user types; when nothing matches, an empty state is shown. Demo suggestions are agent commands (forecast demand, find suppliers, compare flavors, draft a launch plan, check cold-chain status). The empty-state message text and input placeholder were not observable in the fetched content.",
+          "anatomy": "Search input at top, a list of suggested command rows beneath (likely with icons and keyboard-selection highlight), and an empty-state block when the query matches nothing.",
+          "states": "Idle with suggestions, actively filtered subset, no-results empty state, keyboard-highlighted row.",
+          "controls": "Free-text typing with live filtering, arrow-key navigation and enter-to-run implied, row clicks.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Insight Cards",
+          "category": "insights / data visualization",
+          "source_url": "https://beautiful-ui-five.vercel.app/#insight-cards",
+          "behavior": "A paged carousel of agent-generated insights (3 pages in the demo). The visible card states a worst-performer finding with an @-mention of the workspace and inline metric tokens (a -6% change worth about -$2,453), a comparison list of other flavors with signed percent and dollar deltas, a 'trend snapshot' live chart that supports scrubbing (pointer-driven inspection along the series), and a suggested follow-up question ('should I rebalance flavors?'). Page-change and chart-draw animations not observable statically.",
+          "anatomy": "Card header with page indicator/count, insight sentence with highlighted metric chips, a small delta table (flavor, percent, currency), a labeled mini chart region with a snapshot control, and a follow-up prompt pill.",
+          "states": "Per-page card content (3 pages), chart idle vs scrubbing (crosshair/tooltip implied), positive vs negative delta styling.",
+          "controls": "Page navigation (dots/arrows implied), chart scrub via pointer, snapshot button, follow-up question click.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Code Block",
+          "category": "code output / streaming",
+          "source_url": "https://beautiful-ui-five.vercel.app/#code-block",
+          "behavior": "Agent-authored code streams into a syntax-highlighted block line by line, as if being written live. Header identifies the file (churn.ts) and language (TypeScript) with a copy control. The actual code lines and reveal cadence were not observable from the static fetch.",
+          "anatomy": "Header bar with filename, language tag, and copy button; body is a monospace highlighted code area that grows as lines arrive, likely with a typing caret or line-reveal effect.",
+          "states": "Streaming (lines appearing) vs complete; copy button default vs copied-confirmation state (implied).",
+          "controls": "Copy-to-clipboard; possibly a replay of the stream (not observed).",
+          "complexity": "medium"
+        },
+        {
+          "name": "Fine-tune Card",
+          "category": "inspector / property controls",
+          "source_url": "https://beautiful-ui-five.vercel.app/#fine-tune-card",
+          "behavior": "A design-inspector panel where the agent itself manipulates properties of a target component (a flavor card) and the preview updates live: layout width/height fields, a corner-radius value, an opacity percentage, and a type/font dropdown. An adjust trigger starts the agent's automated pass over the controls; control-change animation specifics not observable statically.",
+          "anatomy": "A preview of the target card labeled with its name and an adjust button; beside/below it an inspector with grouped fields — a layout group with W/H inputs, radius input, opacity input with % suffix, and a type select showing a placeholder.",
+          "states": "Idle inspector vs agent-adjusting (values changing and preview re-rendering); per-field focused/edited states; unselected dropdown placeholder state.",
+          "controls": "Numeric inputs (width, height, radius, opacity), a type dropdown, and the adjust action that animates the agent's changes.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Selection Actions",
+          "category": "text editing / contextual toolbar",
+          "source_url": "https://beautiful-ui-five.vercel.app/#selection-actions",
+          "behavior": "Highlighting a text passage summons a floating action toolbar over the selection offering agent rewrites: explain, improve, shorten, tone, grammar, plus a slash-more overflow for further commands. Choosing an action hands the selected text to the agent for transformation. Toolbar appear/disappear animation not observable statically.",
+          "anatomy": "A paragraph of demo copy (a note about churning pistachio before the weekend rush) with a highlighted span; a floating pill toolbar anchored to the selection containing five named actions and an overflow trigger.",
+          "states": "No selection (toolbar hidden), active selection (toolbar shown), overflow menu open, action-applied (rewritten text) implied.",
+          "controls": "Mouse/keyboard text selection, five action buttons, '/' overflow menu.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Workspace Sidebar Navigation",
+          "category": "navigation",
+          "behavior": "Static vertical navigation rail. Selection highlight moves to whichever item is active; the Objects group appears collapsible. No motion was observable via static fetch — any hover or active-state transitions would be short fades typical of nav rails, but this is unverified.",
+          "anatomy": "Left column with three primary items (Home, Agent tasks with a numeric badge showing 4, Inbox), followed by an Objects group containing two entity links (Suppliers, Inventory), then a Recent-conversations list with three titled entries (a pistachio expansion thread, a summer cone inventory thread, a gelato margin thread).",
+          "states": "Active vs inactive nav item; a count badge on one item; conversation entries presumably highlight when current. Collapsed/expanded state for the Objects group is implied but not directly observed.",
+          "controls": "Click to switch section; click a recent conversation to open it; group header likely toggles collapse.",
+          "complexity": "simple",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Workspace Header with Breadcrumb and Command Search",
+          "category": "navigation / search",
+          "behavior": "Static header. The search affordance advertises a Cmd-K shortcut, implying it opens a command-palette style overlay on keypress; the overlay itself was not observable in the fetched output.",
+          "anatomy": "Top bar with product mark (app name / workspace), an org title (a creamery ops workspace), a breadcrumb trail (production workspace, then the current new-task page), and a search field labeled as workspace search with a ⌘K keycap hint.",
+          "states": "Idle search field vs (presumed) open palette state.",
+          "controls": "Click search or press Cmd-K to invoke search.",
+          "complexity": "simple",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Agent Conversation Thread",
+          "category": "chat",
+          "behavior": "A single user prompt is followed by a sequence of eight agent messages, each tagged with a role label describing what the agent is doing at that moment (analysis complete, key signal, recommendation, needs your call, preparing the change, maker records, batch plan, ready when you are). The progression itself narrates a run: analyze, show evidence, recommend, ask for a decision, stage changes, present data, show code, hand back control. Messages embed rich blocks (tables, cards, code) inline rather than linking out. Streaming of message text is implied by the demo's premise but no cursor/typing indicator was observable via static fetch.",
+          "anatomy": "Vertical thread in the center column. User message at top (a question about where to expand a pistachio flavor and what must change first). Each agent message = attribution line (agent name, a dot separator, an action label) + body text + optional embedded block (insight cards, tables, decision card, code block).",
+          "states": "Per-message states implied by the labels: in-progress (preparing), awaiting-user (needs your call), done (ready when you are). The thread as a whole moves from analysis to awaiting approval.",
+          "controls": "Interactions live inside embedded blocks (buttons, chips, toggles) rather than on the message shell.",
+          "complexity": "medium",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Research Run Collapsible Container",
+          "category": "disclosure / agent transparency",
+          "behavior": "A wrapper under the first agent answer that holds the whole work trail (steps 01–07). A toggle collapses or reveals it; the visible state shows a hide-details control, meaning it renders expanded by default. Collapse/expand animation (height ease, chevron rotate) not observable via static fetch.",
+          "anatomy": "Titled container describing itself as a compact trail of the agent's work, a show/hide toggle, and inside it seven numbered subsections (01 thinking, 02 tools, 03 seasonal signal, 04 tasks, 05 proposed edits, 06 launch filter, 07 maker records), each with a two-digit index, a title, and a small caption.",
+          "states": "Expanded (default) and collapsed.",
+          "controls": "Single toggle to hide or show the full trail.",
+          "complexity": "simple",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Thinking / Agent Trace (step 01)",
+          "category": "agent status",
+          "behavior": "Displays the agent's live reasoning trace — here, a web-search action with its query string (a search for the best waffle cone supplier). In a live version this line would appear progressively while the model thinks; the static page shows only the final trace line. Any shimmer/pulse on the label was not observable.",
+          "anatomy": "Numbered step header labeled as thinking with an agent-trace caption; beneath it, an action line (searching the web) and the quoted query text.",
+          "states": "Implied: active-thinking vs settled trace. Only the settled state was observable.",
+          "controls": "None observed.",
+          "complexity": "medium",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Tool Run Panel with Tool Chips (step 02)",
+          "category": "agent status / tool use",
+          "behavior": "Summarizes a multi-call tool run: a header counts 4 tool calls and 2 messages, and sub-steps carry duration labels — a comparison-building step stamped 0.0s, a sales-history/flavor-data step marked as running for 4s, and a comparison/trend-detection step marked for 2s. The 'for Ns' phrasing suggests each row displays elapsed time while it runs, i.e. rows animate through a running state then settle with a final duration; the live ticking/spinner itself was not observable via static fetch.",
+          "anatomy": "Numbered step header with call and message counters; a list of sub-step rows, each pairing an operation name (sales history, flavor data, comparison, trend detection) with a duration tag; per-row status iconography (checkmark and colored indicators reported).",
+          "states": "Per-row: queued → running (elapsed-time label) → complete (final duration). Only completed renderings were directly observable.",
+          "controls": "None observed on rows.",
+          "complexity": "medium",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Insight Cards / Key Signal (step 03)",
+          "category": "data visualization",
+          "behavior": "Three metric cards compare seasonal flavor performance over the last three summers: a rocky-road card at −6% and roughly −$2,453, a mint-chip card at −4.41% and roughly −$2,378, and a pistachio card at +1.15% and roughly +$617. Each pairs a big delta number with a small bar visual. Negative and positive deltas are differentiated (sign shown; color coding likely but not verifiable from text). Bar-growth or count-up entrance animation not observable via static fetch.",
+          "anatomy": "Step header (seasonal signal, last-three-summers caption, an insights count of 3); a row of three stat cards each with flavor name, percent delta, dollar delta, and a compact bar; below, a sources strip: a 10-sources badge, three small colored squares (teal, blue, orange — qualitative, trend, and quantitative source classes), and three linked source chips (an internal data source, a trends index, a market-basket source) each showing its domain.",
+          "states": "Positive vs negative metric styling; sources strip is static.",
+          "controls": "Source chips link out; no other interaction observed.",
+          "complexity": "medium",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Task Checklist Rows (step 04)",
+          "category": "task list",
+          "behavior": "Three sequential task rows chart the agent's follow-through: verifying vendor records (12 suppliers, marked completed), building a reorder task list (7 SKUs), and drafting supplier emails (2 messages). Rows carry per-row status; completed rows get a checkmark treatment. Any check-in animation not observable via static fetch.",
+          "anatomy": "Numbered step header labeled as an agent checklist; rows each with an index, a task title, a count metadata tag, and a status indicator.",
+          "states": "Per-row: pending vs completed (one row explicitly completed).",
+          "controls": "None observed; rows read as agent-driven status, not user checkboxes.",
+          "complexity": "simple",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Proposed Edits Diff Table (step 05)",
+          "category": "diff / approval",
+          "behavior": "A staged-changes table gated behind human review — its header explicitly frames it as review-before-apply. Four flavor rows (a rocky road classic from one supplier, a bubblegum retro, a mint chip classic, and a pistachio marked seasonal) present the post-edit values. Accept/reject affordances are referenced in the flow but per-row old-vs-new styling (strikethrough, add/remove colors) was not visible in the fetched text — the fetch showed only clean final cell values.",
+          "anatomy": "Step header with a review-before-apply caption; three-column table (flavor, category, supplier) with four data rows; supplier cells hold slug-style identifiers.",
+          "states": "Staged (awaiting review) is the only observed state; applied/discarded states are implied by the approval framing.",
+          "controls": "Cells were described as single-click editable; accept controls exist in the surrounding flow.",
+          "complexity": "medium",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Launch Filter Table (step 06)",
+          "category": "filterable table",
+          "behavior": "A tag-driven filter bar sits above a task table: an all tab counting 5, a to-do tab counting 2, an in-progress tab counting 2, and a completed tab counting 1. Clicking a tag filters the rows below; the step's caption hints at an energetic/electric styling on the tags. Filter transition animation (row fade/reflow, tag highlight slide) not observable via static fetch.",
+          "anatomy": "Step header; horizontal row of count-bearing filter chips; four-column table (task name, date, status, advisor) — e.g. a mango sorbet restock row dated early December, status to-do, attributed to a gelato vendor. Status renders as colored text badges; advisor renders as plain company text.",
+          "states": "One active filter at a time; row statuses in three colors.",
+          "controls": "Click filter chips to switch the visible subset.",
+          "complexity": "medium",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Maker Records Table (step 07)",
+          "category": "data table",
+          "behavior": "A 26-row supplier directory rendered as a continuous scrollable table. Connection strength is a graded text badge (very strong, weak, very weak, no communication) with color intensity mapping (green for strong, amber for weak, gray for none). Last-interaction cells use relative time phrasing (9 days ago, over a year ago, almost two years ago). No sort indicators or pagination were observed. Row hover/entrance animation not observable via static fetch.",
+          "anatomy": "Step header with a 26-makers count; five columns: company (linked name plus city, e.g. a Reykjavík scoop shop), categories (stacked multi-tag cell such as gelato + seasonal), last interaction (relative time), connection strength (graded badge), links (a domain link or an em-dash when absent).",
+          "states": "Four-level strength grading; populated vs empty link cells.",
+          "controls": "Company names and domains are links; table scrolls.",
+          "complexity": "complex",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Recommendation Card with Confidence and Alternatives",
+          "category": "approval / decision support",
+          "behavior": "The agent proposes a concrete action — reorder waffle cones from a specific supplier with a seven-day lead time — framed by a summary that the strongest move is locking supply first, then promoting the flavor that already shows weekend demand. A high-confidence badge sits on the primary option; an accept button commits it; an alternatives affordance expands a ranked list of fallback options, each with a caveat tag (a vanilla-switch option flagged as needing review, a full-restock option flagged as having no supporting signal). Expansion animation of the alternatives list not observable via static fetch.",
+          "anatomy": "Card with recommendation prose, a proposed-action line naming supplier slug and lead-time value, a confidence badge, an accept button, an alternatives toggle, and a secondary options list where each entry pairs an option name with a status caveat.",
+          "states": "Collapsed (primary only) vs expanded (alternatives visible); accepted state implied post-click.",
+          "controls": "Accept commits; alternatives toggle reveals other options; alternative rows presumably selectable.",
+          "complexity": "medium",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Multi-Choice Decision Card (needs-your-call)",
+          "category": "elicitation / approval",
+          "behavior": "The agent pauses the run and asks the user to size the launch: how many flavors. Three mutually exclusive options are offered — three flavors as a core line, five as a full case, or a single hero flavor. No option is preselected; the run's continuation depends on the choice.",
+          "anatomy": "Message labeled as needing the user's call, a question line, and three option buttons each with a number-word plus a parenthetical descriptor.",
+          "states": "Unanswered (observed) vs answered; per-option hover/selected states implied.",
+          "controls": "Click one option to answer and resume the flow.",
+          "complexity": "simple",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Code Block with File Tab and Copy",
+          "category": "code display",
+          "behavior": "In a batch-plan message, the agent explains that once records are approved it will run a small batch function to stage the pistachio production run, then shows the function in a code block. The block carries a filename tab (a churn-named TypeScript file), a language label, and a copy control. The code body lines did not render in the fetched text, so line contents, syntax-highlight colors, and any type-on animation could not be observed.",
+          "anatomy": "Intro sentence, then a framed block with a header row (filename, language tag, copy button) above a monospace code area.",
+          "states": "Default; copy control presumably flashes a copied confirmation.",
+          "controls": "Copy button.",
+          "complexity": "simple",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Follow-up Suggestion Chips",
+          "category": "chat affordance",
+          "behavior": "After the answer, a row of six clickable prompt chips proposes next questions: comparing mint chip against last summer, forecasting summer demand, finding waffle cone suppliers, comparing seasonal flavors, drafting a flavor launch plan, and checking cold-chain status. Clicking one presumably submits it as the next prompt. No animation observable.",
+          "anatomy": "A follow-ups label plus a wrapped row of pill-shaped text chips.",
+          "states": "Default and hover (hover not directly observed).",
+          "controls": "Click to send as a new prompt.",
+          "complexity": "simple",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Context / Sources Panel",
+          "category": "context display",
+          "behavior": "Right-hand panel enumerating what grounds the agent's answer: a context header counting three sources, then source cards — a vendor-onboarding rule excerpt (about 290 characters, tied to a dairy-onboarding SOP PDF) and a seasonal-demand row (about 1,250 characters, tied to a sales-velocity CSV export) — plus an aggregate chunks tally of 32. No per-source toggles observed. Any card hover/preview behavior not observable via static fetch.",
+          "anatomy": "Panel header with source count; per-source cards showing a human title, the backing file name and type (PDF/CSV), and a size metric; a chunks summary element.",
+          "states": "Static listing; expandable previews implied but unobserved.",
+          "controls": "Sources likely clickable to inspect; nothing else observed.",
+          "complexity": "medium",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Fine-tune Card (Response Inspector)",
+          "category": "control panel",
+          "behavior": "A tune-response inspector lets the user adjust a live preview of a generated flavor card: a layout selector (segmented), paired width/height numeric inputs, a corner-radius control, an opacity percentage control, and a type dropdown showing a select-type placeholder. Adjustments are described as applying to the preview in real time. Slider drag behavior and preview transition smoothing not observable via static fetch.",
+          "anatomy": "Panel header, a preview element (the flavor card with an adjust affordance), then a stacked control list: segmented layout picker, W/H steppers, radius slider, opacity slider with percent unit, and a type dropdown.",
+          "states": "Default/neutral values observed; per-control focused and adjusted states implied.",
+          "controls": "Segmented selection, numeric stepping, slider dragging, dropdown selection — all live-bound to the preview.",
+          "complexity": "complex",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Prompt Bar",
+          "category": "input",
+          "behavior": "Bottom-anchored composer for the next message. Suggestion chips sit adjacent, seeding common asks (demand forecasting, supplier search, seasonal comparisons, launch-plan drafting, cold-chain checks). Reported affordances include attach, send, a model/mode picker, and voice input, though these icons come from a lower-confidence fetch pass. Focus/expand animation not observable via static fetch.",
+          "anatomy": "Full-width input field with inline icon buttons and a nearby row of suggestion chips.",
+          "states": "Idle vs focused vs populated; send enabled state implied when text present.",
+          "controls": "Type and send; click a suggestion chip to prefill/submit; attach and voice affordances reported.",
+          "complexity": "medium",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Run Duration / Timing Labels",
+          "category": "loading state / feedback",
+          "behavior": "The page's loading vocabulary is textual timing rather than spinners: a 0.0s stamp on the comparison build, for-4s and for-2s elapsed labels on tool sub-steps, and relative-time phrases in tables. The phrasing implies these tick upward while an operation runs and freeze on completion. No skeletons, shimmer bars, spinners, or animated dots were observable anywhere in the fetched output — if the live page animates these, that was not capturable.",
+          "anatomy": "Small muted duration tags attached to step rows and section headers.",
+          "states": "Running (elapsed, presumed ticking) vs final (frozen duration).",
+          "controls": "None.",
+          "complexity": "simple",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        },
+        {
+          "name": "Staging / Handoff Messages (preparing-the-change, ready-when-you-are)",
+          "category": "agent status",
+          "behavior": "Two thread-closing messages: one states the agent will stage the new flavor records, filter the makers that qualify, and leave the proposed edits for human review (no buttons — a pure status beat); the final one confirms all drafts are staged and prompts the user for next steps, returning control. Together they model the commit-gate pattern: agent prepares everything but applies nothing without approval.",
+          "anatomy": "Plain agent messages with action-labeled attribution lines and short body text; the closer sits above the follow-up chips and prompt bar.",
+          "states": "Preparing vs ready.",
+          "controls": "None on these messages; action moves to the diff table and prompt bar.",
+          "complexity": "simple",
+          "source_url": "https://beautiful-ui-five.vercel.app/chat"
+        }
+      ],
+      "notes": [
+        "Method: five WebFetch passes over https://beautiful-ui-five.vercel.app/ (server-rendered; all 19 sections present with demo content). All specs are clean-room paraphrases of observed structure, labels, and the page's own one-line behavior descriptions. Ice-cream/creamery demo data (suppliers, flavors) is the site's sample content, retained only as demo-content references. Observability limits — the page's animation logic lives in client JS/CSS that a text fetch cannot execute, so for ALL patterns the exact durations, easing curves, loop counts, and hover micro-interactions are unverified; behavior fields describe only what the page states or structurally implies. Specific gaps I could not observe and did not invent: (1) Tool Chips — individual chip labels/file names and expand behavior (only the '4 tool calls, 2 messages' summary was visible); (2) Code Block — the actual code lines of churn.ts and the streaming cadence; (3) Diff Table — the accept/reject controls and old-vs-new cell styling of the sweep; (4) Search — input placeholder and empty-state message wording; (5) Insight Cards — pagination control style (dots vs arrows) and chart scrub visuals; (6) Loading State — exact pixel-grid dimensions and per-variant motion beyond the Drive/Dots/Orbit names; (7) Thinking — content of each of the four trace modes; (8) Prompt Bar — contents of the @/command/model menus beyond the 'Vanilla 1' model name. Non-pattern page content: hero ('crafted primitives for AI-native interfaces' positioning), a numbered TOC of the 19 anchors, Turbo studio branding linking to turbodesign.co and a cal.com booking link, and an email-signup footer. To capture true motion specs (timing/easing/looping), a real browser session driving each demo would be required.",
+        "Method: five WebFetch passes over https://beautiful-ui-five.vercel.app/chat with region-targeted prompts. The page server-renders its content, so structure, copy, counts, and table data were observable, but MOTION WAS NOT: WebFetch returns a static text conversion, so no animation timing, easing, looping, streaming cursor, shimmer/skeleton, hover, or transition behavior could be directly verified for ANY pattern — every behavior field marks such details as unobservable rather than inventing them. Specific gaps: (1) Streaming Text — implied by the demo's premise and the site's primitive list, but no cursor/typing markup surfaced; I did not spec it as a separate pattern. (2) Loading State primitive — no skeleton/spinner/shimmer markup observed; only textual duration labels (0.0s, for 4s, for 2s), which I specced as the timing-labels pattern. (3) Code Block body — filename tab (a churn-named .ts file), TypeScript tag, and Copy control confirmed, but the code lines themselves did not render in any fetch. (4) Diff styling in the proposed-edits table — the approval framing (review-before-apply) is confirmed, but no old-vs-new/strikethrough/add-remove cell styling was visible; only final values. (5) Prompt-bar internal icons (attach/send/model/voice) came from one lower-confidence pass; treat as unconfirmed. (6) Selection Actions primitive: confirmed NOT present on this page. (7) Search palette overlay behavior behind the ⌘K hint was not observable. One fetch conflated the workspace search with the prompt bar; a later pass separated them — the ⌘K search is in the header region and the composer with suggestion chips is at the thread's end. Minor content facts for grounding (not styling): filter counts all=5/todo=2/inprogress=2/completed=1; maker table = 26 rows, 5 columns, 4-level connection-strength grading; insight metrics rocky road −6%/−$2,453.44, mint chip −4.41%/−$2,377.66, pistachio +1.15%/+$617.22; tool run = 4 calls, 2 messages. To capture true animation specs (thinking shimmer, streaming, chip pulse, table filter transitions), a real browser session with the site would be required — recommend a follow-up pass with browser tooling if motion fidelity matters."
+      ]
+    },
+    {
+      "site": "generative-loaders",
+      "root": "https://generativeloaders.com",
+      "patterns": [
+        {
+          "name": "Decode",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Streamed text animates per character, but only the newly arrived tail of the string — earlier text never re-animates. Each new character fades from roughly one-fifth opacity to full over ~0.26s while a randomly chosen substitute glyph (uppercase letters, digits, brackets, punctuation) briefly overlays it at ~40% opacity and fades away in ~0.16s, giving a decrypt/scramble-then-resolve feel. Characters are staggered ~5ms apart (stagger capped around 35ms) with a soft ease-out curve (approx cubic-bezier(0.22,0.65,0.3,1)) so nothing pops. Durations divide by the speed multiplier.",
+          "anatomy": "A single line/paragraph of text; each incoming character is an individually wrapped span; a second absolutely-stacked span per character carries the temporary random glyph. Settled text is plain glyphs.",
+          "states": "Idle/empty → streaming (suffix scrambling/resolving) → settled static text. Paused freezes mid-animation; reduced-motion renders text instantly with no effects. Screen readers get a polite live region with the real text while the animated layer is hidden from AT.",
+          "controls": "On the showcase: global speed 0.75x/1x/1.5x, Pause, Restart; demo loops a fixed sample sentence.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Typewriter",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "New characters simply fade in (0→1 opacity, ~0.2s each) with a small per-character stagger, reading like typing. A caret at the end of the text blinks continuously while streaming — opacity steps roughly 0→1→hold→0 across an ~0.85s cycle, repeating infinitely. Caret disappears when streaming settles.",
+          "anatomy": "Plain text plus per-character spans for the incoming tail; a thin caret element appended after the last character.",
+          "states": "Streaming (chars fading in + blinking caret) → settled (caret removed, static text). Paused freezes; reduced-motion shows text instantly.",
+          "controls": "Global speed/pause/restart on the showcase.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Skeleton (text)",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Works per incoming chunk rather than per character: the newly received chunk rises ~2px, unblurs from ~2px blur, and fades in over ~0.36s. When there is no text at all, gray placeholder skeleton bars are shown instead. Each new chunk re-triggers the entrance via a revision counter.",
+          "anatomy": "Stable text rendered plain; one animated span wrapping the newest chunk; optional placeholder bars for the empty state.",
+          "states": "Empty (skeleton bars) → streaming (chunk entrance) → settled. Paused/reduced-motion render statically.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Cascade",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each new character starts invisible and offset ~4px downward, then rises and fades to full over ~0.28s with ~5ms per-character stagger, producing a gentle waterfall of letters settling into the baseline.",
+          "anatomy": "Per-character spans on the incoming tail; earlier text static.",
+          "states": "Streaming → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Focus (text)",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each new character begins at ~18% opacity with ~2px blur and sharpens to crisp full-opacity text over ~0.28s, staggered per character — like a lens pulling the words into focus.",
+          "anatomy": "Per-character spans with animated CSS blur filter and opacity.",
+          "states": "Streaming → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Wipe",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each incoming chunk is revealed by an animated clipping rectangle sweeping left-to-right (from fully clipped on the right to unclipped) over ~0.28s. Chunk-level, not per-character; each new token chunk gets its own wipe.",
+          "anatomy": "A span per incoming chunk with an animated inset clip-path.",
+          "states": "Streaming → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Flip",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each new character flips up into place in 3D: starts rotated about the horizontal axis roughly -42 degrees and offset ~1px down, rotating flat and fading in over ~0.28s with per-character stagger — a card/split-flap feel.",
+          "anatomy": "Per-character spans with 3D rotateX transforms (needs perspective).",
+          "states": "Streaming → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Redact",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Incoming chunk appears censored, then declassifies: the text starts ~28% opacity with a slight blur and clears over ~0.42s (after ~0.08s delay), while a solid redaction bar overlaid on the chunk shrinks horizontally from full width to nothing (scaleX 1→0) over ~0.48s in parallel. The bar's erasure exposes the clarifying text.",
+          "anatomy": "Chunk span plus an absolutely positioned filled bar covering it, transform-origin at one edge.",
+          "states": "Streaming (bar shrinking, text clearing) → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Line by line",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each incoming chunk slides in from ~3px left while fading in, combined with a left-to-right clip-path reveal over ~0.3s — reads as whole lines/phrases sweeping in rather than individual letters.",
+          "anatomy": "Chunk-level span with clip-path + translateX + opacity.",
+          "states": "Streaming → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Terminal",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Command-line styling: output is preceded by a prompt chevron marker; each incoming chunk fades in fast (~0.18s, no stagger), and a block cursor blinks at the end on an ~0.8s cycle (visible for the first half, hidden for the second) for as long as streaming is active.",
+          "anatomy": "Prompt marker + text + blinking block cursor element.",
+          "states": "Streaming (cursor blinking) → settled (cursor gone); paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Wave",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each new character rises ~4px, scales from ~0.94 to 1, and fades in over ~0.28s with per-character stagger, so the stagger across neighbors reads as an undulating wave rolling through the new text.",
+          "anatomy": "Per-character spans animating opacity, translateY, and scale together.",
+          "states": "Streaming → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Dissolve",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each character materializes out of vapor: it starts near-invisible (~5% opacity), blurred ~3px, and clipped from one side, resolving over ~0.46s. Simultaneously about six tiny particles per character fly outward from computed offsets, flashing opacity 0→~72%→0 and drifting/scaling over ~0.44s, staggered ~12ms apart. Heaviest text variant.",
+          "anatomy": "Per-character span plus ~6 absolutely positioned particle dots per character.",
+          "states": "Streaming (particles + resolve) → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Slice",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each character is drawn as three stacked copies, each clipped to a horizontal band (top/middle/bottom). The bands start horizontally misaligned (roughly -3px, +3px, +2px) and slide into alignment over ~0.28s, each band delayed ~10ms after the previous, so glyphs visually reassemble from sliced strips.",
+          "anatomy": "Three overlaid clipped copies per character; per-character stagger on top of per-slice delay.",
+          "states": "Streaming → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Tracking",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each new character slides in from ~4px to the right while slightly stretched horizontally (scaleX ~1.06→1) and fades in over ~0.28s with stagger — reads as letter-spacing relaxing/tightening into final position.",
+          "anatomy": "Per-character spans with translateX + scaleX + opacity.",
+          "states": "Streaming → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Coalesce (text)",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each character fades in and unblurs over ~0.28s while up to three small particles converge inward from scattered offsets (offsets scaled ~0.55) to the glyph's center, shrinking as they arrive, over ~0.24s with ~12ms particle stagger — the letter appears assembled from converging motes.",
+          "anatomy": "Character span + up to 3 particle dots per character animating toward origin.",
+          "states": "Streaming → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Fragments",
+          "category": "text-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each character is rendered as four ghost copies at different x/y offsets; all four translate to perfect alignment while fading from 0 to full over ~0.28s, each fragment delayed ~10ms — a multi-exposure that snaps into one crisp glyph.",
+          "anatomy": "Four overlaid copies per character with individual offsets.",
+          "states": "Streaming → settled; paused/reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Glyph",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A 3x3 grid of nine tiny rounded squares; each cell cycles through keyframes (~0%/35%/68%/100%) morphing scale 0.38→1→0.72, rotating 0→45→90 degrees, shifting border-radius from circle toward square and back, and pulsing opacity 0.28→1→0.62. 1.2s loop, custom cubic-bezier easing, per-cell negative delays (~0.11s apart) so the morph ripples across the grid. Infinite.",
+          "anatomy": "Inline-grid box ~1.15em square, 3x3 cells with small gap, drawn in currentColor.",
+          "states": "Running loop / paused (play-state frozen) / reduced-motion (effectively static single frame).",
+          "controls": "Showcase-global speed 0.75x/1x/1.5x, Pause, Restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Matrix",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A 5x5 grid of 25 round dots; each dot scales 0.48→1 and fades ~22%→100% on a 1.2s ease-in-out loop. Delays are computed from each dot's distance to the grid center (~0.13s per unit, negative), so brightness pulses radiate concentrically from the middle outward. Infinite.",
+          "anatomy": "5x5 inline grid of circles (~72% of cell), currentColor.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Orbit",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Three small dots at graduated opacities (~100/58/28%) ride a container that rotates a full 360 degrees every 1.2s (linear), circling a faint ring with a center point — a classic orbital spinner with a comet-tail effect from the opacity falloff. Infinite.",
+          "anatomy": "Rotating wrapper; 3 absolutely positioned dots (~18% size) + center element + subtle border ring.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Ripple",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A center dot with three concentric rings that repeatedly expand from ~0.4 scale at ~40% opacity out to ~5x scale while fading to zero, over 1.2s, with staggered negative delays so a new ring launches before the last dies — sonar/ping feel. Infinite.",
+          "anatomy": "Center dot + 3 ring elements sharing the same origin.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Signal",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Five slim vertical bars in a row; each oscillates height between ~25% and 100% while opacity swings ~28%→100%, on a 1.2s ease-in-out loop with ~0.12s successive delays — an audio-equalizer wave traveling across the bars. Infinite.",
+          "anatomy": "Flex row of 5 bars, evenly spaced, currentColor.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Spark",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Three four-point star shapes (polygon clip-path) at different positions/sizes that twinkle: each rotates and scales while flashing opacity ~20%→100%→58% on a 1.2s loop with offset delays, so sparkles pop asynchronously rather than smoothly cycling. Infinite.",
+          "anatomy": "3 clipped star elements layered in the box.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Rotor",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A tiny inline SVG mechanism — three small circles/rings joined by spokes to a central hub (ring opacities ~52-76%). The whole assembly spins with deliberately uneven pacing: keyframed 0→~145→360 degrees over 1.68s with a strong in-out bezier, so it lunges forward then glides. Infinite.",
+          "anatomy": "One SVG with ~5 shapes (rings, spokes, hub), stroke/fill in currentColor.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Pixel-drift",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A 4x4 grid of 16 small squares, with the whole grid rotated 45 degrees (diamond) and scaled ~78%. Each square cycles scale 0.45→1→0.68, drifts slightly, and morphs corner radius 50%→10%→35% over 1.2s; delays follow (row+column) so activation sweeps diagonally. Infinite.",
+          "anatomy": "Diamond-rotated 4x4 grid of squares.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Chomp",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "An arcade chomping mouth: two curved half-height jaw bars pivot open and shut (roughly +/-28 degrees) around a fixed point while a food dot travels horizontally toward the mouth and fades as it is eaten; trailing dots are staggered (~0.24s apart). 1.38s loop, smooth bezier. Infinite.",
+          "anatomy": "1 mouth/center element + 4 dot elements travelling a horizontal path.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Snake",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Eight segments (a head plus seven tail dots, each successive segment ~7.5% smaller and dimmer) traverse a rectangular circuit around the inside of the box — position keyframes trace corner-to-corner over a 2.16s linear loop, with per-segment delays so the chain follows the head like a snake. Infinite.",
+          "anatomy": "8 dots sharing one path animation with staggered delays and decreasing scale/opacity; head slightly emphasized.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Fold",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A 2x2 grid rotated 45 degrees with 3D perspective; each quadrant panel folds — rotating about an axis from ~78 degrees to flat to ~-42 degrees — while opacity cycles 18%→100%→48%, over 1.2s with ~0.18s per-panel stagger, like origami flaps flipping in sequence. Infinite.",
+          "anatomy": "4 square panels in a diamond arrangement with perspective transforms.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Gravity",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Five particles placed at pentagon angles (72 degrees apart) swing around a central core using rotate+translate orbits, each fading 22%→100%→0 with ~0.19s stagger; the core itself pulses scale ~78%→114%. Faint elliptical orbit rings sit in the background. 1.2s loop, smooth bezier. Infinite.",
+          "anatomy": "5 orbiting particles + 1 pulsing core + decorative orbit ellipses.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Domino",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A row of four upright rectangular blocks that tip over in sequence — each rotates from 0 to ~32 degrees with a slight sideways shift and opacity swell 32%→100%, timed so each block falls just after its neighbor (delays derived from the loop duration). 1.38s loop. Infinite.",
+          "anatomy": "Flex row of 4 thin upright blocks.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Aperture",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Six wedge-shaped blades (clip-path polygons) arranged at 60-degree intervals around a dim center dot; the whole assembly rotates 360 degrees every 2.4s while each blade scales/rotates between ~54% and 100% with ~0.08s stagger and opacity 28%→100% — a camera iris continuously opening and closing as it spins. Infinite.",
+          "anatomy": "Rotating container, 6 blade wedges + 1 center element.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Dot-pulse",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Four dots in a row; each stretches taller (height ~62%→100%→78%), lifts up to ~32%, and brightens (opacity ~24%→100%→52%) on a 1.2s loop. Stagger runs in reverse index order, so the pulse travels right-to-left in a rhythmic breathing chase. Infinite.",
+          "anatomy": "Row of 4 pill/dot elements.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Vortex",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Thirty-six dots arranged in three concentric rings (8/12/16) around a pulsing core. The outer shell rotates 360 degrees every ~3.84s while individual dots pulse scale ~48%→100%→48% and opacity 20%→100%→20% on a faster 1.2s cycle, with delays keyed to ring membership — a slowly spinning galaxy that shimmers. Infinite.",
+          "anatomy": "Rotating wrapper, 36 positioned dots in 3 rings + center core.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Halo",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Eight particles at 45-degree intervals orbit on a wide radius (achieved via a distant transform-origin), each scaling and fading 22%→100%→48% in sequence while the whole ring sways about +/-7 degrees — a glowing rotating halo with a traveling highlight. 1.2s loop, ease-in-out. Infinite.",
+          "anatomy": "8 particles positioned around a circle inside the ~1.15em box.",
+          "states": "Running / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Count-up",
+          "category": "inline-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "JavaScript-driven numeric ticker: a monospaced number climbs from 0 to 100, incrementing roughly every 45ms (interval divided by the speed multiplier), holds at 100 for ~800ms, then resets to 0 and repeats. No CSS keyframes; pause stops the timer in place.",
+          "anatomy": "Single inline monospace number span (fixed width to avoid layout shift).",
+          "states": "Counting → hold-at-100 → reset; paused freezes the current value; reduced-motion shows a static value.",
+          "controls": "Global speed/pause/restart.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Skeleton (image)",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A square placeholder frame containing two stacked placeholder blocks with a moving shimmer: a gradient band roughly half the frame width sweeps across (translating ~0%→330%) every ~2.35s with a gentle opacity envelope. Both blocks pulse in unison, no stagger. Infinite loop; duration divided by speed.",
+          "anatomy": "Square frame (default ~10rem, ~10% corner radius, tinted from currentColor) containing 2 block elements and a gradient shimmer overlay.",
+          "states": "Loading loop / paused / reduced-motion static. Announces a generating-image status to AT.",
+          "controls": "Global speed/pause/restart; showcase demo cycles loading (~2.35s) → resolving (~1s) → loaded (~1.8s).",
+          "complexity": "simple"
+        },
+        {
+          "name": "Bands",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Three or four wide horizontal bars (~84% width) inside the frame breathe: each stretches horizontally scaleX ~72%→100% while opacity swells ~12%→82%, on a ~2.35s loop with ~0.19s cascading delays so a wave rolls down the rows.",
+          "anatomy": "Square frame with stacked horizontal bars (~25% height each) plus one accent element.",
+          "states": "Loading loop / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart; demo cycles loading→resolving→loaded.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Tiles",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A 4x4 grid of 16 tiles that pulse scale ~76%→100% and opacity ~10%→72% over ~2.35s. Per-tile delays follow Manhattan distance across the grid, so activation sweeps diagonally corner-to-corner rather than randomly.",
+          "anatomy": "Square frame, 4x4 grid with small gaps and padding.",
+          "states": "Loading loop / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart; demo cycles phases.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Scan",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A document-scanner effect: a fill layer reveals top-to-bottom via an animated clip (from fully clipped to open) while a bright horizontal line travels down the frame in sync; the inner frame subtly scales ~94%→100% and opacity breathes ~8%→72%. ~2.35s loop.",
+          "anatomy": "Bordered frame, a fill layer, a traveling scan line, and a subtle inner mark (3 elements).",
+          "states": "Loading loop / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart; demo cycles phases.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Pixel-grid",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Sixteen squares in a 4x4 grid each drift home from a per-cell offset (up to ~7% in x/y), scaling ~72%→100% while corner radius sharpens ~12%→2% and opacity rises from ~6%. Delays follow the diagonal (x+y, ~0.09s steps), so pixels assemble in a wavefront. ~2.35s loop.",
+          "anatomy": "Square frame, 4x4 grid, each cell carrying its own offset variables.",
+          "states": "Loading loop / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart; demo cycles phases.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Resolution",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A 6x6 grid of 36 cells, each with a fixed per-cell gray tone (~28-62% derived from position) so the mosaic resembles a low-res image. Cells unblur (~0.35px→0) and fade in (~10%→82%), with delays keyed to Chebyshev (ring) distance from the grid center (~0.055s per ring), so the picture 'resolves' outward in concentric squares. ~2.35s loop.",
+          "anatomy": "Square frame, 6-column grid of tone-varied rectangles.",
+          "states": "Loading loop / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart; demo cycles phases.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Coalesce (image)",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Twenty-four particles stream from the frame edges toward the center along curved three-point (bezier-like) paths, growing through ~35%→62%→86%→100% scale then collapsing to ~12% as they merge, over ~2.07s linear, with per-particle size/opacity/delay variation; a central core pulses ~76%→108%. Reads as scattered fragments assembling into an image.",
+          "anatomy": "Square frame, 24 particle dots + 1 core element; per-particle start/mid/end coordinates.",
+          "states": "Loading loop / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart; demo cycles phases.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Diffusion",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Twenty-eight dots pseudo-randomly scattered across the frame (sizes ~1.8-4.3% of the frame, slightly rounded squares) that blur and unblur while fading — roughly 35% opacity at 2px blur → 70% opacity sharp → 20% opacity slightly blurred — each on its own delay derived from index arithmetic. ~2.35s ease-in-out loop; evokes diffusion noise condensing into an image.",
+          "anatomy": "Square frame with 28 individually positioned specks.",
+          "states": "Loading loop / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart; demo cycles phases.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Raster",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Eight horizontal lines grow across the frame like progressive row loading: each scales from ~12% to 100% width, anchored from alternating left/right edges, with opacity rising ~6%→64% and a small per-row stagger (~0.035s steps, reverse order). ~2.35s loop; CRT/raster-scan feel.",
+          "anatomy": "Square frame with 8 stacked thin bars, alternating transform origins.",
+          "states": "Loading loop / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart; demo cycles phases.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Bloom",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Concentric glow blooming outward: a thin outer ring scales ~28%→100% while fading to ~50% opacity; a blurred inner fill scales ~45%→128% as its ~5px blur clears; a small core scales ~60%→100%. All three move in synchrony (no stagger) on a ~2.35s loop — light swelling then settling.",
+          "anatomy": "Square frame with 3 nested circular elements at increasing insets.",
+          "states": "Loading loop / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart; demo cycles phases.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Focus (image)",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "A lens-focusing motif: three concentric ring borders (at roughly 8%/21%/34% insets) cycle scale, blur, and opacity together with a springy ease-out (~cubic-bezier(0.22,1,0.36,1)) while a filled center dot (~42% inset) pulses on its own rhythm. ~2.35s loop; reads as the image snapping in and out of focus.",
+          "anatomy": "Square frame, 3 ring outlines + 1 filled center circle.",
+          "states": "Loading loop / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart; demo cycles phases.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Shutter",
+          "category": "image-loader",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Two half-width panels slide inward from the left and right edges (opacity ~8%→68%) meeting at a center seam; the seam and a small interior mark animate in sync (panels linear, seam/mark ease-in-out) on a ~2.35s loop — a camera shutter repeatedly closing and reopening over the frame.",
+          "anatomy": "Square frame, 2 sliding panels + seam element + interior mark (4 elements).",
+          "states": "Loading loop / paused / reduced-motion static.",
+          "controls": "Global speed/pause/restart; demo cycles phases.",
+          "complexity": "medium"
+        },
+        {
+          "name": "Global playback controls",
+          "category": "page-ui",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "One shared control bar governs every demo on the page simultaneously (contrary to the brief's assumption of per-demo controls). Speed is a segmented choice of 0.75x / 1x / 1.5x — implemented as a multiplier that divides every animation duration/interval. Play/Pause toggles a shared paused flag that freezes CSS animations in place (animation-play-state) and halts JS timers. Restart bumps a shared key that remounts all demos so every animation returns to time zero in sync.",
+          "anatomy": "Button row: three speed toggle buttons, a Pause/Play toggle, and a Restart button, positioned above the loader grids.",
+          "states": "Selected-speed highlight; playing vs paused; restart is momentary.",
+          "controls": "Click to change speed, toggle pause, or restart all demos.",
+          "complexity": "simple"
+        },
+        {
+          "name": "Loader demo card",
+          "category": "page-ui",
+          "source_url": "https://generativeloaders.com/#loaders",
+          "behavior": "Each loader is presented in a numbered card that animates in on scroll/mount with staggered entrance delays. Text cards run a looping streaming simulation of a fixed two-line sample sentence, revealed word-by-word, then fade/reset and replay. Inline cards run their loader perpetually beside a short status-style caption. Image cards cycle a three-phase demo: loading animation (~2.35s) → resolving transition (~1s) → a 'loaded' placeholder image state (~1.8s) → repeat.",
+          "anatomy": "Card with a two-digit index (01, 02, ...), the variant name as a heading, a live preview area, and a copy-code button that copies the usage snippet.",
+          "states": "Entrance animation → looping demo; demo obeys global speed/pause/restart; hover reveals/emphasizes the copy control.",
+          "controls": "Copy-snippet button per card; all playback via the global bar.",
+          "complexity": "medium"
+        },
+        {
+          "name": "In Use context switcher",
+          "category": "page-ui",
+          "source_url": "https://generativeloaders.com/#contexts",
+          "behavior": "A tabbed section showing the loaders in four realistic product contexts, each with a live variant picker so viewers can swap which loader variant powers the example in real time: (01) a card with a disabled 'generating report'-style button containing an inline loader; (02) a chat thread where the assistant reply streams in using a chosen text loader over a scripted planning message; (03) a mock dashboard page with skeleton metrics/chart placeholders and an inline loader beside a 'preparing workspace' status; (04) an image-canvas workspace showing an image loader generating a 1024x1024 artwork with a caption.",
+          "anatomy": "Numbered context tabs, a large example stage rendering the mock UI, and a variant-picker panel below filtered to the loader type relevant to that context.",
+          "states": "One active context tab at a time; selected variant highlighted; examples animate continuously and obey the global playback controls.",
+          "controls": "Tab selection, variant picker clicks, plus global speed/pause/restart.",
+          "complexity": "complex"
+        },
+        {
+          "name": "Hero / view toggle / footer",
+          "category": "page-ui",
+          "source_url": "https://generativeloaders.com/#top",
+          "behavior": "Static hero with the library tagline, an install-command card with a copy button, and a two-button view toggle switching the main area between the loader grid showcase and the In Use contexts. Footer carries creator attribution, a GitHub link, and a back-to-top anchor link.",
+          "anatomy": "Heading, install snippet card, view toggle pair, nav links (Loaders / Docs / GitHub), footer links.",
+          "states": "Active view toggle state; copy button gives copied feedback.",
+          "controls": "Copy install command, switch views, anchor navigation.",
+          "complexity": "simple"
+        },
+        {
+          "name": "TextLoader",
+          "category": "text-loader primitive",
+          "source_url": "https://generativeloaders.com/docs#components",
+          "behavior": "Displays an LLM response string that grows over time. The caller passes the full accumulated response on every update (not just the latest token); the component diffs the new value against what it previously showed, treats the appended tail as fresh content, and runs the selected reveal treatment only on that tail while all earlier characters remain static on screen. One of 16 named reveal treatments (decode, typewriter, skeleton, cascade, focus, wipe, flip, redact, line, terminal, wave, dissolve, slice, tracking, coalesce, fragments) determines how the new suffix animates in. A positive numeric rate multiplier scales animation speed (default 1; zero, negative, or non-finite values silently fall back to 1). A boolean pause flag freezes motion in place without removing any content. Under an OS reduced-motion preference, animation is suppressed entirely but the full text still renders and keeps its meaning. No absolute durations, easing curves, or loop counts are documented on this page.",
+          "anatomy": "A root text container holding the growing response. Conceptually two zones: a stable already-revealed prefix and an animating suffix. Decorative animation layers are hidden from assistive technology; a separate polite ARIA live status exposes the received text as plain content (announced text defaults to a normalized form of the received string, overridable via an aria-label prop). Text/effect color is a single CSS color prop (default near-black #111111). A className prop attaches a custom class to the root, intended for layout concerns only (margins, alignment) — color/speed are prop-driven, and no CSS custom properties are documented.",
+          "states": "Empty/idle (no text yet) -> streaming (each append triggers suffix animation) -> settled (suffix animation completes; all text static). Paused: motion halts mid-frame with content retained, resumes when unpaused. Reduced-motion: text appears without animation. Documented failure state: remounting the component (e.g. a changing React key) or rewriting earlier text resets the suffix diffing and causes the entire string to re-animate.",
+          "controls": "Props only on this page: variant selection, speed multiplier, paused boolean, color, className, aria-label override. The docs page itself has no live demos, no 0.75x/1x/1.5x speed buttons, and no pause/restart controls — those exist only on the main site's demo pages.",
+          "complexity": "medium"
+        },
+        {
+          "name": "InlineLoader",
+          "category": "inline-loader primitive",
+          "source_url": "https://generativeloaders.com/docs#components",
+          "behavior": "A compact glyph-scale indeterminate loader for buttons, status rows, and the interval before any response arrives. Loops indefinitely until unmounted or paused. Same shared contract as the other primitives: speed multiplier (default 1, invalid values fall back to 1), paused boolean that freezes motion without hiding the element, and reduced-motion preference suppresses animation while keeping a meaningful static mark. 18 named variants (glyph, matrix, orbit, ripple, signal, spark, rotor, pixel-drift, chomp, snake, fold, gravity, domino, aperture, dot-pulse, vortex, halo, count-up) — their individual motions are NOT described on this page.",
+          "anatomy": "A small inline element sized in font-relative units (default 1.15em) so it sits at text scale within a line or button. Color defaults to currentColor, inheriting the surrounding text color. With no label prop it is hidden from assistive technology (treated as decorative, assuming adjacent visible status copy); with a label prop it is announced as a status.",
+          "states": "Looping animation <-> paused (frozen in place). Labeled (announced to screen readers) vs unlabeled (silent/decorative). Reduced-motion: static rendering. No completion/exit state documented — it simply unmounts when the wait ends.",
+          "controls": "Props: variant, size, color, speed, paused, className, label. No interactive controls on the docs page itself.",
+          "complexity": "simple"
+        },
+        {
+          "name": "ImageLoader",
+          "category": "image-loader primitive",
+          "source_url": "https://generativeloaders.com/docs#components",
+          "behavior": "Fills a reserved square frame with an ambient looping animation while an image is being generated, preventing layout shift. Shares the common contract: speed multiplier (default 1, invalid values revert to 1), paused boolean freezing motion in place, and reduced-motion preference disabling animation while keeping the placeholder meaningful. 12 named variants (skeleton, bands, tiles, scan, pixel-grid, resolution, coalesce, diffusion, raster, bloom, focus, shutter) — individual variant visuals are NOT described on this page, and no handoff/reveal transition for when the finished image arrives is documented.",
+          "anatomy": "A square placeholder region, default 10rem per side, with rounded corners whose radius defaults to 10 percent of the frame; bare numeric size/radius values are interpreted as pixels. Tint via a color prop. Announces a status label to assistive technology, defaulting to \"Generating image\", overridable via the label prop.",
+          "states": "Animating placeholder <-> paused. Reduced-motion: static placeholder. No documented transition to a loaded/complete state on this page.",
+          "controls": "Props: variant, size, radius, color, speed, paused, className, label. No interactive controls on the docs page itself.",
+          "complexity": "simple"
+        }
+      ],
+      "notes": [
+        "Method and caveats. (1) The page's demo grids are client-rendered, so a static fetch could not visually observe the animations. I recovered exhaustive, precise behavior by fetching the live page (structure, names, controls, footer), the /docs page (component/variant lists, props, streaming and accessibility semantics), and the site's own linked open-source implementation on GitHub (component and stylesheet sources, plus the homepage source for the In Use section and demo-card mechanics). All specs above are paraphrased clean-room descriptions — no code, class names, or prose copied. (2) Correction to the task brief: speed (0.75x/1x/1.5x), Pause, and Restart controls are GLOBAL — one control bar drives all demos via shared speed/paused/restart state — not per-demo. (3) Names confirmed: Text 16 (decode, typewriter, skeleton, cascade, focus, wipe, flip, redact, line/'Line by line', terminal, wave, dissolve, slice, tracking, coalesce, fragments); Inline 18 (glyph, matrix, orbit, ripple, signal, spark, rotor, pixel-drift, chomp, snake, fold, gravity, domino, aperture, dot-pulse, vortex, halo, count-up); Image 12 (skeleton, bands, tiles, scan, pixel-grid, resolution, coalesce, diffusion, raster, bloom, focus, shutter). (4) Shared mechanics worth reusing in a re-implementation: text loaders animate only the newly streamed suffix (component compares the new string against the previous one; if it starts-with the old value only the tail animates, otherwise it restarts), with ~5ms per-character stagger capped ~35ms and a soft ease-out (~cubic-bezier(0.22,0.65,0.3,1)); inline loaders default to a 1.2s base cycle (exceptions: rotor 1.68s, chomp/domino 1.38s, snake 2.16s, aperture 2.4s, vortex outer shell 3.84s); image loaders use a ~2.35s cycle (coalesce ~2.07s); all durations divide by the speed multiplier; pause maps to CSS animation-play-state paused (plus stopping JS timers for count-up); prefers-reduced-motion collapses animations to a static end state; text loaders expose a polite live region with real text while visuals are aria-hidden, inline loaders are aria-hidden unless given a label, image loaders announce a generating-image status. (5) Minor low-confidence details, flagged rather than invented: exact keyframe values for inline orbit/spark/ripple are approximate (two source summaries differed slightly on ring/dot counts; I used the authoritative element-count pass: ripple = 3 rings + center, snake = 8 segments, dot-pulse = 4 dots, vortex = 36 dots + core, image bands = 3 bars + 1 accent, image coalesce = 24 particles + core). The exact sample sentence text and per-card captions on the homepage, and the precise demo-phase timings (loading ~2.35s / resolving ~1s / loaded ~1.8s), come from the site's homepage source and are approximate. I could not visually verify rendered appearance (colors are currentColor-tinted monochrome per props defaulting to a near-black on the site).",
+        "OBSERVATION LIMITS (do not invent): https://generativeloaders.com/docs is a static single-page reference with anchor nav (#quick-start, #streaming, #components, #props, #accessibility, #styling, #troubleshooting). It lists variant NAMES ONLY — I could not observe per-variant animation behavior for ANY of the 46 variants: all 16 text variants (decode, typewriter, skeleton, cascade, focus, wipe, flip, redact, line, terminal, wave, dissolve, slice, tracking, coalesce, fragments), all 18 inline variants (glyph, matrix, orbit, ripple, signal, spark, rotor, pixel-drift, chomp, snake, fold, gravity, domino, aperture, dot-pulse, vortex, halo, count-up), and all 12 image variants (skeleton, bands, tiles, scan, pixel-grid, resolution, coalesce, diffusion, raster, bloom, focus, shutter). Per-variant motion specs must come from the main site's demo pages, which host the 0.75x/1x/1.5x speed and pause/restart controls — /docs has no live demos or controls. Confirmed via three fetches (name lists were consistent; the summarizer's stated totals occasionally miscounted, but enumerated names always matched 16/18/12, matching the known site inventory; 'line' on /docs corresponds to 'Line by line' in the demo naming). ADDITIONAL FACTS OBSERVED: install is npm package 'generative-loaders' requiring React 18+ / Node 20+; a package stylesheet must be imported exactly once at app root (forgetting it is troubleshooting item 1); SSR-safe — stable server markup, animation attaches client-side; TypeScript types exported for all props/variants. Streaming guide: accumulate decoded chunks into one growing string via functional state updates from a fetch reader; passing the full accumulated text each render is the API contract enabling suffix-only animation; replacing earlier text or remounting with a changing key resets diffing (troubleshooting item 2). Accessibility: TextLoader = polite live region exposing plain text with visual layers aria-hidden; InlineLoader = decorative unless given label (troubleshooting item 3 covers missing announcements); ImageLoader default label 'Generating image'; all loaders honor prefers-reduced-motion and stay meaningful static. Speed: finite positive multiplier, invalid values fall back to 1 (troubleshooting item 4). All specs above are paraphrased clean-room from observed documentation; the only verbatim strings retained are public API identifiers (prop/variant names, defaults) which are the factual API surface."
+      ]
+    }
+  ],
+  "audit": {
+    "missing_patterns": [
+      "Domino (inline loader) — generativeloaders.com homepage #loaders inline tab; variant list confirmed at /docs InlineLoader reference",
+      "Aperture (inline loader) — generativeloaders.com #loaders inline tab; confirmed at /docs",
+      "Dot-pulse (inline loader) — generativeloaders.com #loaders inline tab; confirmed at /docs",
+      "Vortex (inline loader) — generativeloaders.com #loaders inline tab; confirmed at /docs",
+      "Halo (inline loader) — generativeloaders.com #loaders inline tab; confirmed at /docs",
+      "Count-up (inline loader) — generativeloaders.com #loaders inline tab; confirmed at /docs",
+      "Skeleton (image loader) — generativeloaders.com #loaders image tab; ImageLoader variant list at /docs",
+      "Bands (image loader) — generativeloaders.com #loaders image tab; /docs",
+      "Tiles (image loader) — generativeloaders.com #loaders image tab; /docs",
+      "Scan (image loader) — generativeloaders.com #loaders image tab; /docs",
+      "Pixel-grid (image loader) — generativeloaders.com #loaders image tab; /docs",
+      "Resolution (image loader) — generativeloaders.com #loaders image tab; /docs",
+      "Coalesce (image loader) — generativeloaders.com #loaders image tab; /docs (distinct from the cataloged Coalesce text loader)",
+      "Diffusion (image loader) — generativeloaders.com #loaders image tab; /docs",
+      "Raster (image loader) — generativeloaders.com #loaders image tab; /docs",
+      "Bloom (image loader) — generativeloaders.com #loaders image tab; /docs",
+      "Focus (image loader) — generativeloaders.com #loaders image tab; /docs (distinct from the cataloged Focus text loader)",
+      "Shutter (image loader) — generativeloaders.com #loaders image tab; /docs"
+    ],
+    "uncovered_pages": [
+      "https://generativeloaders.com/docs — seven-section documentation (quick start, integration/streaming example, components, per-component props reference, accessibility, styling, help); contains the authoritative variant lists and props tables that would harden every loader spec, but no catalog entry references it",
+      "https://generativeloaders.com/#contexts — an 'Examples' in-context showcase section linked from the docs header; not represented anywhere in the catalog (catalog only covers #loaders)",
+      "https://generativeloaders.com/#loaders image-loader tab — the entire image-loader third of the showcase (12 demos) has zero coverage",
+      "https://generativeloaders.com/#loaders inline-loader tab, latter portion — the last six inline demos (Domino through Count-up) were never reached; the catalog cuts off mid-Gravity",
+      "beautiful-ui-five.vercel.app: no uncovered pages — the homepage (all 19 anchored sections, verified against the live TOC) and the /chat demo page are both cataloged; the only other links on the site are external (turbodesign.co, cal.com)"
+    ],
+    "vague_specs": [
+      "Tool Chips (beautiful-ui #tool-chips) — only the '4 tool calls, 2 messages' aggregate was captured; individual chip labels, chip contents, pending-vs-complete rendering, and the expand interaction are all explicitly unobserved. Not re-implementable beyond a rounded chip with a count line.",
+      "Code Block (beautiful-ui #code-block, and the /chat 'Code Block with File Tab and Copy') — header chrome (churn.ts, TypeScript tag, copy button) is specced but zero code lines, no syntax-highlight scheme, and no streaming/reveal cadence were captured in either entry.",
+      "Diff Table (beautiful-ui #diff-table, and /chat 'Proposed Edits Diff Table step 05') — the pattern's core is the edit sweep and accept/reject review, yet controls are 'not observable', old-vs-new cell styling (strikethrough/add-remove colors) was never seen, and sweep timing/highlight styling is unknown. Only clean final cell values were captured.",
+      "Thinking (beautiful-ui #thinking-state) — the four trace modes (Steps/Reasoning/Search/Coding) are the entire content of the pattern and none of their bodies were observed; only the tab shell and collapse behavior are specced.",
+      "Loading State (beautiful-ui #loading-state) — the pixel-grid dimensions and the actual motion of the three variants (Drive/Dots/Orbit) are unspecified beyond one-word motif descriptions; timer reset-vs-continue behavior on variant switch is unknown. The animation IS the pattern here.",
+      "Search (beautiful-ui #search) — input placeholder and empty-state wording unobserved; keyboard navigation and enter-to-run only 'implied'.",
+      "Prompt Bar (beautiful-ui #prompt-bar) — contents of the @-mention menu, /-command menu, and model picker are unknown beyond the single model name 'Vanilla 1'; recording state unspecified.",
+      "Insight Cards (beautiful-ui #insight-cards) — pagination control style (dots vs arrows) and the chart-scrub visuals (crosshair/tooltip) are unobserved; chart-draw behavior unknown.",
+      "Gravity (generativeloaders.com inline loader) — the catalog entry is truncated mid-'states' field and lacks controls and complexity; incomplete as delivered.",
+      "Cross-cutting: every beautiful-ui behavior field (both homepage and /chat passes) carries the caveat that durations, easing, hover states, and streaming cadence were unobservable via static fetch — the catalog's own notes recommend a real browser session; for a motion-oriented pattern library this is a systemic fidelity gap, in contrast to the generative-loaders entries which do carry concrete timing/easing values."
+    ],
+    "summary": "The catalog is complete for beautiful-ui-five.vercel.app — all 19 expected primitives are present and verified against the live table of contents, plus a bonus pass over the /chat demo page (the site's only other route) — but materially incomplete for generativeloaders.com: text loaders are fully covered (16/16 with strong, timing-level specs), while inline loaders stop at 12 of 18 (the Gravity entry is truncated mid-field, and Domino, Aperture, Dot-pulse, Vortex, Halo, and Count-up are absent) and the entire image-loader family (12 patterns: Skeleton, Bands, Tiles, Scan, Pixel-grid, Resolution, Coalesce, Diffusion, Raster, Bloom, Focus, Shutter — names verified against the /docs ImageLoader variant reference) has zero coverage, leaving 18 of 46 generative-loaders patterns missing and the /docs and /#contexts pages uncataloged. Spec quality is bimodal: generative-loaders entries carry re-implementable durations, easings, and staggers, whereas the beautiful-ui entries systematically lack motion detail due to static fetching, and several (Tool Chips, Code Block, Diff Table, Thinking, Loading State) are missing even the core content or interaction that defines the pattern — a browser-driven follow-up pass on both the beautiful-ui demos and the uncaptured generative-loaders tabs would close both gaps."
+  }
+}

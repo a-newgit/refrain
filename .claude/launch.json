@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "refrain",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["build/serve.js"],
+      "port": 4173
+    }
+  ]
+}

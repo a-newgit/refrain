@@ -1,0 +1,53 @@
+.ptn-orbit {
+  --ptn-orbit-size: 1.15em;
+  position: relative;
+  display: inline-block;
+  width: var(--ptn-orbit-size);
+  height: var(--ptn-orbit-size);
+  vertical-align: -0.15em;
+}
+
+.ptn-orbit__ring {
+  position: absolute;
+  inset: 6%;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  opacity: 0.25;
+}
+
+.ptn-orbit__core {
+  position: absolute;
+  inset: 39%;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.45;
+}
+
+.ptn-orbit__arm {
+  position: absolute;
+  inset: 0;
+  animation: ptn-orbit-spin calc(1.2s * var(--ptn-tempo, 1)) linear infinite;
+}
+
+.ptn-orbit__dot {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 24%;
+  height: 24%;
+  translate: -50% -12%;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+@keyframes ptn-orbit-spin {
+  to { rotate: 1turn; }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-orbit .ptn-orbit__arm {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-orbit__arm { animation: none; }
+}

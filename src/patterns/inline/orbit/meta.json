@@ -1,0 +1,18 @@
+{
+  "slug": "orbit",
+  "name": "Orbit",
+  "family": "inline",
+  "summary": "A satellite circles a dim core — an em-sized wait state for buttons and status rows.",
+  "tags": ["spinner", "button", "status", "css-only"],
+  "complexity": "simple",
+  "js": false,
+  "options": [
+    { "css": "--ptn-orbit-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+  ],
+  "animations": [
+    { "selector": ".ptn-orbit__arm", "role": "spin", "duration": 1200, "easing": "linear", "iterations": "infinite" }
+  ],
+  "reference": { "site": "generative-loaders", "key": "orbit" },
+  "a11y": { "decorative": true },
+  "order": 3
+}
