@@ -15,7 +15,7 @@ const { validate } = require("./lib/validate");
 const ROOT = path.join(__dirname, "..");
 const SRC = path.join(ROOT, "src");
 const DIST = path.join(ROOT, "dist");
-const SITE_URL = "https://patterns.agnimitrapathak.com";
+const SITE_URL = "https://refrain.agnimitrapathak.com";
 
 function build() {
   const started = process.hrtime.bigint();

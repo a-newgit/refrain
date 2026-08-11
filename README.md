@@ -1,6 +1,6 @@
 # Refrain
 
-Interface patterns for AI products, at [patterns.agnimitrapathak.com](https://patterns.agnimitrapathak.com). 65 hand-built patterns for the moments AI products share: waiting, streaming, thinking, deciding. Every demo is plain HTML, CSS, and JavaScript. Copy it, paste it, own it.
+Interface patterns for AI products, at [refrain.agnimitrapathak.com](https://refrain.agnimitrapathak.com). 65 hand-built patterns for the moments AI products share: waiting, streaming, thinking, deciding. Every demo is plain HTML, CSS, and JavaScript. Copy it, paste it, own it.
 
 - **19 primitives** for AI-native interfaces: streamed answers, thinking traces, tool calls, approvals, live task state, diff review, prompt composition.
 - **16 text loaders**: ways for streamed text to arrive, animating only the newest characters.

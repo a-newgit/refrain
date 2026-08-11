@@ -5,7 +5,7 @@ const { scanPatterns } = require("../../build/lib/scan");
 const { assemble } = require("../../build/lib/assemble");
 
 const SRC = path.join(__dirname, "..", "..", "src");
-const SITE_URL = "https://patterns.agnimitrapathak.com";
+const SITE_URL = "https://refrain.agnimitrapathak.com";
 
 let cached = null;
 
