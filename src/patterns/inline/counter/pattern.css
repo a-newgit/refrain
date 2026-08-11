@@ -1,0 +1,25 @@
+.ptn-counter {
+  --ptn-counter-size: 1.15em;
+  display: inline-block;
+  font-size: var(--ptn-counter-size);
+  line-height: 1;
+  vertical-align: baseline;
+}
+
+.ptn-counter__value {
+  display: inline-block;
+  min-width: 3ch;
+  text-align: end;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* No CSS keyframes here — pattern.js drives the count through ptnTicker,
+   which honors the same pause/offscreen attributes. */
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-counter .ptn-counter__value {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-counter__value { animation: none; }
+}

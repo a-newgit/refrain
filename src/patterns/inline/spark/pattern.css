@@ -1,0 +1,75 @@
+.ptn-spark {
+  --ptn-spark-size: 1.15em;
+  position: relative;
+  display: inline-block;
+  width: var(--ptn-spark-size);
+  height: var(--ptn-spark-size);
+  vertical-align: -0.15em;
+}
+
+.ptn-spark__star {
+  position: absolute;
+  background: currentColor;
+  clip-path: polygon(
+    50% 0%, 62% 38%, 100% 50%, 62% 62%,
+    50% 100%, 38% 62%, 0% 50%, 38% 38%
+  );
+  animation: ptn-spark-twinkle calc(1.26s * var(--ptn-tempo, 1)) linear infinite;
+}
+
+.ptn-spark__star--big {
+  left: 0;
+  top: 6%;
+  width: 86%;
+  height: 86%;
+}
+
+.ptn-spark__star--mid {
+  right: 0;
+  top: 0;
+  width: 34%;
+  height: 34%;
+  animation-delay: calc(-0.43s * var(--ptn-tempo, 1));
+}
+
+.ptn-spark__star--dot {
+  right: 6%;
+  bottom: 0;
+  width: 16%;
+  height: 16%;
+  animation-delay: calc(-0.84s * var(--ptn-tempo, 1));
+}
+
+@keyframes ptn-spark-twinkle {
+  0% {
+    opacity: 0.2;
+    rotate: -12deg;
+    scale: 0.4;
+  }
+  38% {
+    opacity: 1;
+    rotate: 9deg;
+    scale: 1;
+  }
+  100% {
+    opacity: 0.58;
+    rotate: -3deg;
+    scale: 0.62;
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-spark .ptn-spark__star {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-spark__star {
+    animation: none;
+  }
+  .ptn-spark__star--mid {
+    opacity: 0.6;
+  }
+  .ptn-spark__star--dot {
+    opacity: 0.35;
+  }
+}

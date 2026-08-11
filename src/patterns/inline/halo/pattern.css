@@ -1,0 +1,67 @@
+.ptn-halo {
+  --ptn-halo-size: 1.15em;
+  position: relative;
+  display: inline-block;
+  width: var(--ptn-halo-size);
+  height: var(--ptn-halo-size);
+  vertical-align: -0.15em;
+}
+
+.ptn-halo__ring {
+  position: absolute;
+  inset: 0;
+  animation: ptn-halo-sway calc(3s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-halo__dot {
+  position: absolute;
+  left: 39%;
+  top: 39%;
+  width: 22%;
+  height: 22%;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.65;
+  transform: rotate(var(--ptn-halo-a, 0deg)) translateY(-170%) scale(0.7);
+  animation: ptn-halo-pulse calc(1.24s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-halo__dot:nth-child(1) { --ptn-halo-a: 0deg; }
+.ptn-halo__dot:nth-child(2) { --ptn-halo-a: 45deg;  animation-delay: calc(-0.155s * var(--ptn-tempo, 1)); }
+.ptn-halo__dot:nth-child(3) { --ptn-halo-a: 90deg;  animation-delay: calc(-0.31s * var(--ptn-tempo, 1)); }
+.ptn-halo__dot:nth-child(4) { --ptn-halo-a: 135deg; animation-delay: calc(-0.465s * var(--ptn-tempo, 1)); }
+.ptn-halo__dot:nth-child(5) { --ptn-halo-a: 180deg; animation-delay: calc(-0.62s * var(--ptn-tempo, 1)); }
+.ptn-halo__dot:nth-child(6) { --ptn-halo-a: 225deg; animation-delay: calc(-0.775s * var(--ptn-tempo, 1)); }
+.ptn-halo__dot:nth-child(7) { --ptn-halo-a: 270deg; animation-delay: calc(-0.93s * var(--ptn-tempo, 1)); }
+.ptn-halo__dot:nth-child(8) { --ptn-halo-a: 315deg; animation-delay: calc(-1.085s * var(--ptn-tempo, 1)); }
+
+@keyframes ptn-halo-pulse {
+  0% {
+    transform: rotate(var(--ptn-halo-a, 0deg)) translateY(-170%) scale(0.22);
+    opacity: 0.25;
+  }
+  45% {
+    transform: rotate(var(--ptn-halo-a, 0deg)) translateY(-170%) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(var(--ptn-halo-a, 0deg)) translateY(-170%) scale(0.48);
+    opacity: 0.45;
+  }
+}
+
+@keyframes ptn-halo-sway {
+  0%, 100% { rotate: -7deg; }
+  50% { rotate: 7deg; }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-halo :is(.ptn-halo__ring, .ptn-halo__dot) {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-halo__ring,
+  .ptn-halo__dot {
+    animation: none;
+  }
+}

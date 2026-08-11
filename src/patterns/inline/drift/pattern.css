@@ -1,0 +1,98 @@
+.ptn-drift {
+  --ptn-drift-size: 1.15em;
+  position: relative;
+  display: inline-block;
+  width: var(--ptn-drift-size);
+  height: var(--ptn-drift-size);
+  vertical-align: -0.15em;
+}
+
+.ptn-drift__grid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 8%;
+  rotate: 45deg;
+  scale: 0.78;
+}
+
+.ptn-drift__cell {
+  --ptn-drift-wave: 0;
+  background: currentColor;
+  clip-path: inset(0 round 30%);
+  opacity: calc(1 - var(--ptn-drift-wave) * 0.09);
+  animation: ptn-drift-swell calc(1.26s * var(--ptn-tempo, 1)) linear infinite;
+  animation-delay: calc(var(--ptn-drift-wave) * -105ms * var(--ptn-tempo, 1));
+}
+
+.ptn-drift__cell:nth-child(2),
+.ptn-drift__cell:nth-child(5) {
+  --ptn-drift-wave: 1;
+}
+
+.ptn-drift__cell:nth-child(3),
+.ptn-drift__cell:nth-child(6),
+.ptn-drift__cell:nth-child(9) {
+  --ptn-drift-wave: 2;
+}
+
+.ptn-drift__cell:nth-child(4),
+.ptn-drift__cell:nth-child(7),
+.ptn-drift__cell:nth-child(10),
+.ptn-drift__cell:nth-child(13) {
+  --ptn-drift-wave: 3;
+}
+
+.ptn-drift__cell:nth-child(8),
+.ptn-drift__cell:nth-child(11),
+.ptn-drift__cell:nth-child(14) {
+  --ptn-drift-wave: 4;
+}
+
+.ptn-drift__cell:nth-child(12),
+.ptn-drift__cell:nth-child(15) {
+  --ptn-drift-wave: 5;
+}
+
+.ptn-drift__cell:nth-child(16) {
+  --ptn-drift-wave: 6;
+}
+
+@keyframes ptn-drift-swell {
+  0% {
+    scale: 0.45;
+    translate: 9% 9%;
+    opacity: 0.4;
+    clip-path: inset(0 round 50%);
+  }
+  45% {
+    scale: 1;
+    translate: 0% 0%;
+    opacity: 1;
+    clip-path: inset(0 round 10%);
+  }
+  75% {
+    scale: 0.68;
+    translate: 4% 4%;
+    opacity: 0.62;
+    clip-path: inset(0 round 35%);
+  }
+  100% {
+    scale: 0.45;
+    translate: 9% 9%;
+    opacity: 0.4;
+    clip-path: inset(0 round 50%);
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-drift .ptn-drift__cell {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-drift__cell {
+    animation: none;
+  }
+}

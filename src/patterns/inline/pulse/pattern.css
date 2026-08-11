@@ -1,0 +1,57 @@
+.ptn-pulse {
+  --ptn-pulse-size: 1.15em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: calc(var(--ptn-pulse-size) * 1.4);
+  height: var(--ptn-pulse-size);
+  vertical-align: -0.15em;
+}
+
+.ptn-pulse__dot {
+  width: calc(var(--ptn-pulse-size) * 0.2);
+  height: calc(var(--ptn-pulse-size) * 0.2);
+  border-radius: 50%;
+  background: currentColor;
+  scale: 0.78;
+  opacity: 0.52;
+  animation: ptn-pulse-beat calc(1.26s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-pulse__dot:nth-child(2) {
+  animation-delay: calc(-0.189s * var(--ptn-tempo, 1));
+}
+
+.ptn-pulse__dot:nth-child(3) {
+  animation-delay: calc(-0.378s * var(--ptn-tempo, 1));
+}
+
+.ptn-pulse__dot:nth-child(4) {
+  animation-delay: calc(-0.567s * var(--ptn-tempo, 1));
+}
+
+@keyframes ptn-pulse-beat {
+  0%, 100% {
+    scale: 0.62;
+    translate: 0 8%;
+    opacity: 0.24;
+  }
+  45% {
+    scale: 1;
+    translate: 0 -32%;
+    opacity: 1;
+  }
+  72% {
+    scale: 0.78;
+    translate: 0 0;
+    opacity: 0.52;
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-pulse .ptn-pulse__dot {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-pulse__dot { animation: none; }
+}

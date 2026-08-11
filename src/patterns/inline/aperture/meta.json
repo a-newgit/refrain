@@ -1,0 +1,19 @@
+{
+  "slug": "aperture",
+  "name": "Aperture",
+  "family": "inline",
+  "summary": "Six blades spin around a dim core, tightening and opening like a camera iris — an em-sized wait state for buttons and status rows.",
+  "tags": ["iris", "aperture", "spinner", "camera", "button", "status", "css-only"],
+  "complexity": "medium",
+  "js": false,
+  "options": [
+    { "css": "--ptn-aperture-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+  ],
+  "animations": [
+    { "selector": ".ptn-aperture__iris", "role": "spin", "duration": 2360, "easing": "linear", "iterations": "infinite", "refDuration": 2400 },
+    { "selector": ".ptn-aperture__blade", "role": "pulse", "duration": 1180, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 1200 }
+  ],
+  "reference": { "site": "generative-loaders", "key": "inline/aperture" },
+  "a11y": { "decorative": true },
+  "order": 14
+}

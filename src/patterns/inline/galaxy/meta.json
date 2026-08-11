@@ -1,0 +1,19 @@
+{
+  "slug": "galaxy",
+  "name": "Galaxy",
+  "family": "inline",
+  "summary": "Three rings of dots turn slowly around a pulsing core while each dot brightens and fades in sequence — an em-sized wait state for longer jobs.",
+  "tags": ["spinner", "dots", "rings", "shimmer", "button", "status", "css-only"],
+  "complexity": "complex",
+  "js": false,
+  "options": [
+    { "css": "--ptn-galaxy-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+  ],
+  "animations": [
+    { "selector": ".ptn-galaxy__shell", "role": "spin", "duration": 3900, "easing": "linear", "iterations": "infinite", "refDuration": 3840 },
+    { "selector": ".ptn-galaxy__dot", "role": "pulse", "duration": 1200, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 1200 }
+  ],
+  "reference": { "site": "generative-loaders", "key": "inline/vortex" },
+  "a11y": { "decorative": true },
+  "order": 16
+}

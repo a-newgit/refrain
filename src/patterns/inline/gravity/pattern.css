@@ -1,0 +1,87 @@
+.ptn-gravity {
+  --ptn-gravity-size: 1.15em;
+  position: relative;
+  display: inline-block;
+  width: var(--ptn-gravity-size);
+  height: var(--ptn-gravity-size);
+  vertical-align: -0.15em;
+}
+
+.ptn-gravity__field {
+  position: absolute;
+  inset: 0;
+  animation: ptn-gravity-drift calc(2.21s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-gravity__ring {
+  position: absolute;
+  inset: 5%;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  opacity: 0.14;
+}
+
+.ptn-gravity__ring--tilt { transform: rotate(-24deg) scaleY(0.58); }
+.ptn-gravity__ring--cross { transform: rotate(48deg) scaleY(0.58); }
+
+.ptn-gravity__core {
+  position: absolute;
+  inset: 40%;
+  border-radius: 50%;
+  background: currentColor;
+  animation: ptn-gravity-pulse calc(1.24s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-gravity__mote {
+  --ptn-gravity-a: -90deg;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 13%;
+  height: 13%;
+  margin: -6.5% 0 0 -6.5%;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.7;
+  transform: rotate(var(--ptn-gravity-a)) translateX(calc(var(--ptn-gravity-size) * 0.34)) scale(0.8);
+  animation: ptn-gravity-swing calc(1.24s * var(--ptn-tempo, 1)) cubic-bezier(0.5, 0, 0.2, 1) infinite;
+}
+
+.ptn-gravity__mote--2 { --ptn-gravity-a: -18deg; animation-delay: calc(-0.19s * var(--ptn-tempo, 1)); }
+.ptn-gravity__mote--3 { --ptn-gravity-a: 54deg; animation-delay: calc(-0.38s * var(--ptn-tempo, 1)); }
+.ptn-gravity__mote--4 { --ptn-gravity-a: 126deg; animation-delay: calc(-0.57s * var(--ptn-tempo, 1)); }
+.ptn-gravity__mote--5 { --ptn-gravity-a: 198deg; animation-delay: calc(-0.76s * var(--ptn-tempo, 1)); }
+
+@keyframes ptn-gravity-swing {
+  0% {
+    transform: rotate(var(--ptn-gravity-a)) translateX(calc(var(--ptn-gravity-size) * 0.4)) scale(1);
+    opacity: 0.22;
+  }
+  55% { opacity: 1; }
+  100% {
+    transform: rotate(calc(var(--ptn-gravity-a) + 320deg)) translateX(calc(var(--ptn-gravity-size) * 0.06)) scale(0.3);
+    opacity: 0;
+  }
+}
+
+@keyframes ptn-gravity-pulse {
+  0%, 100% { scale: 0.78; }
+  50% { scale: 1.14; }
+}
+
+@keyframes ptn-gravity-drift {
+  0%, 100% { transform: rotate(-4deg) scale(0.985); }
+  50% { transform: rotate(4deg) scale(1.015); }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-gravity :is(.ptn-gravity__field, .ptn-gravity__core, .ptn-gravity__mote) {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-gravity__field,
+  .ptn-gravity__core,
+  .ptn-gravity__mote {
+    animation: none;
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "glyph",
+  "name": "Glyph",
+  "family": "inline",
+  "summary": "Nine cells in a 3x3 grid morph between dot and rotated square, the change rippling corner to corner.",
+  "tags": ["spinner", "grid", "morph", "button", "status", "css-only"],
+  "complexity": "medium",
+  "js": false,
+  "options": [
+    { "css": "--ptn-glyph-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+  ],
+  "animations": [
+    { "selector": ".ptn-glyph__cell", "role": "morph", "duration": 1260, "easing": "cubic-bezier(0.4, 0, 0.2, 1)", "iterations": "infinite", "refDuration": 1200 }
+  ],
+  "reference": { "site": "generative-loaders", "key": "inline/glyph" },
+  "a11y": { "decorative": true },
+  "order": 1
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "snake",
+  "name": "Snake",
+  "family": "inline",
+  "summary": "Eight dots run a square circuit nose-to-tail, shrinking and fading toward the tail, while a faint morsel pulses at the center.",
+  "tags": ["spinner", "chase", "dots", "button", "status", "css-only"],
+  "complexity": "complex",
+  "js": false,
+  "options": [
+    { "css": "--ptn-snake-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+  ],
+  "animations": [
+    { "selector": ".ptn-snake__seg", "role": "crawl", "duration": 2200, "easing": "linear", "iterations": "infinite", "refDuration": 2160 },
+    { "selector": ".ptn-snake__food", "role": "pulse", "duration": 2200, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 2160 }
+  ],
+  "reference": { "site": "generative-loaders", "key": "inline/snake" },
+  "a11y": { "decorative": true },
+  "order": 10
+}

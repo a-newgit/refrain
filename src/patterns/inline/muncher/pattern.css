@@ -1,0 +1,85 @@
+.ptn-muncher {
+  --ptn-muncher-size: 1.15em;
+  position: relative;
+  display: inline-block;
+  width: var(--ptn-muncher-size);
+  height: var(--ptn-muncher-size);
+  vertical-align: -0.15em;
+}
+
+.ptn-muncher__jaw {
+  position: absolute;
+  left: 4%;
+  width: 50%;
+  height: 25%;
+  background: currentColor;
+}
+
+.ptn-muncher__jaw--top {
+  bottom: 50%;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  transform-origin: 50% 100%;
+  animation: ptn-muncher-chomp-top calc(0.69s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-muncher__jaw--bottom {
+  top: 50%;
+  border-radius: 0 0 50% 50% / 0 0 100% 100%;
+  transform-origin: 50% 0;
+  animation: ptn-muncher-chomp-bottom calc(0.69s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-muncher__dot {
+  position: absolute;
+  left: 84%;
+  top: 44.5%;
+  width: 11%;
+  height: 11%;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.9;
+  animation: ptn-muncher-feed calc(1.42s * var(--ptn-tempo, 1)) linear infinite;
+}
+
+.ptn-muncher__dot:nth-child(4) {
+  animation-delay: calc(-250ms * var(--ptn-tempo, 1));
+}
+
+.ptn-muncher__dot:nth-child(5) {
+  animation-delay: calc(-500ms * var(--ptn-tempo, 1));
+}
+
+.ptn-muncher__dot:nth-child(6) {
+  animation-delay: calc(-750ms * var(--ptn-tempo, 1));
+}
+
+@keyframes ptn-muncher-chomp-top {
+  0%, 100% { rotate: 0deg; }
+  50% { rotate: -28deg; }
+}
+
+@keyframes ptn-muncher-chomp-bottom {
+  0%, 100% { rotate: 0deg; }
+  50% { rotate: 28deg; }
+}
+
+@keyframes ptn-muncher-feed {
+  0% { translate: 0 0; opacity: 0; }
+  10% { opacity: 1; }
+  82% { opacity: 1; }
+  100% { translate: calc(-0.55 * var(--ptn-muncher-size, 1.15em)) 0; opacity: 0; }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-muncher :is(.ptn-muncher__jaw, .ptn-muncher__dot) {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-muncher__jaw,
+  .ptn-muncher__dot { animation: none; }
+  .ptn-muncher__jaw--top { rotate: -14deg; }
+  .ptn-muncher__jaw--bottom { rotate: 14deg; }
+  .ptn-muncher__dot:nth-child(4) { translate: calc(-0.18 * var(--ptn-muncher-size, 1.15em)) 0; opacity: 0.7; }
+  .ptn-muncher__dot:nth-child(5) { translate: calc(-0.36 * var(--ptn-muncher-size, 1.15em)) 0; opacity: 0.5; }
+  .ptn-muncher__dot:nth-child(6) { translate: calc(-0.5 * var(--ptn-muncher-size, 1.15em)) 0; opacity: 0.35; }
+}

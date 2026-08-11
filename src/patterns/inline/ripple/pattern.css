@@ -1,0 +1,57 @@
+.ptn-ripple {
+  --ptn-ripple-size: 1.15em;
+  position: relative;
+  display: inline-block;
+  width: var(--ptn-ripple-size);
+  height: var(--ptn-ripple-size);
+  vertical-align: -0.15em;
+}
+
+.ptn-ripple__ring {
+  position: absolute;
+  inset: 40%;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0;
+  animation: ptn-ripple-ping calc(1.26s * var(--ptn-tempo, 1)) ease-out infinite;
+}
+
+.ptn-ripple__ring:nth-child(2) {
+  animation-delay: calc(-0.42s * var(--ptn-tempo, 1));
+}
+
+.ptn-ripple__ring:nth-child(3) {
+  animation-delay: calc(-0.84s * var(--ptn-tempo, 1));
+}
+
+.ptn-ripple__dot {
+  position: absolute;
+  inset: 41%;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+@keyframes ptn-ripple-ping {
+  from {
+    scale: 0.4;
+    opacity: 0.4;
+  }
+  to {
+    scale: 5;
+    opacity: 0;
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-ripple .ptn-ripple__ring {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-ripple__ring {
+    animation: none;
+  }
+  .ptn-ripple__ring:first-child {
+    scale: 2.8;
+    opacity: 0.22;
+  }
+}

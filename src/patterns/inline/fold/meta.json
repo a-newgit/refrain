@@ -1,0 +1,18 @@
+{
+  "slug": "fold",
+  "name": "Fold",
+  "family": "inline",
+  "summary": "Four diamond-set panels fold flat and tip over in sequence — an em-sized paper-fold wait state for buttons and status rows.",
+  "tags": ["spinner", "fold", "origami", "button", "status", "css-only"],
+  "complexity": "medium",
+  "js": false,
+  "options": [
+    { "css": "--ptn-fold-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+  ],
+  "animations": [
+    { "selector": ".ptn-fold__panel", "role": "fold", "duration": 1200, "easing": "ease-in-out", "iterations": "infinite", "refDuration": 1200 }
+  ],
+  "reference": { "site": "generative-loaders", "key": "inline/fold" },
+  "a11y": { "decorative": true },
+  "order": 11
+}

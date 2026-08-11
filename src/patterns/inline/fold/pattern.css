@@ -1,0 +1,84 @@
+.ptn-fold {
+  --ptn-fold-size: 1.15em;
+  position: relative;
+  display: inline-block;
+  width: var(--ptn-fold-size);
+  height: var(--ptn-fold-size);
+  vertical-align: -0.15em;
+}
+
+.ptn-fold__sheet {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 5%;
+  rotate: 45deg;
+  scale: 0.72;
+  perspective: calc(var(--ptn-fold-size) * 2.4);
+}
+
+.ptn-fold__panel {
+  background: currentColor;
+  opacity: 0.55;
+  animation: ptn-fold-flip calc(1.2s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+/* Clockwise ripple around the diamond: top, right, bottom, left. Each flap
+   hinges on the edge facing the center. */
+.ptn-fold__panel:nth-child(1) {
+  --ptn-fold-ax: 1;
+  --ptn-fold-ay: 0;
+  transform-origin: 50% 100%;
+}
+
+.ptn-fold__panel:nth-child(2) {
+  --ptn-fold-ax: 0;
+  --ptn-fold-ay: 1;
+  transform-origin: 0% 50%;
+  animation-delay: calc(-0.18s * var(--ptn-tempo, 1));
+}
+
+.ptn-fold__panel:nth-child(4) {
+  --ptn-fold-ax: -1;
+  --ptn-fold-ay: 0;
+  transform-origin: 50% 0%;
+  animation-delay: calc(-0.36s * var(--ptn-tempo, 1));
+}
+
+.ptn-fold__panel:nth-child(3) {
+  --ptn-fold-ax: 0;
+  --ptn-fold-ay: -1;
+  transform-origin: 100% 50%;
+  animation-delay: calc(-0.54s * var(--ptn-tempo, 1));
+}
+
+@keyframes ptn-fold-flip {
+  0% {
+    transform: rotate3d(var(--ptn-fold-ax, 1), var(--ptn-fold-ay, 0), 0, 76deg);
+    opacity: 0.18;
+  }
+  50% {
+    transform: rotate3d(var(--ptn-fold-ax, 1), var(--ptn-fold-ay, 0), 0, 0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: rotate3d(var(--ptn-fold-ax, 1), var(--ptn-fold-ay, 0), 0, -40deg);
+    opacity: 0.45;
+  }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-fold .ptn-fold__panel {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-fold__panel {
+    animation: none;
+  }
+  .ptn-fold__panel:nth-child(1) { opacity: 0.9; }
+  .ptn-fold__panel:nth-child(2) { opacity: 0.65; }
+  .ptn-fold__panel:nth-child(4) { opacity: 0.45; }
+  .ptn-fold__panel:nth-child(3) { opacity: 0.3; }
+}

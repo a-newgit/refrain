@@ -1,0 +1,18 @@
+{
+  "slug": "drift",
+  "name": "Drift",
+  "family": "inline",
+  "summary": "Sixteen squares in a diamond grid swell, square off, and settle as a wave crosses diagonally — an em-sized wait state for buttons and status rows.",
+  "tags": ["spinner", "grid", "pixels", "button", "status", "css-only"],
+  "complexity": "medium",
+  "js": false,
+  "options": [
+    { "css": "--ptn-drift-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+  ],
+  "animations": [
+    { "selector": ".ptn-drift__cell", "role": "pulse", "duration": 1260, "easing": "linear", "iterations": "infinite", "refDuration": 1200 }
+  ],
+  "reference": { "site": "generative-loaders", "key": "inline/pixel-drift" },
+  "a11y": { "decorative": true },
+  "order": 8
+}

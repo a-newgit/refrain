@@ -1,0 +1,62 @@
+.ptn-aperture {
+  --ptn-aperture-size: 1.15em;
+  position: relative;
+  display: inline-block;
+  width: var(--ptn-aperture-size);
+  height: var(--ptn-aperture-size);
+  vertical-align: -0.15em;
+}
+
+.ptn-aperture__core {
+  position: absolute;
+  inset: 39%;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.3;
+}
+
+.ptn-aperture__iris {
+  position: absolute;
+  inset: 0;
+  animation: ptn-aperture-turn calc(2.36s * var(--ptn-tempo, 1)) linear infinite;
+}
+
+.ptn-aperture__blade {
+  position: absolute;
+  left: 31%;
+  top: 0;
+  width: 38%;
+  height: 50%;
+  background: currentColor;
+  clip-path: polygon(0% 0%, 100% 0%, 58% 84%, 42% 84%);
+  transform-origin: 50% 100%;
+  scale: 0.54;
+  opacity: 0.28;
+  animation: ptn-aperture-pinch calc(1.18s * var(--ptn-tempo, 1)) ease-in-out infinite;
+}
+
+.ptn-aperture__blade:nth-child(2) { rotate: 60deg;  animation-delay: calc(-0.08s * var(--ptn-tempo, 1)); }
+.ptn-aperture__blade:nth-child(3) { rotate: 120deg; animation-delay: calc(-0.16s * var(--ptn-tempo, 1)); }
+.ptn-aperture__blade:nth-child(4) { rotate: 180deg; animation-delay: calc(-0.24s * var(--ptn-tempo, 1)); }
+.ptn-aperture__blade:nth-child(5) { rotate: 240deg; animation-delay: calc(-0.32s * var(--ptn-tempo, 1)); }
+.ptn-aperture__blade:nth-child(6) { rotate: 300deg; animation-delay: calc(-0.4s * var(--ptn-tempo, 1)); }
+
+@keyframes ptn-aperture-turn {
+  to { rotate: 1turn; }
+}
+
+@keyframes ptn-aperture-pinch {
+  0%, 100% { scale: 0.54; opacity: 0.28; }
+  50% { scale: 1; opacity: 1; }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-aperture .ptn-aperture__iris,
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-aperture .ptn-aperture__blade {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-aperture__iris,
+  .ptn-aperture__blade { animation: none; }
+  .ptn-aperture__blade { scale: 0.8; opacity: 0.55; }
+}

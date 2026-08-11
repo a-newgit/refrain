@@ -1,0 +1,18 @@
+{
+  "slug": "ripple",
+  "name": "Ripple",
+  "family": "inline",
+  "summary": "Sonar rings expand and fade around a steady dot — an em-sized ping for buttons and status rows.",
+  "tags": ["spinner", "sonar", "ping", "button", "status", "css-only"],
+  "complexity": "simple",
+  "js": false,
+  "options": [
+    { "css": "--ptn-ripple-size", "type": "string", "default": "1.15em", "desc": "Loader size — any CSS length. Defaults to text scale." }
+  ],
+  "animations": [
+    { "selector": ".ptn-ripple__ring", "role": "ping", "duration": 1260, "easing": "ease-out", "iterations": "infinite", "refDuration": 1200 }
+  ],
+  "reference": { "site": "generative-loaders", "key": "inline/ripple" },
+  "a11y": { "decorative": true },
+  "order": 4
+}

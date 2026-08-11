@@ -1,0 +1,17 @@
+{
+  "slug": "counter",
+  "name": "Counter",
+  "family": "inline",
+  "summary": "A fixed-width number climbs 0 to 100, holds a beat, then rolls back to zero.",
+  "tags": ["number", "count", "percentage", "ticker", "status"],
+  "complexity": "simple",
+  "js": true,
+  "helpers": ["ticker"],
+  "options": [
+    { "css": "--ptn-counter-size", "type": "string", "default": "1.15em", "desc": "Number size — any CSS length. Defaults to text scale." }
+  ],
+  "animations": [],
+  "reference": { "site": "generative-loaders", "key": "inline/count-up" },
+  "a11y": { "decorative": true },
+  "order": 18
+}

@@ -1,0 +1,48 @@
+.ptn-glyph {
+  --ptn-glyph-size: 1.15em;
+  display: inline-grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 12%;
+  width: var(--ptn-glyph-size);
+  height: var(--ptn-glyph-size);
+  vertical-align: -0.15em;
+}
+
+.ptn-glyph__cell {
+  background: currentColor;
+  clip-path: inset(0 round 50%);
+  scale: 0.38;
+  opacity: 0.28;
+  animation: ptn-glyph-morph calc(1.26s * var(--ptn-tempo, 1)) cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Ripple: each cell runs the same loop, phase-shifted a beat behind its neighbor. */
+.ptn-glyph__cell:nth-child(2) { animation-delay: calc(-0.115s * var(--ptn-tempo, 1)); }
+.ptn-glyph__cell:nth-child(3) { animation-delay: calc(-0.23s * var(--ptn-tempo, 1)); }
+.ptn-glyph__cell:nth-child(4) { animation-delay: calc(-0.345s * var(--ptn-tempo, 1)); }
+.ptn-glyph__cell:nth-child(5) { animation-delay: calc(-0.46s * var(--ptn-tempo, 1)); }
+.ptn-glyph__cell:nth-child(6) { animation-delay: calc(-0.575s * var(--ptn-tempo, 1)); }
+.ptn-glyph__cell:nth-child(7) { animation-delay: calc(-0.69s * var(--ptn-tempo, 1)); }
+.ptn-glyph__cell:nth-child(8) { animation-delay: calc(-0.805s * var(--ptn-tempo, 1)); }
+.ptn-glyph__cell:nth-child(9) { animation-delay: calc(-0.92s * var(--ptn-tempo, 1)); }
+
+/* Dot -> rotated square -> dot. Endpoints are circles, so the 0/90deg wrap is seamless. */
+@keyframes ptn-glyph-morph {
+  0%   { scale: 0.38; rotate: 0deg;  clip-path: inset(0 round 50%); opacity: 0.28; }
+  35%  { scale: 1;    rotate: 45deg; clip-path: inset(0 round 18%); opacity: 1; }
+  68%  { scale: 0.72; rotate: 90deg; clip-path: inset(0 round 34%); opacity: 0.62; }
+  100% { scale: 0.38; rotate: 90deg; clip-path: inset(0 round 50%); opacity: 0.28; }
+}
+
+:where([data-ptn-paused], [data-ptn-offscreen]) .ptn-glyph .ptn-glyph__cell {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ptn-glyph__cell {
+    animation: none;
+    scale: 0.7;
+    opacity: 0.5;
+  }
+}
