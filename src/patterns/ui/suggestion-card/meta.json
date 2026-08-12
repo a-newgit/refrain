@@ -3,15 +3,40 @@
   "name": "Suggestion Card",
   "family": "ui",
   "summary": "The agent leads with one concrete move, shows how sure it is, and keeps ranked fallbacks one toggle away.",
-  "tags": ["recommendation", "confidence", "alternatives", "human-in-the-loop"],
+  "tags": [
+    "recommendation",
+    "confidence",
+    "alternatives",
+    "human-in-the-loop"
+  ],
   "complexity": "medium",
   "js": true,
   "options": [],
   "animations": [
-    { "selector": ".ptn-suggestion-card", "role": "entrance", "duration": 640, "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 600 },
-    { "selector": ".ptn-suggestion-card__meter-fill", "role": "fill", "duration": 200, "easing": "cubic-bezier(0.4, 0, 0.2, 1)", "iterations": 1, "refDuration": 180 }
+    {
+      "selector": ".ptn-suggestion-card",
+      "role": "entrance",
+      "duration": 640,
+      "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)",
+      "iterations": 1,
+      "refDuration": 600
+    },
+    {
+      "selector": ".ptn-suggestion-card__meter-fill",
+      "role": "fill",
+      "duration": 200,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "iterations": 1,
+      "refDuration": 180
+    }
   ],
-  "reference": { "site": "beautiful-ui", "key": "recommendation-card" },
-  "a11y": { "status": "acceptance announced" },
-  "order": 9
+  "reference": {
+    "site": "beautiful-ui",
+    "key": "recommendation-card"
+  },
+  "a11y": {
+    "status": "acceptance announced"
+  },
+  "order": 9,
+  "stageHeight": "19rem"
 }

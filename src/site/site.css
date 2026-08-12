@@ -259,17 +259,29 @@ button {
 
 .card:hover { border-color: var(--border-strong); }
 
+/* The specimen well: a recessed, page-toned window with a FIXED size, so a
+   demo animating inside can never move the card chrome or its neighbors.
+   Growing families anchor top-left and grow into the clipped space below;
+   fixed-size loaders center. */
 .card-demo {
   display: grid;
   place-items: center;
   height: 11rem;
   padding: 1rem;
-  border-bottom: 1px solid var(--border);
+  background: var(--bg);
   overflow: hidden;
   position: relative;
 }
 
 .card-demo > * { max-width: 100%; }
+
+.card-demo[data-family="text"],
+.card-demo[data-family="ui"] {
+  place-items: start;
+  padding: 1.1rem 1.25rem;
+}
+
+.card-demo[data-family="ui"] { justify-items: center; }
 
 /* On-site, the site's theme choice wins over a pattern root's own
    `color-scheme: light dark` (which must keep following the OS when the
@@ -285,7 +297,7 @@ button {
   display: flex;
   align-items: baseline;
   gap: 0.5rem;
-  padding: 0.65rem 0.85rem;
+  padding: 0.7rem 0.9rem;
 }
 
 .card-link:hover { text-decoration: none; }
@@ -323,17 +335,31 @@ button {
 
 .detail-head p { color: var(--fg-muted); margin: 0; max-width: 40rem; }
 
+/* The stage is the well at full size: FIXED height (family default,
+   overridable per pattern via --stage-h from meta.json) so the page below
+   never moves while a demo runs. */
 .stage {
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  background: var(--surface);
+  background: var(--bg);
   display: grid;
   place-items: center;
-  min-height: 16rem;
+  height: var(--stage-h, 16rem);
   padding: 2.5rem 1.5rem;
   position: relative;
   overflow: hidden;
 }
+
+.stage[data-family="image"] { --stage-h: 20rem; }
+.stage[data-family="ui"] { --stage-h: 24rem; }
+
+.stage[data-family="text"],
+.stage[data-family="ui"] {
+  place-items: start;
+  padding: 2rem 2.5rem;
+}
+
+.stage[data-family="ui"] { justify-items: center; }
 
 .stage-tools {
   position: absolute;
@@ -493,16 +519,18 @@ table.props td:first-child { font-family: var(--font-mono); font-size: 0.75rem; 
 
 /* ---------- workbench ---------- */
 
+/* A true bento: explicit row tracks, every panel filling its cell, every
+   demo clipped inside — the composition is rigid no matter what animates. */
 .wb {
   display: grid;
   grid-template-columns: minmax(12rem, 16rem) minmax(0, 2fr) minmax(16rem, 1.2fr);
+  grid-template-rows: 16rem 16rem 19rem;
   grid-template-areas:
     "nav main side-a"
     "nav main side-b"
     "wide-a wide-a wide-b";
   gap: var(--gap);
   margin-bottom: 4rem;
-  align-items: start;
 }
 
 .wb-nav { grid-area: nav; }
@@ -513,6 +541,9 @@ table.props td:first-child { font-family: var(--font-mono); font-size: 0.75rem; 
 .wb-wide-b { grid-area: wide-b; }
 
 .wb-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: var(--surface);
@@ -520,21 +551,23 @@ table.props td:first-child { font-family: var(--font-mono); font-size: 0.75rem; 
 }
 
 .wb-panel-head {
+  flex: none;
   display: flex;
   justify-content: space-between;
   align-items: baseline;
   gap: 1rem;
   padding: 0.5rem 0.85rem;
-  border-bottom: 1px solid var(--border);
 }
 
 .wb-panel-link { color: var(--fg-muted); }
 .wb-panel-link:hover { color: var(--fg); text-decoration: none; }
 
 .wb-panel-body {
-  padding: 1rem;
-  overflow: auto;
-  max-height: 34rem;
+  flex: 1;
+  min-height: 0;
+  padding: 0.75rem 1rem 1rem;
+  background: var(--bg);
+  overflow: hidden;
 }
 
 .wb-panel-body > * { max-width: 100%; }
@@ -542,8 +575,10 @@ table.props td:first-child { font-family: var(--font-mono); font-size: 0.75rem; 
 @media (max-width: 900px) {
   .wb {
     grid-template-columns: 1fr;
+    grid-template-rows: none;
     grid-template-areas: "main" "side-a" "side-b" "wide-a" "wide-b" "nav";
   }
+  .wb-panel { height: 18rem; }
 }
 
 /* ---------- footer ---------- */

@@ -42,5 +42,6 @@
   "a11y": {
     "status": "adjustments announced"
   },
-  "order": 18
+  "order": 18,
+  "stageHeight": "32rem"
 }

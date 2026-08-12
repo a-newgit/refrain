@@ -3,16 +3,45 @@
   "name": "Highlight Actions",
   "family": "ui",
   "summary": "Selecting a passage floats a toolbar of agent commands over it; the chosen rewrite lands back in place.",
-  "tags": ["selection", "toolbar", "rewrite", "floating", "text-actions"],
+  "tags": [
+    "selection",
+    "toolbar",
+    "rewrite",
+    "floating",
+    "text-actions"
+  ],
   "complexity": "medium",
   "js": true,
-  "helpers": ["ticker"],
+  "helpers": [
+    "ticker"
+  ],
   "options": [],
   "animations": [
-    { "selector": ".ptn-highlight-actions:is([data-ptn-stage=\"bar\"], [data-ptn-stage=\"press\"]) .ptn-highlight-actions__bar", "role": "toolbar pop-in", "duration": 200, "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 220, "dynamic": true },
-    { "selector": ".ptn-highlight-actions", "role": "entrance", "duration": 560, "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 600 }
+    {
+      "selector": ".ptn-highlight-actions:is([data-ptn-stage=\"bar\"], [data-ptn-stage=\"press\"]) .ptn-highlight-actions__bar",
+      "role": "toolbar pop-in",
+      "duration": 200,
+      "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)",
+      "iterations": 1,
+      "refDuration": 220,
+      "dynamic": true
+    },
+    {
+      "selector": ".ptn-highlight-actions",
+      "role": "entrance",
+      "duration": 560,
+      "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)",
+      "iterations": 1,
+      "refDuration": 600
+    }
   ],
-  "reference": { "site": "beautiful-ui", "key": "selection-actions" },
-  "a11y": { "status": "applied command announced" },
-  "order": 19
+  "reference": {
+    "site": "beautiful-ui",
+    "key": "selection-actions"
+  },
+  "a11y": {
+    "status": "applied command announced"
+  },
+  "order": 19,
+  "stageHeight": "16rem"
 }

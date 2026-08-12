@@ -42,5 +42,6 @@
   "a11y": {
     "status": "thinking label announced"
   },
-  "order": 2
+  "order": 2,
+  "stageHeight": "18rem"
 }

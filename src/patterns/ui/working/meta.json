@@ -3,16 +3,44 @@
   "name": "Working",
   "family": "ui",
   "summary": "The agent shows it is still working: a pulsing pixel grid, a status verb, and a stopwatch counting up.",
-  "tags": ["loading", "status", "elapsed-time", "pixel-grid", "stopwatch"],
+  "tags": [
+    "loading",
+    "status",
+    "elapsed-time",
+    "pixel-grid",
+    "stopwatch"
+  ],
   "complexity": "medium",
   "js": true,
-  "helpers": ["ticker"],
+  "helpers": [
+    "ticker"
+  ],
   "options": [],
   "animations": [
-    { "selector": ".ptn-working__px", "role": "pixel-pulse", "duration": 700, "easing": "linear", "iterations": "infinite", "refDuration": 650 },
-    { "selector": ".ptn-working__verb", "role": "verb-shimmer", "duration": 1500, "easing": "linear", "iterations": "infinite", "refDuration": 1400 }
+    {
+      "selector": ".ptn-working__px",
+      "role": "pixel-pulse",
+      "duration": 700,
+      "easing": "linear",
+      "iterations": "infinite",
+      "refDuration": 650
+    },
+    {
+      "selector": ".ptn-working__verb",
+      "role": "verb-shimmer",
+      "duration": 1500,
+      "easing": "linear",
+      "iterations": "infinite",
+      "refDuration": 1400
+    }
   ],
-  "reference": { "site": "beautiful-ui", "key": "loading-state" },
-  "a11y": { "status": "verb changes announced" },
-  "order": 1
+  "reference": {
+    "site": "beautiful-ui",
+    "key": "loading-state"
+  },
+  "a11y": {
+    "status": "verb changes announced"
+  },
+  "order": 1,
+  "stageHeight": "16rem"
 }

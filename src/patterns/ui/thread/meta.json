@@ -3,16 +3,45 @@
   "name": "Thread",
   "family": "ui",
   "summary": "A tabbed conversation panel that replays the agent's reasoning phases, then streams the answer.",
-  "tags": ["chat", "tabs", "reasoning", "streaming", "composer"],
+  "tags": [
+    "chat",
+    "tabs",
+    "reasoning",
+    "streaming",
+    "composer"
+  ],
   "complexity": "complex",
   "js": true,
-  "helpers": ["ticker"],
+  "helpers": [
+    "ticker"
+  ],
   "options": [],
   "animations": [
-    { "selector": ".ptn-thread", "role": "entrance", "duration": 640, "easing": "linear", "iterations": 1, "refDuration": 600 },
-    { "selector": ".ptn-thread__msg", "role": "entrance", "duration": 430, "easing": "linear", "iterations": 1, "refDuration": 400, "dynamic": true }
+    {
+      "selector": ".ptn-thread",
+      "role": "entrance",
+      "duration": 640,
+      "easing": "linear",
+      "iterations": 1,
+      "refDuration": 600
+    },
+    {
+      "selector": ".ptn-thread__msg",
+      "role": "entrance",
+      "duration": 430,
+      "easing": "linear",
+      "iterations": 1,
+      "refDuration": 400,
+      "dynamic": true
+    }
   ],
-  "reference": { "site": "beautiful-ui", "key": "chat-composer" },
-  "a11y": { "status": "final answer announced" },
-  "order": 7
+  "reference": {
+    "site": "beautiful-ui",
+    "key": "chat-composer"
+  },
+  "a11y": {
+    "status": "final answer announced"
+  },
+  "order": 7,
+  "stageHeight": "26rem"
 }

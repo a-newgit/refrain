@@ -3,16 +3,45 @@
   "name": "Tool Calls",
   "family": "ui",
   "summary": "The agent's tool calls condense into inline chips that tick while running and expand to show what came back.",
-  "tags": ["agent", "tools", "chips", "trace", "status"],
+  "tags": [
+    "agent",
+    "tools",
+    "chips",
+    "trace",
+    "status"
+  ],
   "complexity": "medium",
   "js": true,
-  "helpers": ["ticker"],
+  "helpers": [
+    "ticker"
+  ],
   "options": [],
   "animations": [
-    { "selector": ".ptn-tool-calls__chip", "role": "chip-pop", "duration": 260, "easing": "cubic-bezier(0.34, 1.4, 0.44, 1)", "iterations": 1, "refDuration": 250, "dynamic": true },
-    { "selector": ".ptn-tool-calls", "role": "entrance", "duration": 560, "easing": "cubic-bezier(0.25, 0.6, 0.3, 1)", "iterations": 1, "refDuration": 600 }
+    {
+      "selector": ".ptn-tool-calls__chip",
+      "role": "chip-pop",
+      "duration": 260,
+      "easing": "cubic-bezier(0.34, 1.4, 0.44, 1)",
+      "iterations": 1,
+      "refDuration": 250,
+      "dynamic": true
+    },
+    {
+      "selector": ".ptn-tool-calls",
+      "role": "entrance",
+      "duration": 560,
+      "easing": "cubic-bezier(0.25, 0.6, 0.3, 1)",
+      "iterations": 1,
+      "refDuration": 600
+    }
   ],
-  "reference": { "site": "beautiful-ui", "key": "tool-chips" },
-  "a11y": { "status": "call tally announced" },
-  "order": 5
+  "reference": {
+    "site": "beautiful-ui",
+    "key": "tool-chips"
+  },
+  "a11y": {
+    "status": "call tally announced"
+  },
+  "order": 5,
+  "stageHeight": "19rem"
 }

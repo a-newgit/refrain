@@ -3,16 +3,44 @@
   "name": "Streamed Answer",
   "family": "ui",
   "summary": "The answer streams in with inline source citations; actions and follow-up prompts appear once it settles.",
-  "tags": ["streaming", "citations", "sources", "follow-ups"],
+  "tags": [
+    "streaming",
+    "citations",
+    "sources",
+    "follow-ups"
+  ],
   "complexity": "medium",
   "js": true,
-  "helpers": ["ticker"],
+  "helpers": [
+    "ticker"
+  ],
   "options": [],
   "animations": [
-    { "selector": ".ptn-streamed-answer__seg", "role": "chunk-reveal", "duration": 450, "easing": "linear", "iterations": 1, "refDuration": 420, "dynamic": true },
-    { "selector": ".ptn-streamed-answer", "role": "entrance", "duration": 560, "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 600 }
+    {
+      "selector": ".ptn-streamed-answer__seg",
+      "role": "chunk-reveal",
+      "duration": 450,
+      "easing": "linear",
+      "iterations": 1,
+      "refDuration": 420,
+      "dynamic": true
+    },
+    {
+      "selector": ".ptn-streamed-answer",
+      "role": "entrance",
+      "duration": 560,
+      "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)",
+      "iterations": 1,
+      "refDuration": 600
+    }
   ],
-  "reference": { "site": "beautiful-ui", "key": "streaming-text" },
-  "a11y": { "live": "polite" },
-  "order": 3
+  "reference": {
+    "site": "beautiful-ui",
+    "key": "streaming-text"
+  },
+  "a11y": {
+    "live": "polite"
+  },
+  "order": 3,
+  "stageHeight": "26rem"
 }

@@ -41,5 +41,6 @@
   "a11y": {
     "status": "task completions announced"
   },
-  "order": 6
+  "order": 6,
+  "stageHeight": "22rem"
 }

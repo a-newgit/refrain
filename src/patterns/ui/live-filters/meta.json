@@ -3,16 +3,44 @@
   "name": "Live Filters",
   "family": "ui",
   "summary": "Status chips with live counts filter a task table, restaggering the rows on each switch.",
-  "tags": ["filter", "chips", "table", "status", "segmented"],
+  "tags": [
+    "filter",
+    "chips",
+    "table",
+    "status",
+    "segmented"
+  ],
   "complexity": "medium",
   "js": true,
-  "helpers": ["ticker"],
+  "helpers": [
+    "ticker"
+  ],
   "options": [],
   "animations": [
-    { "selector": ".ptn-live-filters", "role": "entrance", "duration": 640, "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 600 },
-    { "selector": ".ptn-live-filters__row", "role": "row-in", "duration": 520, "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 600 }
+    {
+      "selector": ".ptn-live-filters",
+      "role": "entrance",
+      "duration": 640,
+      "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)",
+      "iterations": 1,
+      "refDuration": 600
+    },
+    {
+      "selector": ".ptn-live-filters__row",
+      "role": "row-in",
+      "duration": 520,
+      "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)",
+      "iterations": 1,
+      "refDuration": 600
+    }
   ],
-  "reference": { "site": "beautiful-ui", "key": "filter-table" },
-  "a11y": { "status": "filter results announced" },
-  "order": 13
+  "reference": {
+    "site": "beautiful-ui",
+    "key": "filter-table"
+  },
+  "a11y": {
+    "status": "filter results announced"
+  },
+  "order": 13,
+  "stageHeight": "22rem"
 }

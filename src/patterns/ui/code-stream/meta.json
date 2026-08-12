@@ -3,16 +3,45 @@
   "name": "Code Stream",
   "family": "ui",
   "summary": "The agent writes a file into a tabbed code block, line by line, with a working copy button.",
-  "tags": ["code", "streaming", "copy", "syntax", "agent"],
+  "tags": [
+    "code",
+    "streaming",
+    "copy",
+    "syntax",
+    "agent"
+  ],
   "complexity": "medium",
   "js": true,
-  "helpers": ["ticker"],
+  "helpers": [
+    "ticker"
+  ],
   "options": [],
   "animations": [
-    { "selector": ".ptn-code-stream", "role": "entrance", "duration": 560, "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)", "iterations": 1, "refDuration": 600 },
-    { "selector": ".ptn-code-stream__line", "role": "reveal", "duration": 230, "easing": "ease-out", "iterations": 1, "refDuration": 250, "dynamic": true }
+    {
+      "selector": ".ptn-code-stream",
+      "role": "entrance",
+      "duration": 560,
+      "easing": "cubic-bezier(0.22, 0.7, 0.3, 1)",
+      "iterations": 1,
+      "refDuration": 600
+    },
+    {
+      "selector": ".ptn-code-stream__line",
+      "role": "reveal",
+      "duration": 230,
+      "easing": "ease-out",
+      "iterations": 1,
+      "refDuration": 250,
+      "dynamic": true
+    }
   ],
-  "reference": { "site": "beautiful-ui", "key": "code-block" },
-  "a11y": { "status": "completion and copy announced" },
-  "order": 17
+  "reference": {
+    "site": "beautiful-ui",
+    "key": "code-block"
+  },
+  "a11y": {
+    "status": "completion and copy announced"
+  },
+  "order": 17,
+  "stageHeight": "21rem"
 }

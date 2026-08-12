@@ -42,5 +42,6 @@
   "a11y": {
     "status": "page changes and actions announced"
   },
-  "order": 16
+  "order": 16,
+  "stageHeight": "28rem"
 }

@@ -68,7 +68,7 @@ ${options.map(optionControl).join("\n")}
     <h1>${esc(pattern.name)}</h1>
     <p>${esc(pattern.summary)}</p>
   </header>
-  <div class="stage">
+  <div class="stage" data-family="${pattern.family}"${pattern.stageHeight ? ` style="--stage-h: ${esc(pattern.stageHeight)}"` : ""}>
     <div data-ptn-demo data-family="${pattern.family}">
 ${artifacts.demo}
     </div>

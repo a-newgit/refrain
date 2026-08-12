@@ -57,6 +57,9 @@ function scanPatterns(srcDir) {
       if (typeof meta.name !== "string" || typeof meta.summary !== "string") {
         errors.push(`${family}/${slug}: meta.name and meta.summary must be strings`);
       }
+      if (meta.stageHeight !== undefined && !/^[0-9.]+(rem|em|px)$/.test(meta.stageHeight)) {
+        errors.push(`${family}/${slug}: meta.stageHeight must be a CSS length like "22rem"`);
+      }
       const helpers = Array.isArray(meta.helpers) ? meta.helpers : [];
       for (const h of helpers) {
         for (const dep of HELPER_DEPS[h] || []) {
