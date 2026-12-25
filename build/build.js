@@ -88,12 +88,15 @@ function build() {
 }
 
 if (require.main === module) {
-  try {
+  // The bar above the header is shared with agnimitrapathak.com and filled in
+  // after the build proper — see build/site-bar/README.md.
+  (async () => {
     build();
-  } catch (e) {
+    await require("./site-bar/site-bar.cjs").apply(DIST);
+  })().catch((e) => {
     console.error(e.message);
     process.exit(1);
-  }
+  });
 }
 
 module.exports = { build };

@@ -1,0 +1,77 @@
+/* The shared signpost bar shown above every experiment on agnimitrapathak.com.
+   Do not edit per site: this file is copied from the site-bar kit.
+   It takes its colour from the page it sits on, so it works on light and dark. */
+@font-face {
+  font-family: "Kode Mono";
+  src: url("./KodeMono-VariableFont_wght.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+.ap-site-bar {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 44px;
+  /* A site lines the bar up with its own content by setting, on
+     [data-site-bar], --site-bar-inset (side padding) and --site-bar-maxw
+     (its content width). Unset, the bar spans the page with 24px sides. */
+  --_inset: var(--site-bar-inset, 24px);
+  padding: 0 max(var(--_inset), calc((100% - var(--site-bar-maxw, 100%)) / 2 + var(--_inset)));
+  font: 400 14px/1 "Kode Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: inherit;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+}
+.ap-site-bar a {
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.ap-site-bar a:hover,
+.ap-site-bar a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ap-site-bar__name {
+  font-weight: 600;
+}
+.ap-site-bar__links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ap-site-bar__links li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+}
+/* Drawn, not written, so a screen reader does not read "middot" aloud. */
+.ap-site-bar__links li + li::before {
+  content: "\00b7";
+  opacity: 0.6;
+}
+.ap-site-bar__links a {
+  opacity: 0.72;
+}
+.ap-site-bar__links a:hover,
+.ap-site-bar__links a:focus-visible,
+.ap-site-bar__links a[aria-current] {
+  opacity: 1;
+}
+@media (max-width: 480px) {
+  .ap-site-bar {
+    --_inset: var(--site-bar-inset, 16px);
+    font-size: 12px;
+    gap: 8px;
+  }
+  .ap-site-bar__links,
+  .ap-site-bar__links li {
+    gap: 8px;
+  }
+}

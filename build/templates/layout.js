@@ -53,6 +53,7 @@ function page(ctx, { title, description, path, body, current, extraCss, extraJs 
 ${(extraCss || []).map((href) => `<link rel="stylesheet" href="${href}">`).join("\n")}
 </head>
 <body>
+<div data-site-bar></div>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/"><span class="brand-mark">&#9670;</span>Refrain</a>
