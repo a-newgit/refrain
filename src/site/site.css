@@ -40,6 +40,12 @@ button {
   padding: 0 1.25rem;
 }
 
+/* The bar shared with agnimitrapathak.com (build/site-bar/) lines up with .wrap. */
+[data-site-bar] {
+  --site-bar-inset: 1.25rem;
+  --site-bar-maxw: var(--maxw);
+}
+
 /* ---------- micro-label: the site's typographic signature ---------- */
 
 .micro {
