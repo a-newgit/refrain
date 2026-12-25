@@ -20,7 +20,7 @@ function aboutPage() {
   </ul>
 
   <h2>Colophon</h2>
-  <p>Built by <a href="https://agnimitrapathak.com">Agnimitra Pathak</a>. The site follows its own rules: static HTML from a dependency-free build script, system fonts, no analytics, no frameworks. The one exception is the thin bar at the very top, which is shared with the rest of agnimitrapathak.com and carries its typeface. Playwright tests check each pattern's animation timing against the contract it declares, in both color schemes.</p>
+  <p>Built by <a href="https://agnimitrapathak.com">Agnimitra Pathak</a>. The site follows its own rules: static HTML from a dependency-free build script, system fonts, no analytics, no frameworks. The bar at the top is the one exception: it is shared with agnimitrapathak.com. Playwright tests check each pattern's animation timing against the contract it declares, in both color schemes.</p>
 </div>`;
 }
 
